@@ -1,0 +1,25 @@
+
+{
+    "Animal": [
+        {"name": "Aardvark", "category": "Mammal"},
+        {"name": "Albatross", "category": "Bird"},
+        {"name": "Alligator", "category": "Reptile"},
+        {"name": "Alpaca", "category": "Mammal"},
+        {"name": "Anaconda", "category": "Reptile,Snake"},
+        {"name": "Ant", "category": "Insect"},
+        {"name": "Anteater", "category": "Mammal"},
+        {"name": "Antelope", "category": "Mammal"},
+        {"name": "Weasel", "category": "Mammal,Rodent"},
+        {"name": "Goat", "category": "Mammal"},
+        {"name": "Ferret", "category": "Mammal,Rodent"},
+        {"name": "Jellyfish", "category": "Aquatic"},
+        {"name": "Blue Whale", "category": "Mammal"},
+        {"name": "Blobfish", "category": "Fish"},
+        {"name": "Crocodile", "category": "Reptile"},
+        {"name": "Snail", "category": ""},
+        {"name": "Great White Shark", "category": "Fish"},
+        {"name": "Tiger", "category": "Mammal,Big Cat"},
+        {"name": "Lion", "category": "Mammal,Big Cat"},
+        {"name": "Salmon", "category": "Fish"}
+    ]
+}

@@ -8,20 +8,30 @@
 
 /* Begin PBXBuildFile section */
 		D81231F626BE14AF009F1D77 /* FancyGamesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D81231F526BE14AF009F1D77 /* FancyGamesApp.swift */; };
-		D81231F826BE14AF009F1D77 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D81231F726BE14AF009F1D77 /* ContentView.swift */; };
 		D81231FA26BE14B2009F1D77 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D81231F926BE14B2009F1D77 /* Assets.xcassets */; };
 		D81231FF26BE14B2009F1D77 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = D81231FE26BE14B2009F1D77 /* Persistence.swift */; };
 		D812320226BE14B2009F1D77 /* FancyGames.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = D812320026BE14B2009F1D77 /* FancyGames.xcdatamodeld */; };
+		D812322626BF2FF6009F1D77 /* Globals.swift in Sources */ = {isa = PBXBuildFile; fileRef = D812322526BF2FF6009F1D77 /* Globals.swift */; };
+		D812322F26C1DFBD009F1D77 /* HomePage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D812322E26C1DFBD009F1D77 /* HomePage.swift */; };
+		D812323126C2F566009F1D77 /* Globals_Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = D812323026C2F566009F1D77 /* Globals_Views.swift */; };
+		D812323726C33DF1009F1D77 /* Animals.json in Resources */ = {isa = PBXBuildFile; fileRef = D812323626C33DF1009F1D77 /* Animals.json */; };
+		D812323B26C353EE009F1D77 /* Words.swift in Sources */ = {isa = PBXBuildFile; fileRef = D812323A26C353EE009F1D77 /* Words.swift */; };
+		D812323D26C36AA9009F1D77 /* WordSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = D812323C26C36AA9009F1D77 /* WordSearch.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		D81231F226BE14AF009F1D77 /* FancyGames.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FancyGames.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D81231F526BE14AF009F1D77 /* FancyGamesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FancyGamesApp.swift; sourceTree = "<group>"; };
-		D81231F726BE14AF009F1D77 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		D81231F926BE14B2009F1D77 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		D81231FE26BE14B2009F1D77 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
 		D812320126BE14B2009F1D77 /* FancyGames.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = FancyGames.xcdatamodel; sourceTree = "<group>"; };
 		D812320326BE14B2009F1D77 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D812322526BF2FF6009F1D77 /* Globals.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Globals.swift; sourceTree = "<group>"; };
+		D812322E26C1DFBD009F1D77 /* HomePage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePage.swift; sourceTree = "<group>"; };
+		D812323026C2F566009F1D77 /* Globals_Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Globals_Views.swift; sourceTree = "<group>"; };
+		D812323626C33DF1009F1D77 /* Animals.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Animals.json; sourceTree = "<group>"; };
+		D812323A26C353EE009F1D77 /* Words.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Words.swift; sourceTree = "<group>"; };
+		D812323C26C36AA9009F1D77 /* WordSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearch.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -54,14 +64,67 @@
 		D81231F426BE14AF009F1D77 /* FancyGames */ = {
 			isa = PBXGroup;
 			children = (
-				D81231F526BE14AF009F1D77 /* FancyGamesApp.swift */,
-				D81231F726BE14AF009F1D77 /* ContentView.swift */,
+				D812322826C1D5A4009F1D77 /* Globals */,
+				D812322926C1D826009F1D77 /* Main */,
+				D812322D26C1DFA8009F1D77 /* Home */,
+				D812323226C31044009F1D77 /* WordSearch */,
+				D812322C26C1DC0D009F1D77 /* Persistence */,
+				D812323926C3524D009F1D77 /* JSON */,
 				D81231F926BE14B2009F1D77 /* Assets.xcassets */,
-				D81231FE26BE14B2009F1D77 /* Persistence.swift */,
 				D812320326BE14B2009F1D77 /* Info.plist */,
 				D812320026BE14B2009F1D77 /* FancyGames.xcdatamodeld */,
 			);
 			path = FancyGames;
+			sourceTree = "<group>";
+		};
+		D812322826C1D5A4009F1D77 /* Globals */ = {
+			isa = PBXGroup;
+			children = (
+				D812322526BF2FF6009F1D77 /* Globals.swift */,
+				D812323026C2F566009F1D77 /* Globals_Views.swift */,
+			);
+			path = Globals;
+			sourceTree = "<group>";
+		};
+		D812322926C1D826009F1D77 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				D81231F526BE14AF009F1D77 /* FancyGamesApp.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		D812322C26C1DC0D009F1D77 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				D81231FE26BE14B2009F1D77 /* Persistence.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		D812322D26C1DFA8009F1D77 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				D812322E26C1DFBD009F1D77 /* HomePage.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		D812323226C31044009F1D77 /* WordSearch */ = {
+			isa = PBXGroup;
+			children = (
+				D812323A26C353EE009F1D77 /* Words.swift */,
+				D812323C26C36AA9009F1D77 /* WordSearch.swift */,
+			);
+			path = WordSearch;
+			sourceTree = "<group>";
+		};
+		D812323926C3524D009F1D77 /* JSON */ = {
+			isa = PBXGroup;
+			children = (
+				D812323626C33DF1009F1D77 /* Animals.json */,
+			);
+			path = JSON;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -122,6 +185,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				D81231FA26BE14B2009F1D77 /* Assets.xcassets in Resources */,
+				D812323726C33DF1009F1D77 /* Animals.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -132,9 +196,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D812323B26C353EE009F1D77 /* Words.swift in Sources */,
 				D81231FF26BE14B2009F1D77 /* Persistence.swift in Sources */,
+				D812322F26C1DFBD009F1D77 /* HomePage.swift in Sources */,
 				D812320226BE14B2009F1D77 /* FancyGames.xcdatamodeld in Sources */,
-				D81231F826BE14AF009F1D77 /* ContentView.swift in Sources */,
+				D812323126C2F566009F1D77 /* Globals_Views.swift in Sources */,
+				D812323D26C36AA9009F1D77 /* WordSearch.swift in Sources */,
+				D812322626BF2FF6009F1D77 /* Globals.swift in Sources */,
 				D81231F626BE14AF009F1D77 /* FancyGamesApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
