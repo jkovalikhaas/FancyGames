@@ -38,7 +38,7 @@ struct HomeMenu: View {
     func getDestination(name: String) -> some View {
         switch name {
         case names.Games.rawValue:
-            return AnyView(WordSearch())
+            return AnyView(WordSearchBase())
         case names.Profile.rawValue:
             return AnyView(Test(text: name))
         case names.Settings.rawValue:
