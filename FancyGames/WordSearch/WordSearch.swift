@@ -7,33 +7,13 @@
 
 import SwiftUI
 
-struct Letter: View {
-    @State var color: Bool = false
-    
-    var id = UUID()
-    var letter: String
-    var size: CGFloat
-    
-    var body: some View {
-        RoundedRectangle(cornerRadius: 4)
-            .fill(color ? Color.blue : Color.red)
-            .frame(width: size, height: size, alignment: .center)
-            .overlay(
-                Text(letter.uppercased())
-                    .font(.body)
-            )
-            .onTapGesture {
-                color.toggle()
-            }
-    }
-}
-
 struct WordSearch: View {
+    @ObservedObject var letters = Letters()
+    @State var selected = [Int]()
 
     var size: Int = 10
     var cells: [GridItem]
     var cellSize: CGFloat
-    var letters: [Letter] = []
     // Right side of Word Search
     let xOffset: CGFloat = Globals.screenWidth * 0.1
     
@@ -57,7 +37,7 @@ struct WordSearch: View {
                 // slope from start to current
                 let slope: CGFloat = abs(CGFloat(currentY - startY) / CGFloat(currentX - startX))
                 
-                var selected = [startIndex]
+                selected = [startIndex]
                 if slope == .infinity {
                     // vertical line
                     let length = Int(currentY - startY)
@@ -80,25 +60,27 @@ struct WordSearch: View {
                         let leftDown = startIndex - i + size * i
                         let leftUp = startIndex - i - size * i
                         selected.append(xLength > 0 && yLength > 0 ? rightDown :
-                                        xLength < 0 && yLength > 0 ? rightDown :
                                         xLength < 0 && yLength > 0 ? rightUp :
                                         xLength > 0 && yLength < 0 ? leftDown :
                                         leftUp)
                     }
                 }
-                print(selected)
+                letters.updateColor(list: selected, color: .Selected)
+            }
+            .onEnded { value in
+                letters.updateColor(list: selected)
             }
     }
     
     init() {
         cells =  Array(repeating: .init(.flexible()), count: size)
         cellSize = (Globals.screenWidth * 0.8) / CGFloat(size)
-        letters = Globals.randomLetters(size: size).map { Letter(letter: $0, size: cellSize) }
+        letters.letters = Globals.randomLetters(size: size).map { Letter(letter: $0, size: cellSize) }
     }
     
     var body: some View {
         LazyVGrid(columns: cells, spacing: 0) {
-            ForEach(letters, id: \.id) { letter in
+            ForEach(letters.letters, id: \.id) { letter in
                 letter
             }
         }
@@ -108,10 +90,11 @@ struct WordSearch: View {
     }
 }
 
-struct WordSearchBase: View {
+struct WordSearchContainer: View {
+    let title = "Word Search"
     
     var body: some View {
-        Globals.Header(title: "Word Search")
+        Globals.Header(title: title)
         WordSearch()
         Spacer()
     }
