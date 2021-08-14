@@ -7,24 +7,49 @@
 
 import SwiftUI
 
-struct Word: Codable {
+struct Word: Codable, Equatable {
     var name: String
     var type: String
     var category: [String]
     var length: Int
     var found: Bool = false
+    var index: Int = -1
 }
 
-struct Words {
-    var words: [Word] = []
+class WordController: ObservableObject {
+    var size: Int
+    var words = [Word]()
+    var used = [Word]()
+    var grid = [String]()
     
     enum WordKeys: String {
         case name = "name"
         case category = "category"
     }
     
-    init() {
+    init(size: Int = 10) {
+        self.size = size
         words = generateWords()
+        used = getUsedWords()
+        grid = GridGenerator(words: used, size: self.size).finalGrid
+    }
+    
+    func getUsedWords() -> [Word] {
+        if words.isEmpty { return [] }
+        var coppied = words.shuffled()
+        
+        var array = [Word]()
+        var index = 0
+        while array.count < size - 2 {
+            var elem: Word = coppied.popLast()!
+            if elem.name.count > size || array.contains(elem) { continue }
+            index += 1
+            elem.index = index
+            array.append(elem)
+            if words.isEmpty { break }
+        }
+        
+        return array
     }
     
     func generateWords() -> [Word] {

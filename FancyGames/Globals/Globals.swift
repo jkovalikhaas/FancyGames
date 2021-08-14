@@ -34,6 +34,11 @@ struct Globals {
     }
     
     //
+    static func randomLetter() -> String {
+        let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
+        return String(letters.randomElement()!)
+    }
+    
     static func randomLetters(size: Int = 10) -> [String] {
         let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
         var array: [String] = []

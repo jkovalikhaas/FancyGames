@@ -117,9 +117,9 @@
 		D812323226C31044009F1D77 /* WordSearch */ = {
 			isa = PBXGroup;
 			children = (
+				D8C59A3F26C6D5F300A0B00B /* Letter.swift */,
 				D812323A26C353EE009F1D77 /* Words.swift */,
 				D812323C26C36AA9009F1D77 /* WordSearch.swift */,
-				D8C59A3F26C6D5F300A0B00B /* Letter.swift */,
 				D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */,
 			);
 			path = WordSearch;

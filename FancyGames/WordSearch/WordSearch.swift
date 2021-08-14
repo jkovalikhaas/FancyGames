@@ -11,11 +11,18 @@ struct WordSearch: View {
     @ObservedObject var letters = Letters()
     @State var selected = [Int]()
 
-    var size: Int = 10
+    var size: Int
     var cells: [GridItem]
     var cellSize: CGFloat
     // Right side of Word Search
     let xOffset: CGFloat = Globals.screenWidth * 0.1
+    
+    init(size: Int, list: [String]) {
+        self.size = size
+        cells =  Array(repeating: .init(.flexible()), count: size)
+        cellSize = (Globals.screenWidth * 0.8) / CGFloat(size)
+        letters.letters = letters.createList(list: list, size: cellSize)
+    }
     
     var selectDrag: some Gesture {
         DragGesture()
@@ -72,12 +79,6 @@ struct WordSearch: View {
             }
     }
     
-    init() {
-        cells =  Array(repeating: .init(.flexible()), count: size)
-        cellSize = (Globals.screenWidth * 0.8) / CGFloat(size)
-        letters.letters = Globals.randomLetters(size: size).map { Letter(letter: $0, size: cellSize) }
-    }
-    
     var body: some View {
         LazyVGrid(columns: cells, spacing: 0) {
             ForEach(letters.letters, id: \.id) { letter in
@@ -92,10 +93,20 @@ struct WordSearch: View {
 
 struct WordSearchContainer: View {
     let title = "Word Search"
+    @ObservedObject var wordController: WordController
+    
+    var size: Int = 10
+    var words = [Word]()
+    
+    init() {
+        wordController = WordController(size: size)
+        words = wordController.used
+        print(words.map { $0.name })
+    }
     
     var body: some View {
         Globals.Header(title: title)
-        WordSearch()
+        WordSearch(size: size, list: wordController.grid)
         Spacer()
     }
 }

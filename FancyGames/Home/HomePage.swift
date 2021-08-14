@@ -34,7 +34,7 @@ struct HomeMenu: View {
     init() {
         items = Globals.createIterable(array: names.allCases.map { $0.rawValue })
     }
-    
+
     func getDestination(name: String) -> some View {
         switch name {
         case names.Games.rawValue:
@@ -49,7 +49,7 @@ struct HomeMenu: View {
     }
     
     var body: some View {
-        return VStack {
+        VStack {
             Globals.Header()
             ForEach(items) { item in
                 NavigationLink(destination: getDestination(name: item.title), tag: String(describing: item), selection: $selection) {

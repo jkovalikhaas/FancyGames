@@ -44,6 +44,13 @@ struct Letter: View, Identifiable {
 class Letters: ObservableObject {
     @Published var letters = [Letter]()
     
+    func createList(list: [String], size: CGFloat) -> [Letter] {
+        return list.map { x in
+            return x.isEmpty ? Letter(letter: Globals.randomLetter(), size: size) :
+                Letter(letter: String(x.first!).uppercased(), size: size, word: Int(String(x.last!))!)
+        }
+    }
+    
     func getLetters() -> [String] {
         return letters.map { $0.letter }
     }
