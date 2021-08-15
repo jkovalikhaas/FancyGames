@@ -97,7 +97,7 @@ struct WordSearch: View {
         }
         let tempWord = letterList.map { $0.letter }.joined(separator: "")
         if wordController.getWords().contains(where: { $0 == tempWord || $0 == String(tempWord.reversed()) }) {
-            wordController.used[nums.first!].found.toggle()
+            wordController.used[nums.first!].found = true
             letters.toggleFound(list: selected)
             if wordController.allFound() {
                 showPopup.toggle()
