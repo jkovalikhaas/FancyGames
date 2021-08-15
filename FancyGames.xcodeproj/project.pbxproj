@@ -19,6 +19,8 @@
 		D812323D26C36AA9009F1D77 /* WordSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = D812323C26C36AA9009F1D77 /* WordSearch.swift */; };
 		D8C59A4026C6D5F300A0B00B /* Letter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A3F26C6D5F300A0B00B /* Letter.swift */; };
 		D8C59A4226C6D64D00A0B00B /* GenerateGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */; };
+		D8C59A4426C84D0500A0B00B /* WordSearchNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A4326C84D0500A0B00B /* WordSearchNode.swift */; };
+		D8C59A4626C87DAC00A0B00B /* WordList.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A4526C87DAC00A0B00B /* WordList.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -36,6 +38,8 @@
 		D812323C26C36AA9009F1D77 /* WordSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearch.swift; sourceTree = "<group>"; };
 		D8C59A3F26C6D5F300A0B00B /* Letter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Letter.swift; sourceTree = "<group>"; };
 		D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerateGrid.swift; sourceTree = "<group>"; };
+		D8C59A4326C84D0500A0B00B /* WordSearchNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchNode.swift; sourceTree = "<group>"; };
+		D8C59A4526C87DAC00A0B00B /* WordList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordList.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -121,6 +125,8 @@
 				D812323A26C353EE009F1D77 /* Words.swift */,
 				D812323C26C36AA9009F1D77 /* WordSearch.swift */,
 				D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */,
+				D8C59A4326C84D0500A0B00B /* WordSearchNode.swift */,
+				D8C59A4526C87DAC00A0B00B /* WordList.swift */,
 			);
 			path = WordSearch;
 			sourceTree = "<group>";
@@ -202,10 +208,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D8C59A4426C84D0500A0B00B /* WordSearchNode.swift in Sources */,
 				D8C59A4226C6D64D00A0B00B /* GenerateGrid.swift in Sources */,
 				D812323B26C353EE009F1D77 /* Words.swift in Sources */,
 				D81231FF26BE14B2009F1D77 /* Persistence.swift in Sources */,
 				D812322F26C1DFBD009F1D77 /* HomePage.swift in Sources */,
+				D8C59A4626C87DAC00A0B00B /* WordList.swift in Sources */,
 				D8C59A4026C6D5F300A0B00B /* Letter.swift in Sources */,
 				D812320226BE14B2009F1D77 /* FancyGames.xcdatamodeld in Sources */,
 				D812323126C2F566009F1D77 /* Globals_Views.swift in Sources */,

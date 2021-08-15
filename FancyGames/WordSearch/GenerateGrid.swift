@@ -7,82 +7,6 @@
 
 import SwiftUI
 
-enum Direction: CaseIterable {
-    case Up, Down, Left, Right, LeftUp, LeftDown, RightUp, RightDown
-    
-    func getDirection(size: Int, i: Int) -> Int {
-        switch self {
-        case .Up:
-            return -(size * i)
-        case .Down:
-            return size * i
-        case .Left:
-            return -i
-        case .Right:
-            return i
-        case .LeftUp:
-            return -i - size * i
-        case .LeftDown:
-            return -i + size * i
-        case .RightUp:
-            return i - size * i
-        case .RightDown:
-            return i + size * i
-        }
-    }
-    
-    func toString() -> String {
-        return String(describing: self)
-    }
-}
-
-struct Node: Identifiable, Equatable {
-    var word: Word
-    var grid: [String]
-    var dirs: [Direction]
-    var positions: [Int]
-    var id = UUID()
-    
-    init(word: Word, size: Int, grid: [String] = []) {
-        self.word = word
-        self.grid = grid.isEmpty ? Array(repeating: "", count: size * size) : grid
-        self.dirs = Direction.allCases.shuffled()
-        self.positions = Array(0...size * size - 1).shuffled()
-    }
-}
-
-class Nodes: ObservableObject {
-    @Published var list = [Node]()
-    
-    func indexOf(node: Node) -> Int {
-        return list.firstIndex { $0.id == node.id }!
-    }
-    
-    func append(_ node: Node) {
-        list.append(node)
-    }
-    
-    func removeLast() {
-        list.removeLast()
-    }
-    
-    func shuffleDirs(node: Node) {
-        let index = indexOf(node: node)
-        list[index].dirs = Direction.allCases.shuffled()
-    }
-    
-    func popDir(node: Node) -> Direction {
-        let index = indexOf(node: node)
-        let dir = list[index].dirs.popLast()
-        return dir!
-    }
-    
-    func removePos(node: Node) {
-        let index = indexOf(node: node)
-        list[index].positions.removeLast()
-    }
-}
-
 struct GridGenerator {
     @ObservedObject var stack = Nodes()
     var words = [Word]()
@@ -111,11 +35,13 @@ struct GridGenerator {
         
         for i in 0..<word.length {
             let index = start + dir.getDirection(size: size, i: i)
-            let letter = String(Array(word.name)[i])
+            let letter = String(Array(word.base)[i])
             // checks interect with other words
             if grid[index] != "" && grid[index] != letter {
                 return nil
             } else {
+                // Adds letter to grid
+                // Appends the word index, this will be used to catch cases where wordsearch contains i.e. Hog and Hedgehog
                 temp[index] = "\(letter)\(word.index)"
             }
         }

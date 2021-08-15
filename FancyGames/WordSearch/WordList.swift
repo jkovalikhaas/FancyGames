@@ -1,0 +1,35 @@
+//
+//  WordList.swift
+//  FancyGames
+//
+//  Created by Joe Kovalk-Haas on 8/14/21.
+//
+
+import SwiftUI
+
+struct WordView: View {
+    var word: Word
+    
+    var body: some View {
+        Text("\(word.index + 1). \(word.name)")
+            .strikethrough(word.found, color: Globals.primaryColor)
+    }
+}
+
+struct WordList: View {
+    var words: [Word]
+    var cells: [GridItem]
+    
+    init(words: [Word]) {
+        self.words = words
+        cells = Array(repeating: .init(.flexible()), count: 2)
+    }
+    
+    var body: some View {
+        LazyVGrid(columns: cells) {
+            ForEach(words, id: \.base) { word in
+                WordView(word: word)
+            }
+        }
+    }
+}

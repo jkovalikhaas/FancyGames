@@ -13,6 +13,7 @@ import SwiftUI
 
 struct Globals {
     static let title = "Fancy Games"
+    static let caps = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
     
     // Static Variables
     static let screenWidth = UIScreen.main.bounds.size.width
@@ -33,19 +34,21 @@ struct Globals {
         case big = 200
     }
     
-    //
+    // Gets random capital letter
     static func randomLetter() -> String {
-        let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
-        return String(letters.randomElement()!)
+        return String(caps.randomElement()!)
     }
     
-    static func randomLetters(size: Int = 10) -> [String] {
-        let letters = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
-        var array: [String] = []
-        (0...size * size - 1).forEach { i in
-            array.append(String(letters.randomElement()!))
-        }
-        return array
+    // Remove non alphebetical characters from string
+    static func removeNonAlpha(s: String) -> String {
+        var temp = s.uppercased()
+        temp.removeAll(where: { !caps.contains($0) })
+        return temp
+    }
+    
+    // check if all contents in an array are homogeneous
+    static func arrayIsHomo(array: [AnyHashable]) -> Bool {
+        return array.allSatisfy { $0 == array.last }
     }
     
     //

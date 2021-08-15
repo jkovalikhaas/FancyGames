@@ -24,6 +24,24 @@ extension Globals {
         }
     }
     
+    struct BasePopup: View {
+        var title: String = "Congratulations"
+        var action: () -> ()
+        
+        var body: some View {
+            VStack {
+                Text(title)
+                    .font(.title)
+                Button("Reset") {
+                    action()
+                }
+            }
+            .padding()
+            .background(Globals.secondaryColor)
+            .modifier(RoundedBorder())
+        }
+    }
+    
     struct RoundedBorder: ViewModifier {
         var radius: CGFloat = 20
         var width: CGFloat = 2

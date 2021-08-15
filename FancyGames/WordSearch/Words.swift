@@ -9,6 +9,7 @@ import SwiftUI
 
 struct Word: Codable, Equatable {
     var name: String
+    var base: String
     var type: String
     var category: [String]
     var length: Int
@@ -43,8 +44,8 @@ class WordController: ObservableObject {
         while array.count < size - 2 {
             var elem: Word = coppied.popLast()!
             if elem.name.count > size || array.contains(elem) { continue }
-            index += 1
             elem.index = index
+            index += 1
             array.append(elem)
             if words.isEmpty { break }
         }
@@ -52,6 +53,7 @@ class WordController: ObservableObject {
         return array
     }
     
+    // Generates Words from json
     func generateWords() -> [Word] {
         let json = Globals.readJSON(fileName: .Animals)
         var array: [Word] = []
@@ -62,9 +64,10 @@ class WordController: ObservableObject {
                     list.forEach { elem in
                         if let val = elem as? [String: String] {
                             if let name = val[WordKeys.name.rawValue] {
-                                array.append(Word(name: name, type: key, category:
-                                                    val[WordKeys.category.rawValue]!.components(separatedBy: ","),
-                                                  length: name.count))
+                                let base = Globals.removeNonAlpha(s: name)
+                                array.append(Word(name: name, base: base, type: key,
+                                                  category: val[WordKeys.category.rawValue]!.components(separatedBy: ","),
+                                                  length: base.count))
                             }
                         }
                     }
@@ -72,5 +75,20 @@ class WordController: ObservableObject {
             }
         }
         return array
+    }
+    
+    func reset() {
+        words.shuffle()
+        used = getUsedWords()
+        grid = GridGenerator(words: used, size: self.size).finalGrid
+    }
+    
+    // checks if all words have been found
+    func allFound() -> Bool {
+        return used.filter { !$0.found }.isEmpty
+    }
+    
+    func getWords() -> [String] {
+        return used.map { $0.base }
     }
 }

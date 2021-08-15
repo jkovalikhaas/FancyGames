@@ -10,24 +10,32 @@ import SwiftUI
 struct WordSearch: View {
     @ObservedObject var letters = Letters()
     @State var selected = [Int]()
-
+    @State var showPopup: Bool = false
+    
     var size: Int
     var cells: [GridItem]
     var cellSize: CGFloat
-    // Right side of Word Search
-    let xOffset: CGFloat = Globals.screenWidth * 0.1
+    var wordController: WordController
+    let coordSpace = "wordsearch"
     
-    init(size: Int, list: [String]) {
+    init(size: Int, controller: WordController) {
         self.size = size
         cells =  Array(repeating: .init(.flexible()), count: size)
         cellSize = (Globals.screenWidth * 0.8) / CGFloat(size)
-        letters.letters = letters.createList(list: list, size: cellSize)
+        wordController = controller
+        letters.letters = letters.createList(list: controller.grid, size: cellSize)
+    }
+
+    func reset() {
+        wordController.reset()
+        letters.letters = letters.createList(list: wordController.grid, size: cellSize)
+        showPopup.toggle()
     }
     
     var selectDrag: some Gesture {
-        DragGesture()
+        DragGesture(coordinateSpace: .named(coordSpace))
             .onChanged { value in
-                let startX = Int(((value.startLocation.x - xOffset) / cellSize).rounded(.down))
+                let startX = Int((value.startLocation.x / cellSize).rounded(.down))
                 let startY = Int((value.startLocation.y / cellSize).rounded(.down))
                 let startIndex = startX + startY * size
                 // Return if either starting coordinate is out of bounds
@@ -35,7 +43,7 @@ struct WordSearch: View {
                     return
                 }
                 
-                let currentX = Int(((value.location.x - xOffset) / cellSize).rounded(.down))
+                let currentX = Int((value.location.x / cellSize).rounded(.down))
                 let currentY = Int((value.location.y / cellSize).rounded(.down))
                 // return if any click values are out of bounds
                 if currentX < 0 || currentX > size - 1 || currentY < 0 || currentY > size - 1 {
@@ -75,19 +83,50 @@ struct WordSearch: View {
                 letters.updateColor(list: selected, color: .Selected)
             }
             .onEnded { value in
-                letters.updateColor(list: selected)
+                letters.updateColor(list: selected, color: checkFound() ? .Found : .Base)
             }
     }
     
+    // returns true if Selected "finds" a string
+    // if true marks found word true
+    func checkFound() -> Bool {
+        let letterList = letters.getLetters(list: selected)
+        let nums = letterList.map { $0.word }
+        if !Globals.arrayIsHomo(array: nums) && !nums.contains(-1) {
+            return false
+        }
+        let tempWord = letterList.map { $0.letter }.joined(separator: "")
+        if wordController.getWords().contains(where: { $0 == tempWord || $0 == String(tempWord.reversed()) }) {
+            wordController.used[nums.first!].found.toggle()
+            letters.toggleFound(list: selected)
+            if wordController.allFound() {
+                showPopup.toggle()
+            }
+            return true
+        }
+        return false
+    }
+    
     var body: some View {
-        LazyVGrid(columns: cells, spacing: 0) {
-            ForEach(letters.letters, id: \.id) { letter in
-                letter
+        ZStack {
+            VStack {
+                LazyVGrid(columns: cells, spacing: 0) {
+                    ForEach(letters.letters, id: \.id) { letter in
+                        letter
+                    }
+                }
+                .aspectRatio(1.0, contentMode: .fit)
+                .frame(width: nil)
+                .coordinateSpace(name: coordSpace)
+                .gesture(selectDrag)
+                Spacer()
+                WordList(words: wordController.used)
+                Spacer()
+            }
+            if showPopup {
+                Globals.BasePopup(action: reset)
             }
         }
-        .aspectRatio(1.0, contentMode: .fit)
-        .frame(width: nil)
-        .gesture(selectDrag)
     }
 }
 
@@ -96,17 +135,15 @@ struct WordSearchContainer: View {
     @ObservedObject var wordController: WordController
     
     var size: Int = 10
-    var words = [Word]()
     
     init() {
         wordController = WordController(size: size)
-        words = wordController.used
-        print(words.map { $0.name })
     }
     
     var body: some View {
-        Globals.Header(title: title)
-        WordSearch(size: size, list: wordController.grid)
-        Spacer()
+        VStack {
+            Globals.Header(title: title)
+            WordSearch(size: size, controller: wordController)
+        }
     }
 }
