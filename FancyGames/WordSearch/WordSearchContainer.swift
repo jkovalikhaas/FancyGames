@@ -15,9 +15,13 @@ struct WordSearchSlider: View {
     let max = 16.0
     
     var body: some View {
-        Slider(value: $size, in: min...max, step: 2)
-        .onChange(of: size) { x in
-            action()
+        HStack {
+            Text(String(Int(min)))
+            Slider(value: $size, in: min...max, step: 2)
+            .onChange(of: size) { x in
+                action()
+            }
+            Text(String(Int(max)))
         }
         .padding(.horizontal)
     }
