@@ -13,6 +13,7 @@ struct WordView: View {
     var body: some View {
         Text("\(word.index + 1). \(word.name)")
             .strikethrough(word.found, color: Globals.primaryColor)
+            .foregroundColor(Globals.primaryColor)
     }
 }
 

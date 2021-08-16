@@ -124,7 +124,7 @@ struct WordSearch: View {
                 Spacer()
             }
             if showPopup {
-                Globals.BasePopup(action: reset)
+                BasePopup(action: reset)
             }
         }
     }
@@ -134,16 +134,18 @@ struct WordSearchContainer: View {
     let title = "Word Search"
     @ObservedObject var wordController: WordController
     
-    var size: Int = 10
+    var size: Int = 16
     
     init() {
         wordController = WordController(size: size)
     }
     
     var body: some View {
+        Spacer()
         VStack {
-            Globals.Header(title: title)
             WordSearch(size: size, controller: wordController)
         }
+        .background(Globals.secondaryColor)
+        .navigationBarTitle(title, displayMode: .automatic)
     }
 }

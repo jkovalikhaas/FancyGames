@@ -37,6 +37,7 @@ struct Letter: View, Identifiable {
             .frame(width: size, height: size, alignment: .center)
             .overlay(
                 Text(letter.uppercased())
+                    .foregroundColor(.black)
                     .font(.body)
             )
     }

@@ -50,17 +50,18 @@ struct HomeMenu: View {
     
     var body: some View {
         VStack {
-            Globals.Header()
+            Header()
             ForEach(items) { item in
                 NavigationLink(destination: getDestination(name: item.title), tag: String(describing: item), selection: $selection) {
                     Text(item.title)
                 }
-                .modifier(Globals.BaseModifier(size: .big))
+                .modifier(BaseModifier(size: .big))
                 Spacer()
             }
             .id(UUID())
             Spacer()
         }
+        .background(Globals.secondaryColor)
     }
 }
 
@@ -70,5 +71,6 @@ struct HomePage: View {
         NavigationView {
             HomeMenu()
         }
+        .background(Globals.secondaryColor)
     }
 }
