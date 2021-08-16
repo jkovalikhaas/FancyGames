@@ -123,6 +123,7 @@ struct WordSearch: View {
                 WordList(words: wordController.used)
                 Spacer()
             }
+            .padding(.top)
             if showPopup {
                 BasePopup(action: reset)
             }
@@ -134,18 +135,27 @@ struct WordSearchContainer: View {
     let title = "Word Search"
     @ObservedObject var wordController: WordController
     
-    var size: Int = 16
+    var size: Int = 12
     
     init() {
         wordController = WordController(size: size)
     }
     
     var body: some View {
-        Spacer()
-        VStack {
-            WordSearch(size: size, controller: wordController)
+        ZStack {
+            Globals.secondaryColor.ignoresSafeArea()
+            VStack {
+                WordSearch(size: size, controller: wordController)
+            }
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .principal) {
+                    Text(title)
+                        .foregroundColor(Globals.primaryColor)
+                        .font(.title.bold())
+                        .accessibilityAddTraits(.isHeader)
+                }
+            }
         }
-        .background(Globals.secondaryColor)
-        .navigationBarTitle(title, displayMode: .automatic)
     }
 }

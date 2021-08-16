@@ -68,9 +68,14 @@ struct HomeMenu: View {
 struct HomePage: View {
     
     var body: some View {
-        NavigationView {
-            HomeMenu()
+        ZStack {
+            Globals.secondaryColor.ignoresSafeArea()
+            VStack {
+                NavigationView {
+                    HomeMenu()
+                }
+                .accentColor(Globals.primaryColor)
+            }
         }
-        .background(Globals.secondaryColor)
     }
 }

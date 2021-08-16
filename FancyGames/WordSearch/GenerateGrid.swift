@@ -37,7 +37,7 @@ struct GridGenerator {
             let index = start + dir.getDirection(size: size, i: i)
             let letter = String(Array(word.base)[i])
             // checks interect with other words
-            if grid[index] != "" && grid[index] != letter {
+            if grid[index] != "" && !grid[index].contains(letter){
                 return nil
             } else {
                 // Adds letter to grid

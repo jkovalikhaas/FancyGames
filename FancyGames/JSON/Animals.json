@@ -195,6 +195,7 @@
         {"name": "Sea Lion", "category": "Mammal,Marine"},
         {"name": "Beaver", "category": "Mammal"},
         {"name": "Quail", "category": "Bird"},
+        {"name": "Hellbender", "category": "Amphibian"},
         {"name": "Llama", "category": "Mammal"}
     ]
 }
