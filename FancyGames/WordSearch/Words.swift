@@ -77,10 +77,11 @@ class WordController: ObservableObject {
         return array
     }
     
-    func reset() {
+    func reset(size: Int = 10) {
+        self.size = size
         words.shuffle()
         used = getUsedWords()
-        grid = GridGenerator(words: used, size: self.size).finalGrid
+        grid = GridGenerator(words: used, size: size).finalGrid
     }
     
     // checks if all words have been found

@@ -38,29 +38,3 @@ struct BasePopup: View {
         .modifier(RoundedBorder())
     }
 }
-
-struct RoundedBorder: ViewModifier {
-    var radius: CGFloat = 20
-    var width: CGFloat = 2
-    
-    func body(content: Content) -> some View {
-        content
-            .overlay(
-                RoundedRectangle(cornerRadius: radius)
-                    .stroke(Globals.primaryColor, lineWidth: width)
-            )
-    }
-}
-
-struct BaseModifier: ViewModifier {
-    var size: Globals.SizeType = Globals.SizeType.medium
-
-    func body(content: Content) -> some View {
-        content
-            .frame(width: size.rawValue)
-            .foregroundColor(Globals.primaryColor)
-            .background(Globals.secondaryColor)
-            .padding()
-            .modifier(RoundedBorder())
-    }
-}
