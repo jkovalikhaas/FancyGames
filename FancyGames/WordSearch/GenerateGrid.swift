@@ -37,12 +37,16 @@ struct GridGenerator {
             let index = start + dir.getDirection(size: size, i: i)
             let letter = String(Array(word.base)[i])
             // checks interect with other words
-            if grid[index] != "" && !grid[index].contains(letter){
+            if grid[index] != "" && !grid[index].contains(letter) {
                 return nil
             } else {
                 // Adds letter to grid
                 // Appends the word index, this will be used to catch cases where wordsearch contains i.e. Hog and Hedgehog
-                temp[index] = "\(letter)\(word.index)"
+                if grid[index].contains(letter) {
+                    temp[index].append(String(word.index))
+                } else {
+                    temp[index] = "\(letter)\(word.index)"
+                }
             }
         }
 

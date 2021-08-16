@@ -30,6 +30,10 @@ struct Letter: View, Identifiable {
     var word: Int
     var found: Bool = false
     
+    func setColor(color: ColorType) {
+        self.color = color
+    }
+    
     var body: some View {
         RoundedRectangle(cornerRadius: 4)
             .stroke(Globals.primaryColor, lineWidth: 1)
@@ -52,7 +56,13 @@ class Letters: ObservableObject {
             if x.isEmpty {
                 return Letter(letter: Globals.randomLetter(), size: size, word: -1)
             } else {
-                return Letter(letter: String(x.first!).uppercased(), size: size, word: Int(String(x.last!))!)
+                var temp = x
+                let letter = String(temp.removeFirst()).uppercased()
+                if temp.first == "0" {
+                    temp.removeFirst()
+                    temp.append("0")
+                }
+                return Letter(letter: letter, size: size, word: Int(String(temp))!)
             }
         }
     }
@@ -74,15 +84,13 @@ class Letters: ObservableObject {
     func updateColor(list: [Int], color: ColorType = .Base) {
         for x in 0..<self.letters.count {
             let temp = self.letters[x]
+            var tempColor = temp.color
             if list.contains(x) {
-                let color = temp.found && color != .Selected ? .Found : color
-                self.letters[x] = Letter(color: color, letter: temp.letter, size: temp.size, word: temp.word, found: temp.found)
+                tempColor = temp.found && color != .Selected ? .Found : color
             } else if temp.color == .Selected {
-                let color: ColorType = temp.found ? .Found : .Base
-                self.letters[x] = Letter(color: color, letter: temp.letter, size: temp.size, word: temp.word, found: temp.found)
-            } else {
-                self.letters[x] = temp
+                tempColor = temp.found ? .Found : .Base
             }
+            letters[x] = Letter(color: tempColor, letter: temp.letter, size: temp.size, word: temp.word, found: temp.found)
         }
     }
 }

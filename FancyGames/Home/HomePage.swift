@@ -49,33 +49,31 @@ struct HomeMenu: View {
     }
     
     var body: some View {
-        VStack {
-            Header()
-            ForEach(items) { item in
-                NavigationLink(destination: getDestination(name: item.title), tag: String(describing: item), selection: $selection) {
-                    Text(item.title)
+        ZStack {
+            Globals.secondaryColor.ignoresSafeArea()
+            VStack {
+                Header()
+                ForEach(items) { item in
+                    NavigationLink(destination: getDestination(name: item.title), tag: String(describing: item), selection: $selection) {
+                        Text(item.title)
+                    }
+                    .modifier(BaseModifier(size: .big))
+                    Spacer()
                 }
-                .modifier(BaseModifier(size: .big))
+                .id(UUID())
                 Spacer()
             }
-            .id(UUID())
-            Spacer()
+            .background(Globals.secondaryColor)
         }
-        .background(Globals.secondaryColor)
     }
 }
 
 struct HomePage: View {
     
     var body: some View {
-        ZStack {
-            Globals.secondaryColor.ignoresSafeArea()
-            VStack {
-                NavigationView {
-                    HomeMenu()
-                }
-                .accentColor(Globals.primaryColor)
-            }
+        NavigationView {
+            HomeMenu()
         }
+        .accentColor(Globals.primaryColor)
     }
 }

@@ -91,14 +91,17 @@ struct WordSearch: View {
     // if true marks found word true
     func checkFound() -> Bool {
         let letterList = letters.getLetters(list: selected)
-        let nums = letterList.map { $0.word }
-        if !Globals.arrayIsHomo(array: nums) && !nums.contains(-1) {
-            return false
-        }
+        // build word from letters
         let tempWord = letterList.map { $0.letter }.joined(separator: "")
-        if wordController.getWords().contains(where: { $0 == tempWord || $0 == String(tempWord.reversed()) }) {
-            wordController.used[nums.first!].found = true
+        // check if selected word is a word in list
+        if let foundWord = wordController.used.first(where: { $0.base == tempWord || $0.base == String(tempWord.reversed()) }) {
+            let nums = letterList.map { $0.word }
+            // checks if all nums match foundWord's index
+            if !nums.filter({ !String($0).contains(String(foundWord.index)) }).isEmpty && !nums.contains(-1) {
+                return false
+            }
             letters.toggleFound(list: selected)
+            wordController.used[foundWord.index].found = true
             if wordController.allFound() {
                 showPopup.toggle()
             }
@@ -135,7 +138,7 @@ struct WordSearchContainer: View {
     let title = "Word Search"
     @ObservedObject var wordController: WordController
     
-    var size: Int = 12
+    var size: Int = 10
     
     init() {
         wordController = WordController(size: size)
