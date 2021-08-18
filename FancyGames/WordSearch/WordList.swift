@@ -7,6 +7,26 @@
 
 import SwiftUI
 
+struct WordSearchSlider: View {
+    @Binding var size: Double
+    var action: () -> ()
+    
+    let min = 10.0
+    let max = 16.0
+    
+    var body: some View {
+        HStack {
+            Text(String(Int(min)))
+            Slider(value: $size, in: min...max, step: 2)
+            .onChange(of: size) { x in
+                action()
+            }
+            Text(String(Int(max)))
+        }
+        .padding(.horizontal)
+    }
+}
+
 struct WordView: View {
     var word: Word
     
