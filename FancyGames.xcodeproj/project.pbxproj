@@ -23,6 +23,7 @@
 		D8C59A4E26C9FFD200A0B00B /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A4D26C9FFD200A0B00B /* Views.swift */; };
 		D8EAFD5B26CAF1E200BC9FCA /* ViewModifiers.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD5A26CAF1E200BC9FCA /* ViewModifiers.swift */; };
 		D8EAFD5D26CB0DFC00BC9FCA /* WordSearchContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD5C26CB0DFC00BC9FCA /* WordSearchContainer.swift */; };
+		D8EAFD5F26CCA37400BC9FCA /* WordSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD5E26CCA37400BC9FCA /* WordSearch.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -44,6 +45,7 @@
 		D8C59A4D26C9FFD200A0B00B /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
 		D8EAFD5A26CAF1E200BC9FCA /* ViewModifiers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModifiers.swift; sourceTree = "<group>"; };
 		D8EAFD5C26CB0DFC00BC9FCA /* WordSearchContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchContainer.swift; sourceTree = "<group>"; };
+		D8EAFD5E26CCA37400BC9FCA /* WordSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearch.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -128,6 +130,7 @@
 			isa = PBXGroup;
 			children = (
 				D8EAFD5C26CB0DFC00BC9FCA /* WordSearchContainer.swift */,
+				D8EAFD5E26CCA37400BC9FCA /* WordSearch.swift */,
 				D812323A26C353EE009F1D77 /* Words.swift */,
 				D8C59A3F26C6D5F300A0B00B /* Letter.swift */,
 				D8C59A4526C87DAC00A0B00B /* WordList.swift */,
@@ -222,6 +225,7 @@
 				D812322F26C1DFBD009F1D77 /* HomePage.swift in Sources */,
 				D8C59A4626C87DAC00A0B00B /* WordList.swift in Sources */,
 				D8C59A4026C6D5F300A0B00B /* Letter.swift in Sources */,
+				D8EAFD5F26CCA37400BC9FCA /* WordSearch.swift in Sources */,
 				D812320226BE14B2009F1D77 /* FancyGames.xcdatamodeld in Sources */,
 				D8C59A4C26C9F87300A0B00B /* NavBar.swift in Sources */,
 				D8C59A4E26C9FFD200A0B00B /* Views.swift in Sources */,
@@ -365,7 +369,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.01.12;
+				MARKETING_VERSION = 0.01.14;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
@@ -388,7 +392,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.01.12;
+				MARKETING_VERSION = 0.01.14;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;

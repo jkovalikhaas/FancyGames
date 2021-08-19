@@ -34,6 +34,7 @@ struct WordView: View {
         Text("\(word.index + 1). \(word.name)")
             .strikethrough(word.found, color: Globals.primaryColor)
             .foregroundColor(Globals.primaryColor)
+            .frame(width: Globals.screenWidth * 0.35, height: nil, alignment: .leading)
     }
 }
 
@@ -52,5 +53,6 @@ struct WordList: View {
                 WordView(word: word)
             }
         }
+        .frame(width: Globals.screenWidth * 0.75, height: nil, alignment: .center)
     }
 }

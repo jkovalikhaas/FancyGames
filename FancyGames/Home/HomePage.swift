@@ -56,8 +56,8 @@ struct HomeMenu: View {
                 ForEach(items) { item in
                     NavigationLink(destination: getDestination(name: item.title), tag: String(describing: item), selection: $selection) {
                         Text(item.title)
+                            .modifier(BaseModifier(size: .big))
                     }
-                    .modifier(BaseModifier(size: .big))
                     Spacer()
                 }
                 .id(UUID())

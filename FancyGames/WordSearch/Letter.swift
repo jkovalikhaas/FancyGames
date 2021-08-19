@@ -67,6 +67,10 @@ class Letters: ObservableObject {
         }
     }
     
+    func initLetters(list: [String], size: CGFloat) {
+        letters = createList(list: list, size: size)
+    }
+    
     func getLetters() -> [String] {
         return letters.map { $0.letter }
     }
