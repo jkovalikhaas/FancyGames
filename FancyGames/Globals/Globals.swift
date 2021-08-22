@@ -20,18 +20,50 @@ struct Globals {
     static let screenHeight = UIScreen.main.bounds.size.height
     static let screenSize = UIScreen.main.bounds.size
     
-    static let primaryColor = Color.black
-    static let secondaryColor = Color.white
-    
     // Enums
     enum FileName: String {
         case Animals = "Animals"
     }
     
-    enum SizeType: CGFloat {
-        case small = 50
-        case medium = 100
-        case big = 200
+    enum SizeType {
+        case small, medium, big
+        
+        func getDimensions() -> (CGFloat, CGFloat) {
+            let wide: CGFloat = Globals.screenWidth * 0.8
+            let thin: CGFloat = Globals.screenWidth * 0.35
+            let tall: CGFloat = Globals.screenHeight / 4
+            let short: CGFloat = Globals.screenHeight / 16
+            
+            switch self {
+            case .small:
+                return (thin, short)
+            case .medium:
+                return (wide, short)
+            case .big:
+                return (wide, tall)
+            }
+        }
+    }
+    
+    //
+    static func getPalette(theme: ColorTheme = .Base) -> Palette {
+        return theme.getPalette()
+    }
+    
+    //
+    static func findPalette(_ name: String) -> Palette {
+        switch name {
+        case ColorTheme.Base.rawValue:
+            return ColorTheme.Base.getPalette()
+        case ColorTheme.Dark.rawValue:
+            return ColorTheme.Dark.getPalette()
+        case ColorTheme.Blue.rawValue:
+            return ColorTheme.Blue.getPalette()
+        case ColorTheme.DarkBlue.rawValue:
+            return ColorTheme.DarkBlue.getPalette()
+        default:
+            return ColorTheme.Base.getPalette()
+        }
     }
     
     // Gets random capital letter

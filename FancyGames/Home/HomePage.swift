@@ -21,7 +21,10 @@ struct Test: View {
 }
 
 struct HomeMenu: View {
+    @EnvironmentObject var colorSource: ColorSource
+    
     @State private var selection: String?
+    @State private var showColor: Bool = false
     
     var items: [Globals.BaseIterator]
     
@@ -34,7 +37,7 @@ struct HomeMenu: View {
     init() {
         items = Globals.createIterable(array: names.allCases.map { $0.rawValue })
     }
-
+    
     func getDestination(name: String) -> some View {
         switch name {
         case names.Games.rawValue:
@@ -50,30 +53,41 @@ struct HomeMenu: View {
     
     var body: some View {
         ZStack {
-            Globals.secondaryColor.ignoresSafeArea()
+            colorSource.selectedTheme.secondary.ignoresSafeArea()
             VStack {
                 Header()
+                Text("Theme")
+                    .foregroundColor(colorSource.selectedTheme.primary)
+                    .modifier(BaseModifier(size: .small))
+                    .onTapGesture {
+                        showColor = true
+                    }
                 ForEach(items) { item in
                     NavigationLink(destination: getDestination(name: item.title), tag: String(describing: item), selection: $selection) {
                         Text(item.title)
-                            .modifier(BaseModifier(size: .big))
+                            .modifier(BaseModifier())
                     }
                     Spacer()
                 }
                 .id(UUID())
                 Spacer()
             }
-            .background(Globals.secondaryColor)
+            .background(colorSource.selectedTheme.secondary)
+            if showColor {
+                ThemePicker(showing: $showColor)
+            }
         }
     }
 }
 
 struct HomePage: View {
+    @EnvironmentObject var colorSource: ColorSource
     
     var body: some View {
         NavigationView {
             HomeMenu()
         }
-        .accentColor(Globals.primaryColor)
+        .navigationBarColor(UIColor(colorSource.selectedTheme.secondary))
+        .accentColor(colorSource.selectedTheme.primary)
     }
 }

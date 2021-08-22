@@ -8,6 +8,7 @@
 import SwiftUI
 
 struct BaseNavBar: ViewModifier {
+    @EnvironmentObject var colorSource: ColorSource
     var title: String
     
     func body(content: Content) -> some View {
@@ -16,7 +17,7 @@ struct BaseNavBar: ViewModifier {
             .toolbar {
                 ToolbarItem(placement: .principal) {
                     Text(title)
-                        .foregroundColor(Globals.primaryColor)
+                        .foregroundColor(colorSource.selectedTheme.primary)
                         .font(.title.bold())
                         .accessibilityAddTraits(.isHeader)
                 }
@@ -25,39 +26,37 @@ struct BaseNavBar: ViewModifier {
 }
 
 struct BaseView: ViewModifier {
+    @EnvironmentObject var colorSource: ColorSource
     var title: String
     
     func body(content: Content) -> some View {
         ZStack {
-            Globals.secondaryColor.ignoresSafeArea()
+            colorSource.selectedTheme.secondary.ignoresSafeArea()
             content
                 .modifier(BaseNavBar(title: title))
         }
     }
 }
 
-struct RoundedBorder: ViewModifier {
+struct BaseModifier: ViewModifier {
+    @EnvironmentObject var colorSource: ColorSource
+    
     var radius: CGFloat = 20
     var width: CGFloat = 2
+    var size: Globals.SizeType = .medium
+    @State var foreground: Color? = nil
+    @State var background: Color? = nil
     
     func body(content: Content) -> some View {
-        content
+        RoundedRectangle(cornerRadius: radius)
+            .fill(background == nil ? colorSource.selectedTheme.secondary : background!)
+            .frame(width: size.getDimensions().0, height: size.getDimensions().1)
             .overlay(
                 RoundedRectangle(cornerRadius: radius)
-                    .stroke(Globals.primaryColor, lineWidth: width)
+                    .stroke(foreground == nil ? colorSource.selectedTheme.primary : foreground!, lineWidth: width)
+                    .overlay(
+                        content
+                    )
             )
-    }
-}
-
-struct BaseModifier: ViewModifier {
-    var size: Globals.SizeType = Globals.SizeType.medium
-
-    func body(content: Content) -> some View {
-        content
-            .frame(width: size.rawValue)
-            .foregroundColor(Globals.primaryColor)
-            .background(Globals.secondaryColor)
-            .padding()
-            .modifier(RoundedBorder())
     }
 }

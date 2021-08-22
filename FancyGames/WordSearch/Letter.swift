@@ -10,39 +10,44 @@ import SwiftUI
 enum ColorType {
     case Base, Selected, Found
     
-    func toColor() -> Color {
+    func toColor(palette: Palette) -> Color {
         switch self {
         case .Base:
-            return Globals.secondaryColor
+            return palette.secondary
         case .Selected:
-            return Color.gray
+            return palette.detail
         case .Found:
-            return Color.red
+            return palette.highlight
         }
     }
 }
 
 struct Letter: View, Identifiable {
+    @EnvironmentObject var colorSource: ColorSource
     @State var color: ColorType = .Base
     var id = UUID()
     var letter: String
     var size: CGFloat
     var word: Int
     var found: Bool = false
+    var radius: CGFloat = 4
     
     func setColor(color: ColorType) {
         self.color = color
     }
     
     var body: some View {
-        RoundedRectangle(cornerRadius: 4)
-            .stroke(Globals.primaryColor, lineWidth: 1)
-            .background(color.toColor())
+        RoundedRectangle(cornerRadius: radius)
+            .fill(color.toColor(palette: colorSource.selectedTheme))
             .frame(width: size, height: size, alignment: .center)
             .overlay(
-                Text(letter.uppercased())
-                    .foregroundColor(.black)
-                    .font(.body)
+                RoundedRectangle(cornerRadius: radius)
+                    .stroke(colorSource.selectedTheme.primary, lineWidth: 1)
+                    .overlay(
+                        Text(letter.uppercased())
+                            .foregroundColor(colorSource.selectedTheme.primary)
+                            .font(.body)
+                    )
             )
     }
 }

@@ -24,6 +24,9 @@
 		D8EAFD5B26CAF1E200BC9FCA /* ViewModifiers.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD5A26CAF1E200BC9FCA /* ViewModifiers.swift */; };
 		D8EAFD5D26CB0DFC00BC9FCA /* WordSearchContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD5C26CB0DFC00BC9FCA /* WordSearchContainer.swift */; };
 		D8EAFD5F26CCA37400BC9FCA /* WordSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD5E26CCA37400BC9FCA /* WordSearch.swift */; };
+		D8EAFD6126CEB1F100BC9FCA /* ColorController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6026CEB1F100BC9FCA /* ColorController.swift */; };
+		D8EAFD6326CEB9ED00BC9FCA /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6226CEB9ED00BC9FCA /* Extensions.swift */; };
+		D8EAFD6526D03CD900BC9FCA /* AppStorages.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6426D03CD900BC9FCA /* AppStorages.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -46,6 +49,9 @@
 		D8EAFD5A26CAF1E200BC9FCA /* ViewModifiers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModifiers.swift; sourceTree = "<group>"; };
 		D8EAFD5C26CB0DFC00BC9FCA /* WordSearchContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchContainer.swift; sourceTree = "<group>"; };
 		D8EAFD5E26CCA37400BC9FCA /* WordSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearch.swift; sourceTree = "<group>"; };
+		D8EAFD6026CEB1F100BC9FCA /* ColorController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorController.swift; sourceTree = "<group>"; };
+		D8EAFD6226CEB9ED00BC9FCA /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		D8EAFD6426D03CD900BC9FCA /* AppStorages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStorages.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -98,6 +104,9 @@
 				D8C59A4B26C9F87300A0B00B /* NavBar.swift */,
 				D8C59A4D26C9FFD200A0B00B /* Views.swift */,
 				D8EAFD5A26CAF1E200BC9FCA /* ViewModifiers.swift */,
+				D8EAFD6026CEB1F100BC9FCA /* ColorController.swift */,
+				D8EAFD6226CEB9ED00BC9FCA /* Extensions.swift */,
+				D8EAFD6426D03CD900BC9FCA /* AppStorages.swift */,
 			);
 			path = Globals;
 			sourceTree = "<group>";
@@ -218,8 +227,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				D8C59A4426C84D0500A0B00B /* WordSearchNode.swift in Sources */,
+				D8EAFD6526D03CD900BC9FCA /* AppStorages.swift in Sources */,
 				D8EAFD5B26CAF1E200BC9FCA /* ViewModifiers.swift in Sources */,
 				D8C59A4226C6D64D00A0B00B /* GenerateGrid.swift in Sources */,
+				D8EAFD6126CEB1F100BC9FCA /* ColorController.swift in Sources */,
 				D812323B26C353EE009F1D77 /* Words.swift in Sources */,
 				D81231FF26BE14B2009F1D77 /* Persistence.swift in Sources */,
 				D812322F26C1DFBD009F1D77 /* HomePage.swift in Sources */,
@@ -230,6 +241,7 @@
 				D8C59A4C26C9F87300A0B00B /* NavBar.swift in Sources */,
 				D8C59A4E26C9FFD200A0B00B /* Views.swift in Sources */,
 				D812322626BF2FF6009F1D77 /* Globals.swift in Sources */,
+				D8EAFD6326CEB9ED00BC9FCA /* Extensions.swift in Sources */,
 				D81231F626BE14AF009F1D77 /* FancyGamesApp.swift in Sources */,
 				D8EAFD5D26CB0DFC00BC9FCA /* WordSearchContainer.swift in Sources */,
 			);
@@ -369,7 +381,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.01.14;
+				MARKETING_VERSION = 0.01.15;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
@@ -392,7 +404,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.01.14;
+				MARKETING_VERSION = 0.01.15;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;

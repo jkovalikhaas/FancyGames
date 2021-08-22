@@ -8,33 +8,35 @@
 import SwiftUI
 
 struct Header: View {
+    @EnvironmentObject var colorSource: ColorSource
     var title: String = Globals.title
     
     var body: some View {
         Text(title)
-            .foregroundColor(Globals.primaryColor)
+            .foregroundColor(colorSource.selectedTheme.primary)
             .font(.title)
             .bold()
-            .background(Globals.secondaryColor)
+            .background(colorSource.selectedTheme.secondary)
         Spacer()
     }
 }
 
 struct BasePopup: View {
+    @EnvironmentObject var colorSource: ColorSource
     var title: String = "Congratulations"
     var action: () -> ()
     
     var body: some View {
         VStack {
             Text(title)
-                .foregroundColor(Globals.primaryColor)
+                .foregroundColor(colorSource.selectedTheme.primary)
                 .font(.title)
             Button("Reset") {
                 action()
             }
         }
         .padding()
-        .background(Globals.secondaryColor)
-        .modifier(RoundedBorder())
+        .background(colorSource.selectedTheme.secondary)
+        .modifier(BaseModifier(size: .big))
     }
 }

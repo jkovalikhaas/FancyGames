@@ -8,6 +8,7 @@
 import SwiftUI
 
 struct WordSearchSlider: View {
+    @EnvironmentObject var colorSource: ColorSource
     @Binding var size: Double
     var action: () -> ()
     
@@ -17,23 +18,26 @@ struct WordSearchSlider: View {
     var body: some View {
         HStack {
             Text(String(Int(min)))
+                .foregroundColor(colorSource.selectedTheme.primary)
             Slider(value: $size, in: min...max, step: 2)
             .onChange(of: size) { x in
                 action()
             }
             Text(String(Int(max)))
+                .foregroundColor(colorSource.selectedTheme.primary)
         }
         .padding(.horizontal)
     }
 }
 
 struct WordView: View {
+    @EnvironmentObject var colorSource: ColorSource
     var word: Word
     
     var body: some View {
         Text("\(word.index + 1). \(word.name)")
-            .strikethrough(word.found, color: Globals.primaryColor)
-            .foregroundColor(Globals.primaryColor)
+            .strikethrough(word.found, color: colorSource.selectedTheme.primary)
+            .foregroundColor(colorSource.selectedTheme.primary)
             .frame(width: Globals.screenWidth * 0.35, height: nil, alignment: .leading)
     }
 }
