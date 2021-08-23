@@ -28,8 +28,14 @@ struct Palette {
 enum ColorTheme: String, CaseIterable {
     case Base = "Base"
     case Dark = "Dark Base"
+    case Red = "Red"
+    case DarkRed = "Dark Red"
+    case Green = "Green"
+    case DarkGreen = "Dark Green"
     case Blue = "Blue"
     case DarkBlue = "Dark Blue"
+    case Purple = "Purple"
+    case DarkPurple = "Dark Purple"
     
     func getPalette() -> Palette {
         switch self {
@@ -43,6 +49,21 @@ enum ColorTheme: String, CaseIterable {
                            highlight: Color(hex: 0x06bee1), detail: Color(hex: 0x1768ac), title: self.rawValue)
         case .DarkBlue:
             return ColorTheme.Blue.getPalette().dark()
+        case .Purple:
+            return Palette(primary: Color(hex: 0x10002b), secondary: Color(hex: 0xe0aaff), tertiary: Color(hex: 0x9d4edd),
+                           highlight: Color(hex: 0xc77dff), detail: Color(hex: 0x3c096c), title: self.rawValue)
+        case .DarkPurple:
+            return ColorTheme.Purple.getPalette().dark()
+        case .Red:
+            return Palette(primary: Color(hex: 0x590d22), secondary: Color(hex: 0xefff0f3), tertiary: Color(hex: 0xff4d6d),
+                           highlight: Color(hex: 0xffb3c1), detail: Color(hex: 0xa4133c), title: self.rawValue)
+        case .DarkRed:
+            return ColorTheme.Red.getPalette().dark()
+        case .Green:
+            return Palette(primary: Color(hex: 0x007f5f), secondary: Color(hex: 0xdddf00), tertiary: Color(hex: 0xaacc00),
+                           highlight: Color(hex: 0xFFFFAD), detail: Color(hex: 0x55a630), title: self.rawValue)
+        case .DarkGreen:
+            return ColorTheme.Green.getPalette().dark()
         }
     }
 }
@@ -56,23 +77,21 @@ struct ThemePicker: View {
     var cells: [GridItem] = Array(repeating: .init(.flexible()), count: 2)
     
     var body: some View {
-        VStack {
-            Text(title)
-                .foregroundColor(colorSource.selectedTheme.primary)
-                .font(.title)
+        ScrollView {
             LazyVGrid(columns: cells) {
                 ForEach(ColorTheme.allCases, id: \.self) { item in
                     Text(item.getPalette().title)
                         .foregroundColor(item.getPalette().primary)
-                        .modifier(BaseModifier(size: .small,
-                                               foreground: item.getPalette().primary, background: item.getPalette().secondary))
+                        .modifier(BaseModifier(size: .small, foreground: item.getPalette().primary,
+                                               background: item.getPalette().secondary))
                         .onTapGesture {
                             showing = false
                             colorSource.colorTheme = item.rawValue
                         }
                 }
             }
+            .padding(.vertical)
         }
-        .modifier(BaseModifier(size: .big))
+        .modifier(BasePopup())
     }
 }

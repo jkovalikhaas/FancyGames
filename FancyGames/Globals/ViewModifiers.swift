@@ -44,6 +44,7 @@ struct BaseModifier: ViewModifier {
     var radius: CGFloat = 20
     var width: CGFloat = 2
     var size: Globals.SizeType = .medium
+    
     @State var foreground: Color? = nil
     @State var background: Color? = nil
     
@@ -58,5 +59,23 @@ struct BaseModifier: ViewModifier {
                         content
                     )
             )
+    }
+}
+
+struct BasePopup: ViewModifier {
+    @EnvironmentObject var colorSource: ColorSource
+    var title: String = "Congratulations"
+    
+    func body(content: Content) -> some View {
+        ZStack {
+            colorSource.selectedTheme.secondary.ignoresSafeArea()
+            VStack {
+                Text(title)
+                    .foregroundColor(colorSource.selectedTheme.primary)
+                    .font(.title)
+                    .padding(.top)
+                content
+            }
+        }
     }
 }

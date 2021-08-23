@@ -122,9 +122,6 @@ struct WordSearch: View {
                 WordList(words: wordController.used)
                 Spacer()
             }
-            if showPopup {
-                BasePopup(action: reset)
-            }
         }
         .onAppear {
             DispatchQueue.main.async {
@@ -132,6 +129,12 @@ struct WordSearch: View {
                 cellSize = (Globals.screenWidth * 0.8) / CGFloat(size)
                 letters.letters = letters.createList(list: wordController.grid, size: cellSize)
             }
+        }
+        .popover(isPresented: $showPopup) {
+            Button("Reset") {
+                reset()
+            }
+            .modifier(BasePopup())
         }
     }
 }

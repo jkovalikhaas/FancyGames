@@ -65,6 +65,7 @@ struct HomeMenu: View {
                 ForEach(items) { item in
                     NavigationLink(destination: getDestination(name: item.title), tag: String(describing: item), selection: $selection) {
                         Text(item.title)
+                            .foregroundColor(colorSource.selectedTheme.primary)
                             .modifier(BaseModifier())
                     }
                     Spacer()
@@ -73,9 +74,9 @@ struct HomeMenu: View {
                 Spacer()
             }
             .background(colorSource.selectedTheme.secondary)
-            if showColor {
-                ThemePicker(showing: $showColor)
-            }
+        }
+        .popover(isPresented: $showColor) {
+            ThemePicker(showing: $showColor)
         }
     }
 }
@@ -87,7 +88,6 @@ struct HomePage: View {
         NavigationView {
             HomeMenu()
         }
-        .navigationBarColor(UIColor(colorSource.selectedTheme.secondary))
-        .accentColor(colorSource.selectedTheme.primary)
+        .navigationBarColor(UIColor(colorSource.selectedTheme.secondary), UIColor(colorSource.selectedTheme.primary))
     }
 }

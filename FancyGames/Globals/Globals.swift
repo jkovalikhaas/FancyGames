@@ -30,7 +30,7 @@ struct Globals {
         
         func getDimensions() -> (CGFloat, CGFloat) {
             let wide: CGFloat = Globals.screenWidth * 0.8
-            let thin: CGFloat = Globals.screenWidth * 0.35
+            let thin: CGFloat = Globals.screenWidth * 0.30
             let tall: CGFloat = Globals.screenHeight / 4
             let short: CGFloat = Globals.screenHeight / 16
             
@@ -52,18 +52,12 @@ struct Globals {
     
     //
     static func findPalette(_ name: String) -> Palette {
-        switch name {
-        case ColorTheme.Base.rawValue:
-            return ColorTheme.Base.getPalette()
-        case ColorTheme.Dark.rawValue:
-            return ColorTheme.Dark.getPalette()
-        case ColorTheme.Blue.rawValue:
-            return ColorTheme.Blue.getPalette()
-        case ColorTheme.DarkBlue.rawValue:
-            return ColorTheme.DarkBlue.getPalette()
-        default:
-            return ColorTheme.Base.getPalette()
+        for x in ColorTheme.allCases {
+            if x.rawValue == name {
+                return x.getPalette()
+            }
         }
+        return ColorTheme.Base.getPalette()
     }
     
     // Gets random capital letter
