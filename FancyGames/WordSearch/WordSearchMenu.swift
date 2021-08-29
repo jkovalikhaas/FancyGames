@@ -7,19 +7,6 @@
 
 import SwiftUI
 
-enum Category: String, CaseIterable, Identifiable {
-    case All = "All"
-    case Animal = "Animal"
-    case Mammal = "Mammal"
-    case Bird = "Bird"
-    case Fish = "Fish"
-    case Reptile = "Reptile"
-    case Insect = "Insect"
-    case Mythical = "Mythical"
-    
-    var id: String { self.rawValue }
-}
-
 struct WordSearchMenu: View {
     var title = "Word Search Menu"
     
