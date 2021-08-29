@@ -10,17 +10,16 @@ import SwiftUI
 struct WordSearchContainer: View {
     let title = "Word Search"
 
-    @ObservedObject var wordController: WordController
     var size: Double
-        
-    init(size: Double = 10.0) {
-        self.size = size
-        wordController = WordController(size: Int(size))
-    }
+    var category: String
+    var wordController: WordController
     
     var body: some View {
-        VStack {
-            WordSearch(wordController: wordController)
+        return VStack {
+            WordSearch(wordController: wordController, size: size)
+                .onAppear {
+                    wordController.setUp(size: Int(size), category: category)
+                }
         }
         .modifier(BaseView(title: title))
     }

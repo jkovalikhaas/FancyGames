@@ -19,26 +19,59 @@ struct Word: Codable, Equatable {
 
 class WordController: ObservableObject {
     var size: Int
+    var category: String
     var words = [Word]()
     var used = [Word]()
     var grid = [String]()
+    
+    var categories: [String: [String]] = ["All": []]
     
     enum WordKeys: String {
         case name = "name"
         case category = "category"
     }
     
-    init(size: Int = 10) {
+    init(size: Int = 10, category: String = "All") {
         self.size = size
+        self.category = category
         words = generateWords()
+        filterCategories()
+    }
+    
+    func setUp(size: Int = 10, category: String = "All") {
+        self.size = size
+        self.category = category
         used = getUsedWords()
-        grid = GridGenerator(words: used, size: self.size).finalGrid
+        grid = GridGenerator(words: used, size: size).finalGrid
+    }
+    
+    func filterCategories() {
+        categories.keys.forEach { x in
+            if var cats = categories[x] {
+                cats.forEach { cat in
+                    let list = words.filter { $0.category.contains(cat) }
+                    if list.count < 6 {
+                        cats.removeAll(where: { $0 == cat })
+                        categories[x] = cats
+                    }
+                }
+                cats.sort()
+                cats.insert("All", at: 0)
+                categories[x] = cats
+            }
+        }
     }
     
     func getUsedWords() -> [Word] {
         if words.isEmpty { return [] }
         var coppied = words.shuffled()
-        
+
+        if category != "All" {
+            coppied = coppied.filter { x in
+                x.category.contains(category)
+            }
+        }
+
         var array = [Word]()
         var index = 0
         while array.count < size - 2 {
@@ -65,9 +98,20 @@ class WordController: ObservableObject {
                         if let val = elem as? [String: String] {
                             if let name = val[WordKeys.name.rawValue] {
                                 let base = Globals.removeNonAlpha(s: name)
+                                let cats = val[WordKeys.category.rawValue]!.components(separatedBy: ",")
+                                if !categories.keys.contains(key) {
+                                    categories[key] = []
+                                }
+                                cats.forEach { x in
+                                    if var temp = categories[key] {
+                                        if !temp.contains(x) && x != "" {
+                                            temp.append(x)
+                                            categories[key] = temp
+                                        }
+                                    }
+                                }
                                 array.append(Word(name: name, base: base, type: key,
-                                                  category: val[WordKeys.category.rawValue]!.components(separatedBy: ","),
-                                                  length: base.count))
+                                                  category: cats, length: base.count))
                             }
                         }
                     }

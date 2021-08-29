@@ -56,8 +56,8 @@ class Letters: ObservableObject {
     @Published var letters = [Letter]()
     
     // creates list of Letters based on [String], for all empty Strings add a random letter
-    func createList(list: [String], size: CGFloat) -> [Letter] {
-        return list.map { x in
+    func createList(list: [String], size: CGFloat) {
+        letters =  list.map { x in
             if x.isEmpty {
                 return Letter(letter: Globals.randomLetter(), size: size, word: -1)
             } else {
@@ -73,7 +73,7 @@ class Letters: ObservableObject {
     }
     
     func initLetters(list: [String], size: CGFloat) {
-        letters = createList(list: list, size: size)
+        createList(list: list, size: size)
     }
     
     func getLetters() -> [String] {

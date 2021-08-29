@@ -60,7 +60,7 @@
         {"name": "Manatee", "category": "Mammal,Marine"},
         {"name": "Bumblebee", "category": "Insect"},
         {"name": "Owl", "category": "Bird"},
-        {"name": "Capybara", "category": "Mammal, Rodent"},
+        {"name": "Capybara", "category": "Mammal,Rodent"},
         {"name": "Mammoth", "category": "Mammal,Ancient"},
         {"name": "Cat", "category": "Mammal"},
         {"name": "Dragon", "category": "Mythical"},
@@ -196,6 +196,18 @@
         {"name": "Beaver", "category": "Mammal"},
         {"name": "Quail", "category": "Bird"},
         {"name": "Hellbender", "category": "Amphibian"},
-        {"name": "Llama", "category": "Mammal"}
+        {"name": "Llama", "category": "Mammal"},
+        {"name": "Phoenix", "category": "Mythical"},
+        {"name": "Ogre", "category": "Mermaid"},
+        {"name": "Cyclops", "category": "Mythical"},
+        {"name": "Minotaur", "category": "Mythical"},
+        {"name": "Centaur", "category": "Mythical"},
+        {"name": "Werewolf", "category": "Mythical"},
+        {"name": "Loch Ness Monster", "category": "Mythical"},
+        {"name": "Basilisk", "category": "Mythical"},
+        {"name": "Chimera", "category": "Mythical"},
+        {"name": "Hydra", "category": "Mythical"},
+        {"name": "Banshee", "category": "Mythical"},
+        {"name": "Vampire", "category": "Mythical"}
     ]
 }

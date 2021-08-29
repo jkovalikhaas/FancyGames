@@ -27,6 +27,7 @@
 		D8EAFD6126CEB1F100BC9FCA /* ColorController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6026CEB1F100BC9FCA /* ColorController.swift */; };
 		D8EAFD6326CEB9ED00BC9FCA /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6226CEB9ED00BC9FCA /* Extensions.swift */; };
 		D8EAFD6526D03CD900BC9FCA /* AppStorages.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6426D03CD900BC9FCA /* AppStorages.swift */; };
+		D8EAFD6A26DA9BF400BC9FCA /* WordSearchMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6926DA9BF400BC9FCA /* WordSearchMenu.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -52,6 +53,7 @@
 		D8EAFD6026CEB1F100BC9FCA /* ColorController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorController.swift; sourceTree = "<group>"; };
 		D8EAFD6226CEB9ED00BC9FCA /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
 		D8EAFD6426D03CD900BC9FCA /* AppStorages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStorages.swift; sourceTree = "<group>"; };
+		D8EAFD6926DA9BF400BC9FCA /* WordSearchMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchMenu.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -88,6 +90,7 @@
 				D812322926C1D826009F1D77 /* Main */,
 				D812322D26C1DFA8009F1D77 /* Home */,
 				D812323226C31044009F1D77 /* WordSearch */,
+				D8EAFD6826DA9B3F00BC9FCA /* Settings */,
 				D812322C26C1DC0D009F1D77 /* Persistence */,
 				D812323926C3524D009F1D77 /* JSON */,
 				D81231F926BE14B2009F1D77 /* Assets.xcassets */,
@@ -104,7 +107,6 @@
 				D8C59A4B26C9F87300A0B00B /* NavBar.swift */,
 				D8C59A4D26C9FFD200A0B00B /* Views.swift */,
 				D8EAFD5A26CAF1E200BC9FCA /* ViewModifiers.swift */,
-				D8EAFD6026CEB1F100BC9FCA /* ColorController.swift */,
 				D8EAFD6226CEB9ED00BC9FCA /* Extensions.swift */,
 				D8EAFD6426D03CD900BC9FCA /* AppStorages.swift */,
 			);
@@ -145,6 +147,7 @@
 				D8C59A4526C87DAC00A0B00B /* WordList.swift */,
 				D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */,
 				D8C59A4326C84D0500A0B00B /* WordSearchNode.swift */,
+				D8EAFD6926DA9BF400BC9FCA /* WordSearchMenu.swift */,
 			);
 			path = WordSearch;
 			sourceTree = "<group>";
@@ -155,6 +158,14 @@
 				D812323626C33DF1009F1D77 /* Animals.json */,
 			);
 			path = JSON;
+			sourceTree = "<group>";
+		};
+		D8EAFD6826DA9B3F00BC9FCA /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				D8EAFD6026CEB1F100BC9FCA /* ColorController.swift */,
+			);
+			path = Settings;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -229,6 +240,7 @@
 				D8C59A4426C84D0500A0B00B /* WordSearchNode.swift in Sources */,
 				D8EAFD6526D03CD900BC9FCA /* AppStorages.swift in Sources */,
 				D8EAFD5B26CAF1E200BC9FCA /* ViewModifiers.swift in Sources */,
+				D8EAFD6A26DA9BF400BC9FCA /* WordSearchMenu.swift in Sources */,
 				D8C59A4226C6D64D00A0B00B /* GenerateGrid.swift in Sources */,
 				D8EAFD6126CEB1F100BC9FCA /* ColorController.swift in Sources */,
 				D812323B26C353EE009F1D77 /* Words.swift in Sources */,
@@ -381,7 +393,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.01.17;
+				MARKETING_VERSION = 0.01.18;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
@@ -404,7 +416,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.01.17;
+				MARKETING_VERSION = 0.01.18;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;

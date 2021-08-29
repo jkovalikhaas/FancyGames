@@ -12,17 +12,12 @@ struct WordSearch: View {
     @State var cells = [GridItem]()
     @State var cellSize: CGFloat = 30.0
     
-    init(wordController: WordController, size: Double = 10.0) {
-        self.wordController = wordController
-        self.size = size
-    }
-    
     func reset() {
         showPopup = false
         wordController.reset(size: Int(size))
         cells = Array(repeating: .init(.flexible()), count: Int(size))
         cellSize = (Globals.screenWidth * 0.8) / CGFloat(size)
-        letters.letters = letters.createList(list: wordController.grid, size: cellSize)
+        letters.createList(list: wordController.grid, size: cellSize)
     }
     
     // returns true if Selected "finds" a string
@@ -107,8 +102,6 @@ struct WordSearch: View {
         ZStack {
             VStack {
                 Spacer()
-                WordSearchSlider(size: $size, action: reset)
-                Spacer()
                 LazyVGrid(columns: cells, spacing: 0) {
                     ForEach(letters.letters, id: \.id) { letter in
                         letter
@@ -127,7 +120,7 @@ struct WordSearch: View {
             DispatchQueue.main.async {
                 cells = Array(repeating: .init(.flexible()), count: Int(size))
                 cellSize = (Globals.screenWidth * 0.8) / CGFloat(size)
-                letters.letters = letters.createList(list: wordController.grid, size: cellSize)
+                letters.createList(list: wordController.grid, size: cellSize)
             }
         }
         .popover(isPresented: $showPopup) {
