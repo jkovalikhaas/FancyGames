@@ -21,8 +21,9 @@ struct Globals {
     static let screenSize = UIScreen.main.bounds.size
     
     // Enums
-    enum FileName: String {
+    enum JSONFiles: String, CaseIterable {
         case Animals = "Animals"
+        case Colors = "Colors"
     }
     
     enum SizeType {
@@ -88,19 +89,28 @@ struct Globals {
     }
     
     //
-    static func readJSON(fileName: FileName) -> Any? {
-        var json: Any?
-        let file = fileName.rawValue
-        if let path = Bundle.main.path(forResource: file, ofType: "json") {
-            do {
-                let fileUrl = URL(fileURLWithPath: path)
-                // Getting data from JSON file using the file URL
-                let data = try Data(contentsOf: fileUrl, options: .mappedIfSafe)
-                json = try? JSONSerialization.jsonObject(with: data)
-            } catch {
-                // Handle error here
+    static func readJSON() -> [String: [Any]] {
+        var dict = [String: [Any]]()
+        
+        JSONFiles.allCases.forEach { file in
+            if let path = Bundle.main.path(forResource: file.rawValue, ofType: "json") {
+                do {
+                    let fileUrl = URL(fileURLWithPath: path)
+                    // Getting data from JSON file using the file URL
+                    let data = try Data(contentsOf: fileUrl, options: .mappedIfSafe)
+                    if let json = try? JSONSerialization.jsonObject(with: data) {
+                        if let temp = json as? [String: [Any]] {
+                            if let s = temp.keys.first {
+                                dict[s] = temp[s]
+                            }
+                        }
+                    }
+                } catch {
+                    // Handle error here
+                }
             }
         }
-        return json
+        
+        return dict
     }
 }

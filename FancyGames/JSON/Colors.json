@@ -1,0 +1,19 @@
+{
+    "Color": [
+        {"name": "Red", "category": ""},
+        {"name": "Orange", "category": ""},
+        {"name": "Yellow", "category": ""},
+        {"name": "Green", "category": ""},
+        {"name": "Blue", "category": ""},
+        {"name": "Purple", "category": ""},
+        {"name": "Violet", "category": ""},
+        {"name": "Indigo", "category": ""},
+        {"name": "Black", "category": ""},
+        {"name": "White", "category": ""},
+        {"name": "Grey", "category": ""},
+        {"name": "Pink", "category": ""},
+        {"name": "Magenta", "category": ""},
+        {"name": "Cyan", "category": ""},
+        {"name": "Fuchsia", "category": ""}
+    ]
+}

@@ -20,6 +20,7 @@ struct Word: Codable, Equatable {
 class WordController: ObservableObject {
     var size: Int
     var category: String
+    var subcategory: String
     var words = [Word]()
     var used = [Word]()
     var grid = [String]()
@@ -31,16 +32,18 @@ class WordController: ObservableObject {
         case category = "category"
     }
     
-    init(size: Int = 10, category: String = "All") {
+    init(size: Int = 10, category: String = "All", subcategory: String = "All") {
         self.size = size
         self.category = category
+        self.subcategory = subcategory
         words = generateWords()
         filterCategories()
     }
     
-    func setUp(size: Int = 10, category: String = "All") {
+    func setUp(size: Int = 10, category: String = "All", subcategory: String = "All") {
         self.size = size
         self.category = category
+        self.subcategory = subcategory
         used = getUsedWords()
         grid = GridGenerator(words: used, size: size).finalGrid
     }
@@ -68,7 +71,13 @@ class WordController: ObservableObject {
 
         if category != "All" {
             coppied = coppied.filter { x in
-                x.category.contains(category)
+                x.type.contains(category)
+            }
+        }
+        
+        if subcategory != "All" {
+            coppied = coppied.filter { x in
+                x.category.contains(subcategory)
             }
         }
 
@@ -88,36 +97,33 @@ class WordController: ObservableObject {
     
     // Generates Words from json
     func generateWords() -> [Word] {
-        let json = Globals.readJSON(fileName: .Animals)
+        let json = Globals.readJSON()
         var array: [Word] = []
-        
-        if let dict = json as? [String: Any] {
-            for (key, value) in dict {
-                if let list = value as? [Any] {
-                    list.forEach { elem in
-                        if let val = elem as? [String: String] {
-                            if let name = val[WordKeys.name.rawValue] {
-                                let base = Globals.removeNonAlpha(s: name)
-                                let cats = val[WordKeys.category.rawValue]!.components(separatedBy: ",")
-                                if !categories.keys.contains(key) {
-                                    categories[key] = []
+
+        for (key, value) in json {
+            value.forEach { list in
+                if let dict = list as? [String: String] {
+                    if let name = dict[WordKeys.name.rawValue] {
+                        let base = Globals.removeNonAlpha(s: name)
+                        let cats = dict[WordKeys.category.rawValue]!.components(separatedBy: ",")
+                        if !categories.keys.contains(key) {
+                            categories[key] = []
+                        }
+                        cats.forEach { x in
+                            if var temp = categories[key] {
+                                if !temp.contains(x) && x != "" {
+                                    temp.append(x)
+                                    categories[key] = temp
                                 }
-                                cats.forEach { x in
-                                    if var temp = categories[key] {
-                                        if !temp.contains(x) && x != "" {
-                                            temp.append(x)
-                                            categories[key] = temp
-                                        }
-                                    }
-                                }
-                                array.append(Word(name: name, base: base, type: key,
-                                                  category: cats, length: base.count))
                             }
                         }
+                        array.append(Word(name: name, base: base, type: key,
+                                          category: cats, length: base.count))
                     }
                 }
             }
         }
+        
         return array
     }
     

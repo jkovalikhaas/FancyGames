@@ -39,7 +39,7 @@ struct WordSearchMenu: View {
                         list = temp
                     }
                 }
-                if !list.isEmpty {
+                if list.count > 1 {
                     Text("Subcategory: \(subcategory)")
                         .font(.body)
                         .foregroundColor(colorSource.selectedTheme.primary)
@@ -52,7 +52,8 @@ struct WordSearchMenu: View {
                 }
             }
             .padding(.horizontal)
-            NavigationLink("Play", destination: WordSearchContainer(size: size, category: subcategory, wordController: wordController))
+            NavigationLink("Play", destination: WordSearchContainer(size: size, category: category,
+                                                                    subcategory: subcategory, wordController: wordController))
                 .foregroundColor(colorSource.selectedTheme.primary)
                 .modifier(BaseModifier(size: .small))
         }
