@@ -24,6 +24,8 @@ struct Globals {
     enum JSONFiles: String, CaseIterable {
         case Animals = "Animals"
         case Colors = "Colors"
+        case Food = "Food"
+        case Countries = "Countries"
     }
     
     enum SizeType {

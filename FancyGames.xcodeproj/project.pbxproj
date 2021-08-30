@@ -16,6 +16,8 @@
 		D812323726C33DF1009F1D77 /* Animals.json in Resources */ = {isa = PBXBuildFile; fileRef = D812323626C33DF1009F1D77 /* Animals.json */; };
 		D812323B26C353EE009F1D77 /* Words.swift in Sources */ = {isa = PBXBuildFile; fileRef = D812323A26C353EE009F1D77 /* Words.swift */; };
 		D85A91B626DBC30400BBF5B6 /* Colors.json in Resources */ = {isa = PBXBuildFile; fileRef = D85A91B526DBC30400BBF5B6 /* Colors.json */; };
+		D85A91B826DD439D00BBF5B6 /* Food.json in Resources */ = {isa = PBXBuildFile; fileRef = D85A91B726DD439D00BBF5B6 /* Food.json */; };
+		D85A91BA26DD57C200BBF5B6 /* Countries.json in Resources */ = {isa = PBXBuildFile; fileRef = D85A91B926DD57C200BBF5B6 /* Countries.json */; };
 		D8C59A4026C6D5F300A0B00B /* Letter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A3F26C6D5F300A0B00B /* Letter.swift */; };
 		D8C59A4226C6D64D00A0B00B /* GenerateGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */; };
 		D8C59A4426C84D0500A0B00B /* WordSearchNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A4326C84D0500A0B00B /* WordSearchNode.swift */; };
@@ -43,6 +45,8 @@
 		D812323626C33DF1009F1D77 /* Animals.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Animals.json; sourceTree = "<group>"; };
 		D812323A26C353EE009F1D77 /* Words.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Words.swift; sourceTree = "<group>"; };
 		D85A91B526DBC30400BBF5B6 /* Colors.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Colors.json; sourceTree = "<group>"; };
+		D85A91B726DD439D00BBF5B6 /* Food.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Food.json; sourceTree = "<group>"; };
+		D85A91B926DD57C200BBF5B6 /* Countries.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Countries.json; sourceTree = "<group>"; };
 		D8C59A3F26C6D5F300A0B00B /* Letter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Letter.swift; sourceTree = "<group>"; };
 		D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerateGrid.swift; sourceTree = "<group>"; };
 		D8C59A4326C84D0500A0B00B /* WordSearchNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchNode.swift; sourceTree = "<group>"; };
@@ -159,6 +163,8 @@
 			children = (
 				D812323626C33DF1009F1D77 /* Animals.json */,
 				D85A91B526DBC30400BBF5B6 /* Colors.json */,
+				D85A91B926DD57C200BBF5B6 /* Countries.json */,
+				D85A91B726DD439D00BBF5B6 /* Food.json */,
 			);
 			path = JSON;
 			sourceTree = "<group>";
@@ -229,7 +235,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				D81231FA26BE14B2009F1D77 /* Assets.xcassets in Resources */,
+				D85A91B826DD439D00BBF5B6 /* Food.json in Resources */,
 				D812323726C33DF1009F1D77 /* Animals.json in Resources */,
+				D85A91BA26DD57C200BBF5B6 /* Countries.json in Resources */,
 				D85A91B626DBC30400BBF5B6 /* Colors.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -397,7 +405,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.01.19;
+				MARKETING_VERSION = 0.01.20;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
@@ -420,7 +428,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.01.19;
+				MARKETING_VERSION = 0.01.20;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
