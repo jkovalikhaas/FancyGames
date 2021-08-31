@@ -84,6 +84,7 @@ class WordController: ObservableObject {
         var array = [Word]()
         var index = 0
         while array.count < size - 2 {
+            if coppied.isEmpty { break }
             var elem: Word = coppied.popLast()!
             if elem.name.count > size || array.contains(elem) { continue }
             elem.index = index
