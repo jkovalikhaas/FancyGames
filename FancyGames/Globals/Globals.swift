@@ -26,6 +26,7 @@ struct Globals {
         case Colors = "Colors"
         case Food = "Food"
         case Countries = "Countries"
+        case LeagueChamps = "League Champs"
     }
     
     enum SizeType {
@@ -95,7 +96,7 @@ struct Globals {
         var dict = [String: [Any]]()
         
         JSONFiles.allCases.forEach { file in
-            if let path = Bundle.main.path(forResource: file.rawValue, ofType: "json") {
+            if let path = Bundle.main.path(forResource: String(describing: file), ofType: "json") {
                 do {
                     let fileUrl = URL(fileURLWithPath: path)
                     // Getting data from JSON file using the file URL

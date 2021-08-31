@@ -8,8 +8,6 @@
 import SwiftUI
 
 struct WordSearchContainer: View {
-    let title = "Word Search"
-
     var size: Double
     var category: String
     var subcategory: String
@@ -22,6 +20,6 @@ struct WordSearchContainer: View {
                     wordController.setUp(size: Int(size), category: category, subcategory: subcategory)
                 }
         }
-        .modifier(BaseView(title: title))
+        .modifier(BaseView(title: subcategory == "All" ? category : subcategory))
     }
 }
