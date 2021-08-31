@@ -24,7 +24,6 @@ struct HomeMenu: View {
     @EnvironmentObject var colorSource: ColorSource
     
     @State private var selection: String?
-    @State private var showColor: Bool = false
     
     var items: [Globals.BaseIterator]
     
@@ -45,7 +44,7 @@ struct HomeMenu: View {
         case names.Profile.rawValue:
             return AnyView(Test(text: name))
         case names.Settings.rawValue:
-            return AnyView(Test(text: name))
+            return AnyView(SettingsContainer())
         default:
             return AnyView(Test(text: name))
         }
@@ -56,12 +55,6 @@ struct HomeMenu: View {
             colorSource.selectedTheme.secondary.ignoresSafeArea()
             VStack {
                 Header()
-                Text("Theme")
-                    .foregroundColor(colorSource.selectedTheme.primary)
-                    .modifier(BaseModifier(size: .small))
-                    .onTapGesture {
-                        showColor = true
-                    }
                 ForEach(items) { item in
                     NavigationLink(destination: getDestination(name: item.title), tag: String(describing: item), selection: $selection) {
                         Text(item.title)
@@ -74,9 +67,6 @@ struct HomeMenu: View {
                 Spacer()
             }
             .background(colorSource.selectedTheme.secondary)
-        }
-        .popover(isPresented: $showColor) {
-            ThemePicker(showing: $showColor)
         }
     }
 }

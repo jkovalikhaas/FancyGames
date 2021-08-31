@@ -20,15 +20,6 @@ struct Globals {
     static let screenHeight = UIScreen.main.bounds.size.height
     static let screenSize = UIScreen.main.bounds.size
     
-    // Enums
-    enum JSONFiles: String, CaseIterable {
-        case Animals = "Animals"
-        case Colors = "Colors"
-        case Food = "Food"
-        case Countries = "Countries"
-        case LeagueChamps = "League Champs"
-    }
-    
     enum SizeType {
         case small, medium, big
         

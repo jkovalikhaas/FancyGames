@@ -90,7 +90,6 @@ class WordController: ObservableObject {
             elem.index = index
             index += 1
             array.append(elem)
-            if words.isEmpty { break }
         }
         
         return array

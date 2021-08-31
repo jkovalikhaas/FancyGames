@@ -19,6 +19,8 @@
 		D85A91B826DD439D00BBF5B6 /* Food.json in Resources */ = {isa = PBXBuildFile; fileRef = D85A91B726DD439D00BBF5B6 /* Food.json */; };
 		D85A91BA26DD57C200BBF5B6 /* Countries.json in Resources */ = {isa = PBXBuildFile; fileRef = D85A91B926DD57C200BBF5B6 /* Countries.json */; };
 		D85A91BE26DDDE9900BBF5B6 /* LeagueChamps.json in Resources */ = {isa = PBXBuildFile; fileRef = D85A91BD26DDDE9900BBF5B6 /* LeagueChamps.json */; };
+		D85A91C026DEBD0E00BBF5B6 /* SettingsContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85A91BF26DEBD0E00BBF5B6 /* SettingsContainer.swift */; };
+		D85A91C426DEF1E000BBF5B6 /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85A91C326DEF1E000BBF5B6 /* Enums.swift */; };
 		D8C59A4026C6D5F300A0B00B /* Letter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A3F26C6D5F300A0B00B /* Letter.swift */; };
 		D8C59A4226C6D64D00A0B00B /* GenerateGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */; };
 		D8C59A4426C84D0500A0B00B /* WordSearchNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A4326C84D0500A0B00B /* WordSearchNode.swift */; };
@@ -49,6 +51,8 @@
 		D85A91B726DD439D00BBF5B6 /* Food.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Food.json; sourceTree = "<group>"; };
 		D85A91B926DD57C200BBF5B6 /* Countries.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Countries.json; sourceTree = "<group>"; };
 		D85A91BD26DDDE9900BBF5B6 /* LeagueChamps.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = LeagueChamps.json; sourceTree = "<group>"; };
+		D85A91BF26DEBD0E00BBF5B6 /* SettingsContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsContainer.swift; sourceTree = "<group>"; };
+		D85A91C326DEF1E000BBF5B6 /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
 		D8C59A3F26C6D5F300A0B00B /* Letter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Letter.swift; sourceTree = "<group>"; };
 		D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerateGrid.swift; sourceTree = "<group>"; };
 		D8C59A4326C84D0500A0B00B /* WordSearchNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchNode.swift; sourceTree = "<group>"; };
@@ -112,11 +116,10 @@
 			isa = PBXGroup;
 			children = (
 				D812322526BF2FF6009F1D77 /* Globals.swift */,
-				D8C59A4B26C9F87300A0B00B /* NavBar.swift */,
 				D8C59A4D26C9FFD200A0B00B /* Views.swift */,
 				D8EAFD5A26CAF1E200BC9FCA /* ViewModifiers.swift */,
 				D8EAFD6226CEB9ED00BC9FCA /* Extensions.swift */,
-				D8EAFD6426D03CD900BC9FCA /* AppStorages.swift */,
+				D85A91C326DEF1E000BBF5B6 /* Enums.swift */,
 			);
 			path = Globals;
 			sourceTree = "<group>";
@@ -125,6 +128,8 @@
 			isa = PBXGroup;
 			children = (
 				D81231F526BE14AF009F1D77 /* FancyGamesApp.swift */,
+				D8C59A4B26C9F87300A0B00B /* NavBar.swift */,
+				D8EAFD6426D03CD900BC9FCA /* AppStorages.swift */,
 			);
 			path = Main;
 			sourceTree = "<group>";
@@ -175,6 +180,7 @@
 		D8EAFD6826DA9B3F00BC9FCA /* Settings */ = {
 			isa = PBXGroup;
 			children = (
+				D85A91BF26DEBD0E00BBF5B6 /* SettingsContainer.swift */,
 				D8EAFD6026CEB1F100BC9FCA /* ColorController.swift */,
 			);
 			path = Settings;
@@ -257,6 +263,7 @@
 				D8EAFD6526D03CD900BC9FCA /* AppStorages.swift in Sources */,
 				D8EAFD5B26CAF1E200BC9FCA /* ViewModifiers.swift in Sources */,
 				D8EAFD6A26DA9BF400BC9FCA /* WordSearchMenu.swift in Sources */,
+				D85A91C426DEF1E000BBF5B6 /* Enums.swift in Sources */,
 				D8C59A4226C6D64D00A0B00B /* GenerateGrid.swift in Sources */,
 				D8EAFD6126CEB1F100BC9FCA /* ColorController.swift in Sources */,
 				D812323B26C353EE009F1D77 /* Words.swift in Sources */,
@@ -271,6 +278,7 @@
 				D812322626BF2FF6009F1D77 /* Globals.swift in Sources */,
 				D8EAFD6326CEB9ED00BC9FCA /* Extensions.swift in Sources */,
 				D81231F626BE14AF009F1D77 /* FancyGamesApp.swift in Sources */,
+				D85A91C026DEBD0E00BBF5B6 /* SettingsContainer.swift in Sources */,
 				D8EAFD5D26CB0DFC00BC9FCA /* WordSearchContainer.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

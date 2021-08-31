@@ -73,6 +73,7 @@ struct WordSearchSlider: View {
             Text(String(Int(min)))
                 .foregroundColor(colorSource.selectedTheme.primary)
             Slider(value: $size, in: min...max, step: 2)
+                .accentColor(colorSource.selectedTheme.primary)
             Text(String(Int(max)))
                 .foregroundColor(colorSource.selectedTheme.primary)
         }

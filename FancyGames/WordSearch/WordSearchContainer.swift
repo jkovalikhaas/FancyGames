@@ -14,7 +14,7 @@ struct WordSearchContainer: View {
     var wordController: WordController
     
     var body: some View {
-        return VStack {
+        VStack {
             WordSearch(wordController: wordController, size: size)
                 .onAppear {
                     wordController.setUp(size: Int(size), category: category, subcategory: subcategory)
