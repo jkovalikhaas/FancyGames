@@ -19,6 +19,7 @@ struct HomePage: View {
         NavigationView {
             MainMenu()
         }
+        .navigationViewStyle(StackNavigationViewStyle())
         .navigationBarColor(UIColor(colorSource.selectedTheme.secondary), UIColor(colorSource.selectedTheme.primary))
     }
 }

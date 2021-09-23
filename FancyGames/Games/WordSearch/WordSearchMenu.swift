@@ -34,6 +34,7 @@ struct WordSearchMenu: View {
                             .foregroundColor(colorSource.selectedTheme.primary)
                     }
                 }
+                .pickerStyle(.wheel)
                 .onChange(of: category) { x in
                     if let temp = wordController.categories[x] {
                         list = temp
@@ -49,6 +50,7 @@ struct WordSearchMenu: View {
                                 .foregroundColor(colorSource.selectedTheme.primary)
                         }
                     }
+                    .pickerStyle(.wheel)
                 }
             }
             .padding(.horizontal)

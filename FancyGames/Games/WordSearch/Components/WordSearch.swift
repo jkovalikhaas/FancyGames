@@ -3,17 +3,24 @@ import SwiftUI
 struct WordSearch: View {
     let coordSpace = "wordsearch"
     
+    @EnvironmentObject var colorSource: ColorSource
+    @Environment(\.presentationMode) var presentationMode: Binding<PresentationMode>
+    
     @ObservedObject var wordController: WordController
     @ObservedObject var letters = Letters()
+    @ObservedObject var timer = TimerController()
     
     @State var showPopup: Bool = false
+    @State var complete: Bool = false
     @State var selected = [Int]()
     @State var size: Double = 10.0
     @State var cells = [GridItem]()
     @State var cellSize: CGFloat = 30.0
-    
+        
     func reset() {
         showPopup = false
+        complete = false
+        timer.reset()
         wordController.reset(size: Int(size))
         cells = Array(repeating: .init(.flexible()), count: Int(size))
         cellSize = (Globals.screenWidth * 0.8) / CGFloat(size)
@@ -36,7 +43,9 @@ struct WordSearch: View {
             letters.toggleFound(list: selected)
             wordController.used[foundWord.index].found = true
             if wordController.allFound() {
+                timer.pause()
                 showPopup = true
+                complete = true
             }
             return true
         }
@@ -46,6 +55,9 @@ struct WordSearch: View {
     var selectDrag: some Gesture {
         DragGesture(coordinateSpace: .named(coordSpace))
             .onChanged { value in
+                // Start timer
+                timer.start()
+                
                 let startX = Int((value.startLocation.x / cellSize).rounded(.down))
                 let startY = Int((value.startLocation.y / cellSize).rounded(.down))
                 let startIndex = startX + startY * Int(size)
@@ -123,11 +135,12 @@ struct WordSearch: View {
                 letters.createList(list: wordController.grid, size: cellSize)
             }
         }
-        .popover(isPresented: $showPopup) {
-            Button("Reset") {
-                reset()
+        .onChange(of: showPopup) { _ in
+            if !showPopup {
+                complete = false
             }
-            .modifier(BasePopup())
         }
+        .modifier(GameView(title: wordController.category == "All" ? wordController.category : wordController.subcategory,
+                           reset: reset, timer: timer, showMenu: $showPopup, complete: $complete))
     }
 }

@@ -20,6 +20,5 @@ struct WordSearchContainer: View {
                     wordController.setUp(size: Int(size), category: category, subcategory: subcategory)
                 }
         }
-        .modifier(BaseView(title: subcategory == "All" ? category : subcategory))
     }
 }

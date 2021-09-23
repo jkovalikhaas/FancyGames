@@ -9,24 +9,11 @@ import SwiftUI
 
 struct BaseNavBar: ViewModifier {
     @EnvironmentObject var colorSource: ColorSource
-    @Environment(\.presentationMode) var presentationMode: Binding<PresentationMode>
-    
     var title: String
     
     func body(content: Content) -> some View {
         content
             .navigationBarBackButtonHidden(true)
-            .navigationBarItems(leading:
-                Button {
-                    self.presentationMode.wrappedValue.dismiss()
-                } label: {
-                    HStack(spacing: 0) {
-                        Image(systemName: Symbol.BackButton.rawValue)
-                        Text("Back")
-                    }
-                    .foregroundColor(colorSource.selectedTheme.primary)
-                }
-            )
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .principal) {
@@ -41,13 +28,29 @@ struct BaseNavBar: ViewModifier {
 
 struct BaseView: ViewModifier {
     @EnvironmentObject var colorSource: ColorSource
+    @Environment(\.presentationMode) var presentationMode: Binding<PresentationMode>
+
     var title: String
+    var show: Bool = true
     
     func body(content: Content) -> some View {
-        ZStack {
-            colorSource.selectedTheme.secondary.ignoresSafeArea()
+        if show {
+            ZStack {
+                colorSource.selectedTheme.secondary.ignoresSafeArea()
+                .navigationBarItems(leading: Button {
+                    self.presentationMode.wrappedValue.dismiss()
+                } label: {
+                    HStack(spacing: 0) {
+                        Image(systemName: Symbol.BackButton.rawValue)
+                        Text("Back")
+                    }
+                    .foregroundColor(colorSource.selectedTheme.primary)
+                })
+                content
+                    .modifier(BaseNavBar(title: title))
+            }
+        } else {
             content
-                .modifier(BaseNavBar(title: title))
         }
     }
 }

@@ -23,6 +23,9 @@
 		D85A91C426DEF1E000BBF5B6 /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85A91C326DEF1E000BBF5B6 /* Enums.swift */; };
 		D85A91C626DFFB1100BBF5B6 /* GameMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85A91C526DFFB1100BBF5B6 /* GameMenu.swift */; };
 		D85A91C926DFFCE700BBF5B6 /* MainMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85A91C826DFFCE700BBF5B6 /* MainMenu.swift */; };
+		D85A91CE26E0160700BBF5B6 /* TilePuzzleContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85A91CD26E0160700BBF5B6 /* TilePuzzleContainer.swift */; };
+		D85A91D826E1451700BBF5B6 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85A91D726E1451700BBF5B6 /* GameView.swift */; };
+		D85A91DA26F7B3C600BBF5B6 /* Timer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85A91D926F7B3C600BBF5B6 /* Timer.swift */; };
 		D8C59A4026C6D5F300A0B00B /* Letter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A3F26C6D5F300A0B00B /* Letter.swift */; };
 		D8C59A4226C6D64D00A0B00B /* GenerateGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */; };
 		D8C59A4426C84D0500A0B00B /* WordSearchNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A4326C84D0500A0B00B /* WordSearchNode.swift */; };
@@ -57,6 +60,9 @@
 		D85A91C326DEF1E000BBF5B6 /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
 		D85A91C526DFFB1100BBF5B6 /* GameMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameMenu.swift; sourceTree = "<group>"; };
 		D85A91C826DFFCE700BBF5B6 /* MainMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMenu.swift; sourceTree = "<group>"; };
+		D85A91CD26E0160700BBF5B6 /* TilePuzzleContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TilePuzzleContainer.swift; sourceTree = "<group>"; };
+		D85A91D726E1451700BBF5B6 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		D85A91D926F7B3C600BBF5B6 /* Timer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Timer.swift; sourceTree = "<group>"; };
 		D8C59A3F26C6D5F300A0B00B /* Letter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Letter.swift; sourceTree = "<group>"; };
 		D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerateGrid.swift; sourceTree = "<group>"; };
 		D8C59A4326C84D0500A0B00B /* WordSearchNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchNode.swift; sourceTree = "<group>"; };
@@ -105,7 +111,7 @@
 				D812322826C1D5A4009F1D77 /* Globals */,
 				D812322926C1D826009F1D77 /* Main */,
 				D812322D26C1DFA8009F1D77 /* Home */,
-				D812323226C31044009F1D77 /* WordSearch */,
+				D85A91D526E1439600BBF5B6 /* Games */,
 				D8EAFD6826DA9B3F00BC9FCA /* Settings */,
 				D812322C26C1DC0D009F1D77 /* Persistence */,
 				D812323926C3524D009F1D77 /* JSON */,
@@ -149,7 +155,6 @@
 			isa = PBXGroup;
 			children = (
 				D812322E26C1DFBD009F1D77 /* HomePage.swift */,
-				D85A91C526DFFB1100BBF5B6 /* GameMenu.swift */,
 			);
 			path = Home;
 			sourceTree = "<group>";
@@ -157,13 +162,9 @@
 		D812323226C31044009F1D77 /* WordSearch */ = {
 			isa = PBXGroup;
 			children = (
+				D85A91CB26E011EB00BBF5B6 /* Logic */,
+				D85A91CA26E011D300BBF5B6 /* Components */,
 				D8EAFD5C26CB0DFC00BC9FCA /* WordSearchContainer.swift */,
-				D8EAFD5E26CCA37400BC9FCA /* WordSearch.swift */,
-				D812323A26C353EE009F1D77 /* Words.swift */,
-				D8C59A3F26C6D5F300A0B00B /* Letter.swift */,
-				D8C59A4526C87DAC00A0B00B /* WordList.swift */,
-				D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */,
-				D8C59A4326C84D0500A0B00B /* WordSearchNode.swift */,
 				D8EAFD6926DA9BF400BC9FCA /* WordSearchMenu.swift */,
 			);
 			path = WordSearch;
@@ -189,6 +190,62 @@
 				D85A91C826DFFCE700BBF5B6 /* MainMenu.swift */,
 			);
 			path = View;
+			sourceTree = "<group>";
+		};
+		D85A91CA26E011D300BBF5B6 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				D8EAFD5E26CCA37400BC9FCA /* WordSearch.swift */,
+				D812323A26C353EE009F1D77 /* Words.swift */,
+				D8C59A3F26C6D5F300A0B00B /* Letter.swift */,
+				D8C59A4526C87DAC00A0B00B /* WordList.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		D85A91CB26E011EB00BBF5B6 /* Logic */ = {
+			isa = PBXGroup;
+			children = (
+				D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */,
+				D8C59A4326C84D0500A0B00B /* WordSearchNode.swift */,
+			);
+			path = Logic;
+			sourceTree = "<group>";
+		};
+		D85A91CC26E015B900BBF5B6 /* TilePuzzle */ = {
+			isa = PBXGroup;
+			children = (
+				D85A91CF26E0161400BBF5B6 /* Logic */,
+				D85A91D026E0161900BBF5B6 /* Components */,
+				D85A91CD26E0160700BBF5B6 /* TilePuzzleContainer.swift */,
+			);
+			path = TilePuzzle;
+			sourceTree = "<group>";
+		};
+		D85A91CF26E0161400BBF5B6 /* Logic */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Logic;
+			sourceTree = "<group>";
+		};
+		D85A91D026E0161900BBF5B6 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		D85A91D526E1439600BBF5B6 /* Games */ = {
+			isa = PBXGroup;
+			children = (
+				D85A91C526DFFB1100BBF5B6 /* GameMenu.swift */,
+				D85A91D726E1451700BBF5B6 /* GameView.swift */,
+				D85A91D926F7B3C600BBF5B6 /* Timer.swift */,
+				D85A91CC26E015B900BBF5B6 /* TilePuzzle */,
+				D812323226C31044009F1D77 /* WordSearch */,
+			);
+			path = Games;
 			sourceTree = "<group>";
 		};
 		D8EAFD6826DA9B3F00BC9FCA /* Settings */ = {
@@ -288,13 +345,16 @@
 				D85A91C926DFFCE700BBF5B6 /* MainMenu.swift in Sources */,
 				D8EAFD5F26CCA37400BC9FCA /* WordSearch.swift in Sources */,
 				D812320226BE14B2009F1D77 /* FancyGames.xcdatamodeld in Sources */,
+				D85A91CE26E0160700BBF5B6 /* TilePuzzleContainer.swift in Sources */,
 				D85A91C626DFFB1100BBF5B6 /* GameMenu.swift in Sources */,
+				D85A91DA26F7B3C600BBF5B6 /* Timer.swift in Sources */,
 				D8C59A4C26C9F87300A0B00B /* NavBar.swift in Sources */,
 				D8C59A4E26C9FFD200A0B00B /* Views.swift in Sources */,
 				D812322626BF2FF6009F1D77 /* Globals.swift in Sources */,
 				D8EAFD6326CEB9ED00BC9FCA /* Extensions.swift in Sources */,
 				D81231F626BE14AF009F1D77 /* FancyGamesApp.swift in Sources */,
 				D85A91C026DEBD0E00BBF5B6 /* SettingsContainer.swift in Sources */,
+				D85A91D826E1451700BBF5B6 /* GameView.swift in Sources */,
 				D8EAFD5D26CB0DFC00BC9FCA /* WordSearchContainer.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

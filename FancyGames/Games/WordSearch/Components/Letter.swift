@@ -46,7 +46,7 @@ struct Letter: View, Identifiable {
                     .overlay(
                         Text(letter.uppercased())
                             .foregroundColor(colorSource.selectedTheme.primary)
-                            .font(.body)
+                            .font(.system(size: size * 0.6))
                     )
             )
     }
