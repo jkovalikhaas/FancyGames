@@ -15,7 +15,6 @@
 		D812323726C33DF1009F1D77 /* Animals.json in Resources */ = {isa = PBXBuildFile; fileRef = D812323626C33DF1009F1D77 /* Animals.json */; };
 		D812323B26C353EE009F1D77 /* Words.swift in Sources */ = {isa = PBXBuildFile; fileRef = D812323A26C353EE009F1D77 /* Words.swift */; };
 		D835516926FE49DA00894DE1 /* ColorSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = D835516826FE49DA00894DE1 /* ColorSource.swift */; };
-		D835516B26FE4ACA00894DE1 /* WordSearchSave.swift in Sources */ = {isa = PBXBuildFile; fileRef = D835516A26FE4ACA00894DE1 /* WordSearchSave.swift */; };
 		D857B8B326FF700B0033A271 /* WordSearchGesture.swift in Sources */ = {isa = PBXBuildFile; fileRef = D857B8B226FF700B0033A271 /* WordSearchGesture.swift */; };
 		D85A91B626DBC30400BBF5B6 /* Colors.json in Resources */ = {isa = PBXBuildFile; fileRef = D85A91B526DBC30400BBF5B6 /* Colors.json */; };
 		D85A91B826DD439D00BBF5B6 /* Food.json in Resources */ = {isa = PBXBuildFile; fileRef = D85A91B726DD439D00BBF5B6 /* Food.json */; };
@@ -54,7 +53,6 @@
 		D812323626C33DF1009F1D77 /* Animals.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Animals.json; sourceTree = "<group>"; };
 		D812323A26C353EE009F1D77 /* Words.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Words.swift; sourceTree = "<group>"; };
 		D835516826FE49DA00894DE1 /* ColorSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorSource.swift; sourceTree = "<group>"; };
-		D835516A26FE4ACA00894DE1 /* WordSearchSave.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchSave.swift; sourceTree = "<group>"; };
 		D857B8B226FF700B0033A271 /* WordSearchGesture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchGesture.swift; sourceTree = "<group>"; };
 		D85A91B526DBC30400BBF5B6 /* Colors.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Colors.json; sourceTree = "<group>"; };
 		D85A91B726DD439D00BBF5B6 /* Food.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Food.json; sourceTree = "<group>"; };
@@ -190,7 +188,6 @@
 		D8444E9326FE47FE00FD93A1 /* Saves */ = {
 			isa = PBXGroup;
 			children = (
-				D835516A26FE4ACA00894DE1 /* WordSearchSave.swift */,
 			);
 			path = Saves;
 			sourceTree = "<group>";
@@ -377,7 +374,6 @@
 				D8EAFD6326CEB9ED00BC9FCA /* Extensions.swift in Sources */,
 				D81231F626BE14AF009F1D77 /* FancyGamesApp.swift in Sources */,
 				D85A91C026DEBD0E00BBF5B6 /* SettingsContainer.swift in Sources */,
-				D835516B26FE4ACA00894DE1 /* WordSearchSave.swift in Sources */,
 				D85A91D826E1451700BBF5B6 /* GameView.swift in Sources */,
 				D8EAFD5D26CB0DFC00BC9FCA /* WordSearchContainer.swift in Sources */,
 			);

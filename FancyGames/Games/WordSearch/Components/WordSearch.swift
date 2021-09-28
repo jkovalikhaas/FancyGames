@@ -9,7 +9,6 @@ struct WordSearch: View {
     @ObservedObject var wordController: WordController
     @ObservedObject var letters = Letters()
     @ObservedObject var timer = TimerController()
-    @ObservedObject internal var wordSearchSave = WordSearchData()
     
     @State var showPopup: Bool = false
     @State var complete: Bool = false
@@ -48,19 +47,15 @@ struct WordSearch: View {
                 timer.pause()
                 showPopup = true
                 complete = true
-                wordSearchSave.scrums = WordSearchScrum()
-                wordSearchSave.save()
             }
             return true
         }
         return false
     }
     
+    // TODO
     func save() {
-        wordSearchSave.scrums = WordSearchScrum(category: wordController.category, subcategory: wordController.subcategory,
-                                                words: wordController.used.map({$0.name}), found: wordController.used.map({$0.found}),
-                                                size: Int(size), time: timer.counter, move: moves, isSaved: true)
-        wordSearchSave.save()
+        
     }
     
     var body: some View {
