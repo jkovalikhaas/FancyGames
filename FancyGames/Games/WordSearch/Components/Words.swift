@@ -127,6 +127,14 @@ class WordController: ObservableObject {
         return array
     }
     
+    func getTitle() -> String {
+        if category == "All" || subcategory == "All" {
+            return category
+        } else {
+            return subcategory
+        }
+    }
+    
     func reset(size: Int = 10) {
         self.size = size
         words.shuffle()

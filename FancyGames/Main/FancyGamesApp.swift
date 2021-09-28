@@ -9,13 +9,11 @@ import SwiftUI
 
 @main
 struct FancyGamesApp: App {
-    let persistenceController = PersistenceController.shared
     
     var body: some Scene {
         WindowGroup {
             HomePage()
                 .environmentObject(ColorSource())
-                .environment(\.managedObjectContext, persistenceController.container.viewContext)
         }
     }
 }

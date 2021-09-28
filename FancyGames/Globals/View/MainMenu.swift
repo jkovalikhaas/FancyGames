@@ -7,61 +7,44 @@
 
 import SwiftUI
 
-enum Menus: CaseIterable {
-    case Main, Games
-    
-    func getMenu() -> [MenuItem] {
-        switch self {
-        case .Main:
-            return [.Games, .Profile, .Settings]
-        case .Games:
-            return [.WordSearch, .TilePuzzle]
-        }
-    }
-}
-
-enum MenuItem: String, CaseIterable {
+enum MenuName: String {
     // Main
     case Games = "Games"
     case Profile = "Profile"
     case Settings = "Settings"
     // Games
+    case Resume = "Resume"
     case WordSearch = "Word Search"
     case TilePuzzle = "Tile Puzzle"
-    
-    func getDestination() -> some View {
-        switch self {
-        case .Games:
-            return AnyView(GameMenu())
-        case .Profile:
-            return AnyView(Test(text: self.rawValue))
-        case .Settings:
-            return AnyView(SettingsContainer())
+}
 
-        case .WordSearch:
-            return AnyView(WordSearchMenu())
-        case .TilePuzzle:
-            return AnyView(Test(text: self.rawValue))
-        }
-    }
+struct MenuItem: Identifiable {
+    let name: String
+    let view: AnyView
+    let id = UUID()
 }
 
 struct MainMenu: View {
     @EnvironmentObject var colorSource: ColorSource
-    
+
     @State private var selection: String?
     
     var title: String = Globals.title
-    var menu = Menus.Main.getMenu()
+    var menu: [MenuItem] = [
+        MenuItem(name: MenuName.Games.rawValue, view: AnyView(GameMenu())),
+        MenuItem(name: MenuName.Profile.rawValue, view: AnyView(Test(text: MenuName.Profile.rawValue))),
+        MenuItem(name: MenuName.Settings.rawValue, view: AnyView(SettingsContainer()))
+    ]
     
     var body: some View {
         ZStack {
             colorSource.selectedTheme.secondary.ignoresSafeArea()
             VStack {
+                Spacer()
                 Header(title: title)
-                ForEach(menu, id: \.self) { item in
-                    NavigationLink(destination: item.getDestination(), tag: item.rawValue, selection: $selection) {
-                        Text(item.rawValue)
+                ForEach(menu) { item in
+                    NavigationLink(destination: item.view, tag: item.name, selection: $selection) {
+                        Text(item.name)
                            .foregroundColor(colorSource.selectedTheme.primary)
                            .modifier(BaseModifier())
                     }

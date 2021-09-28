@@ -44,10 +44,7 @@ struct GameView: ViewModifier {
                     Text("hold")
                         .hidden()
                 }
-                .padding(.horizontal)
-                Spacer()
-                Text("Timer \(timer.getTime())")
-                    .foregroundColor(colorSource.selectedTheme.primary)
+                .modifier(Centered())
                 content
             }
         }
@@ -57,7 +54,7 @@ struct GameView: ViewModifier {
             VStack {
                 Spacer()
                 if complete {
-                    Text("Time \(timer.getTime())")
+                    Text("Time: \(timer.getTime())")
                         .padding(.bottom)
                         .foregroundColor(colorSource.selectedTheme.primary)
                 }

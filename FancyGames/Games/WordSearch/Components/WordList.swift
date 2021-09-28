@@ -35,6 +35,6 @@ struct WordList: View {
                 WordView(word: word)
             }
         }
-        .frame(width: Globals.screenWidth * 0.75, height: nil, alignment: .center)
+        .modifier(Centered(mod: 0.75))
     }
 }

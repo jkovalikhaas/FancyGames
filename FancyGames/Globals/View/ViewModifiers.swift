@@ -96,3 +96,12 @@ struct BasePopup: ViewModifier {
         }
     }
 }
+
+struct Centered: ViewModifier {
+    var mod: CGFloat = 0.9
+    
+    func body(content: Content) -> some View {
+        content
+            .frame(width: Globals.screenWidth * mod, height: nil, alignment: .center)
+    }
+}

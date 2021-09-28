@@ -15,3 +15,14 @@ extension Color {
         self.init(.sRGB, red: red, green: green, blue: blue, opacity: opacity)
     }
 }
+
+extension Array {
+    mutating func push(_ elem: Element) {
+        self.insert(elem, at: 0)
+    }
+    
+    mutating func replaceFirst(_ elem: Element) {
+        self.removeFirst()
+        self.push(elem)
+    }
+}

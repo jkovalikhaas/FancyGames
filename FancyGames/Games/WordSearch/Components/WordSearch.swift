@@ -9,6 +9,7 @@ struct WordSearch: View {
     @ObservedObject var wordController: WordController
     @ObservedObject var letters = Letters()
     @ObservedObject var timer = TimerController()
+    @ObservedObject internal var wordSearchSave = WordSearchData()
     
     @State var showPopup: Bool = false
     @State var complete: Bool = false
@@ -16,7 +17,8 @@ struct WordSearch: View {
     @State var size: Double = 10.0
     @State var cells = [GridItem]()
     @State var cellSize: CGFloat = 30.0
-        
+    @State var moves: Int = 0
+    
     func reset() {
         showPopup = false
         complete = false
@@ -46,73 +48,33 @@ struct WordSearch: View {
                 timer.pause()
                 showPopup = true
                 complete = true
+                wordSearchSave.scrums = WordSearchScrum()
+                wordSearchSave.save()
             }
             return true
         }
         return false
     }
     
-    var selectDrag: some Gesture {
-        DragGesture(coordinateSpace: .named(coordSpace))
-            .onChanged { value in
-                // Start timer
-                timer.start()
-                
-                let startX = Int((value.startLocation.x / cellSize).rounded(.down))
-                let startY = Int((value.startLocation.y / cellSize).rounded(.down))
-                let startIndex = startX + startY * Int(size)
-                // Return if either starting coordinate is out of bounds
-                if startX < 0 || startX > Int(size) - 1 || startY < 0 || startY > Int(size) - 1 {
-                    return
-                }
-                
-                let currentX = Int((value.location.x / cellSize).rounded(.down))
-                let currentY = Int((value.location.y / cellSize).rounded(.down))
-                // return if any click values are out of bounds
-                if currentX < 0 || currentX > Int(size) - 1 || currentY < 0 || currentY > Int(size) - 1 {
-                    return
-                }
-                // slope from start to current
-                let slope: CGFloat = abs(CGFloat(currentY - startY) / CGFloat(currentX - startX))
-                
-                selected = [startIndex]
-                if slope == .infinity {
-                    // vertical line
-                    let length = Int(currentY - startY)
-                    for i in 1...(abs(length)) {
-                        selected.append(length > 0 ? startIndex + Int(size) * i : startIndex - Int(size) * i)
-                    }
-                } else if slope == 0 {
-                    // horizontal line
-                    let length = Int(currentX - startX)
-                    for i in 1...(abs(length)) {
-                        selected.append(length > 0 ? startIndex + i : startIndex - i)
-                    }
-                } else if (slope == 1) {
-                    // diagonal line
-                    let xLength = Int(currentY - startY)
-                    let yLength = Int(currentX - startX)
-                    for i in 1...(abs(xLength)) {
-                        let rightDown = startIndex + i + Int(size) * i
-                        let rightUp = startIndex + i - Int(size) * i
-                        let leftDown = startIndex - i + Int(size) * i
-                        let leftUp = startIndex - i - Int(size) * i
-                        selected.append(xLength > 0 && yLength > 0 ? rightDown :
-                                        xLength < 0 && yLength > 0 ? rightUp :
-                                        xLength > 0 && yLength < 0 ? leftDown :
-                                        leftUp)
-                    }
-                }
-                letters.updateColor(list: selected, color: .Selected)
-            }
-            .onEnded { value in
-                letters.updateColor(list: selected, color: checkFound() ? .Found : .Base)
-            }
+    func save() {
+        wordSearchSave.scrums = WordSearchScrum(category: wordController.category, subcategory: wordController.subcategory,
+                                                words: wordController.used.map({$0.name}), found: wordController.used.map({$0.found}),
+                                                size: Int(size), time: timer.counter, move: moves, isSaved: true)
+        wordSearchSave.save()
     }
     
     var body: some View {
         ZStack {
             VStack {
+                Spacer()
+                HStack {
+                    Text("Moves: \(moves)")
+                        .foregroundColor(colorSource.selectedTheme.primary)
+                    Spacer()
+                    Text("Timer: \(timer.getTime())")
+                        .foregroundColor(colorSource.selectedTheme.primary)
+                }
+                .modifier(Centered())
                 Spacer()
                 LazyVGrid(columns: cells, spacing: 0) {
                     ForEach(letters.letters, id: \.id) { letter in
@@ -133,6 +95,7 @@ struct WordSearch: View {
                 cells = Array(repeating: .init(.flexible()), count: Int(size))
                 cellSize = (Globals.screenWidth * 0.8) / CGFloat(size)
                 letters.createList(list: wordController.grid, size: cellSize)
+                save()
             }
         }
         .onChange(of: showPopup) { _ in
@@ -140,7 +103,7 @@ struct WordSearch: View {
                 complete = false
             }
         }
-        .modifier(GameView(title: wordController.category == "All" ? wordController.category : wordController.subcategory,
-                           reset: reset, timer: timer, showMenu: $showPopup, complete: $complete))
+        .modifier(GameView(title: wordController.getTitle(), reset: reset,
+                           timer: timer, showMenu: $showPopup, complete: $complete))
     }
 }
