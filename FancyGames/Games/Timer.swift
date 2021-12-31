@@ -35,6 +35,10 @@ class TimerController: ObservableObject {
         counter = 0.0
     }
     
+    func setTime(time: Double) {
+        counter = time
+    }
+    
     func getTime() -> String {
         let minutes = Int(counter) / 60 % 60
         let seconds = Int(counter) % 60

@@ -17,4 +17,5 @@ enum JSONFiles: String, CaseIterable {
     case Food = "Food"
     case Countries = "Countries"
     case LeagueChamps = "League Champs"
+    case Pokemon = "Pokemon"
 }

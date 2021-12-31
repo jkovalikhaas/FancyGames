@@ -40,6 +40,16 @@ class WordController: ObservableObject {
         filterCategories()
     }
     
+    init(size: Int = 10, category: String, subcategory: String, used: [Word], grid: [String]) {
+        self.size = size
+        self.category = category
+        self.subcategory = subcategory
+        self.used = used
+        self.grid = grid
+        words = generateWords()
+        filterCategories()
+    }
+    
     func setUp(size: Int = 10, category: String = "All", subcategory: String = "All") {
         self.size = size
         self.category = category
@@ -82,14 +92,16 @@ class WordController: ObservableObject {
         }
 
         var array = [Word]()
-        var index = 0
         while array.count < size - 2 {
             if coppied.isEmpty { break }
-            var elem: Word = coppied.popLast()!
+            let elem: Word = coppied.popLast()!
             if elem.name.count > size || array.contains(elem) { continue }
-            elem.index = index
-            index += 1
             array.append(elem)
+        }
+
+        array.sort(by: { $0.name < $1.name })
+        for i in (0...array.count - 1) {
+            array[i].index = i
         }
         
         return array

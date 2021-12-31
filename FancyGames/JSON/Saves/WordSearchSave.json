@@ -1,0 +1,16 @@
+{
+    "WordSearchSave": {
+        "category": "",
+        "subcategory": ""
+        "moves": 0,
+        "size": 0,
+        "time": 0,
+        "current": false,
+        "words": [
+            "word": {
+                "word": ""
+                "found": false
+            }
+        ]
+    }
+}

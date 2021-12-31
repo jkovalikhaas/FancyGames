@@ -13,6 +13,7 @@ import SwiftUI
 import CoreData
 
 struct HomePage: View {
+    @Environment(\.managedObjectContext) private var managedObject
     @EnvironmentObject var colorSource: ColorSource
     
     var body: some View {

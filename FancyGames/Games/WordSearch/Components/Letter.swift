@@ -57,7 +57,7 @@ class Letters: ObservableObject {
     
     // creates list of Letters based on [String], for all empty Strings add a random letter
     func createList(list: [String], size: CGFloat) {
-        letters =  list.map { x in
+        letters = list.map { x in
             if x.isEmpty {
                 return Letter(letter: Globals.randomLetter(), size: size, word: -1)
             } else {
@@ -70,6 +70,14 @@ class Letters: ObservableObject {
                 return Letter(letter: letter, size: size, word: Int(String(temp))!)
             }
         }
+    }
+    
+    func createList(list: [LetterSave], size: CGFloat) {
+        letters = list.map { x in
+            return Letter(letter: x.unwrapedLetter, size: size, word: x.unwrappedWord, found: x.found)
+        }
+        let foundList = list.filter({ $0.found }).map({ Int($0.index) })
+        updateColor(list: foundList, color: .Found)
     }
     
     func initLetters(list: [String], size: CGFloat) {

@@ -12,13 +12,21 @@ struct WordSearchContainer: View {
     var category: String
     var subcategory: String
     var wordController: WordController
+    var moves: Int = 0
+    var time: Double = 0.0
+    var resume: Bool = false
+    var letterSave = [LetterSave]()
     
     var body: some View {
         VStack {
-            WordSearch(wordController: wordController, size: size)
-                .onAppear {
-                    wordController.setUp(size: Int(size), category: category, subcategory: subcategory)
-                }
+            if resume {
+                WordSearch(wordController: wordController, size: size, moves: moves, oldTime: time, letterSave: letterSave)
+            } else {
+                WordSearch(wordController: wordController, size: size)
+                    .onAppear {
+                        wordController.setUp(size: Int(size), category: category, subcategory: subcategory)
+                    }
+            }
         }
     }
 }

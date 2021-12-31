@@ -1,10 +1,14 @@
 import SwiftUI
+import CoreData
 
 struct WordSearch: View {
     let coordSpace = "wordsearch"
     
     @EnvironmentObject var colorSource: ColorSource
     @Environment(\.presentationMode) var presentationMode: Binding<PresentationMode>
+    @Environment(\.managedObjectContext) internal var managedObject
+
+    @FetchRequest(sortDescriptors: []) var saves: FetchedResults<WordSearchSave>
     
     @ObservedObject var wordController: WordController
     @ObservedObject var letters = Letters()
@@ -17,6 +21,9 @@ struct WordSearch: View {
     @State var cells = [GridItem]()
     @State var cellSize: CGFloat = 30.0
     @State var moves: Int = 0
+    
+    var oldTime: Double = -1.0
+    var letterSave = [LetterSave]()
     
     func reset() {
         showPopup = false
@@ -47,15 +54,11 @@ struct WordSearch: View {
                 timer.pause()
                 showPopup = true
                 complete = true
+                save()
             }
             return true
         }
         return false
-    }
-    
-    // TODO
-    func save() {
-        
     }
     
     var body: some View {
@@ -87,15 +90,24 @@ struct WordSearch: View {
         }
         .onAppear {
             DispatchQueue.main.async {
+                if oldTime > 0 {
+                    timer.setTime(time: oldTime)
+                }
                 cells = Array(repeating: .init(.flexible()), count: Int(size))
                 cellSize = (Globals.screenWidth * 0.8) / CGFloat(size)
-                letters.createList(list: wordController.grid, size: cellSize)
+                if letterSave.isEmpty {
+                    letters.createList(list: wordController.grid, size: cellSize)
+                } else {
+                    letters.createList(list: letterSave, size: cellSize)
+                }
                 save()
             }
         }
         .onChange(of: showPopup) { _ in
             if !showPopup {
                 complete = false
+            } else {
+                save()
             }
         }
         .modifier(GameView(title: wordController.getTitle(), reset: reset,
