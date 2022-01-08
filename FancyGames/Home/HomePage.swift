@@ -14,11 +14,16 @@ import CoreData
 
 struct HomePage: View {
     @Environment(\.managedObjectContext) private var managedObject
+    
     @EnvironmentObject var colorSource: ColorSource
+    @EnvironmentObject var goHome: GoHome
     
     var body: some View {
         NavigationView {
             MainMenu()
+                .onAppear {
+                    goHome.goHome = false
+                }
         }
         .navigationViewStyle(StackNavigationViewStyle())
         .navigationBarColor(UIColor(colorSource.selectedTheme.secondary), UIColor(colorSource.selectedTheme.primary))

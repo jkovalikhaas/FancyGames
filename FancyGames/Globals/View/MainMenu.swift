@@ -26,7 +26,7 @@ struct MenuItem: Identifiable {
 
 struct MainMenu: View {
     @EnvironmentObject var colorSource: ColorSource
-
+    
     @State private var selection: String?
     
     var title: String = Globals.title

@@ -8,12 +8,15 @@
 import SwiftUI
 
 enum Options: String, CaseIterable {
+    case Home = "Home"
     case NewPuzzle = "New Puzzle"
     case Reset = "Reset"
 }
 
 struct GameView: ViewModifier {
     @EnvironmentObject var colorSource: ColorSource
+    @EnvironmentObject var goHome: GoHome
+    
     @Environment(\.presentationMode) var presentationMode: Binding<PresentationMode>
     
     var title: String
@@ -63,8 +66,13 @@ struct GameView: ViewModifier {
                         showMenu = false
                         complete = false
                         switch item {
+                        case .Home:
+                            goHome.goHome = true
+                            self.presentationMode.wrappedValue.dismiss()
+                            break
                         case .NewPuzzle:
                             self.presentationMode.wrappedValue.dismiss()
+                            break
                         case .Reset:
                             reset()
                         }

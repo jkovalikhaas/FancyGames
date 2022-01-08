@@ -36,6 +36,7 @@
 		D8B36B35277E6709004CF4D6 /* WordSave+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8B36B34277E6709004CF4D6 /* WordSave+CoreDataClass.swift */; };
 		D8B36B37277E672D004CF4D6 /* WordSearchSave+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8B36B36277E672D004CF4D6 /* WordSearchSave+CoreDataClass.swift */; };
 		D8B36B39277E67BC004CF4D6 /* WordSave+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8B36B38277E67BC004CF4D6 /* WordSave+CoreDataProperties.swift */; };
+		D8B36B3F278A2FA7004CF4D6 /* GoHome.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8B36B3E278A2FA7004CF4D6 /* GoHome.swift */; };
 		D8C59A4026C6D5F300A0B00B /* Letter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A3F26C6D5F300A0B00B /* Letter.swift */; };
 		D8C59A4226C6D64D00A0B00B /* GenerateGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */; };
 		D8C59A4426C84D0500A0B00B /* WordSearchNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A4326C84D0500A0B00B /* WordSearchNode.swift */; };
@@ -83,6 +84,7 @@
 		D8B36B34277E6709004CF4D6 /* WordSave+CoreDataClass.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "WordSave+CoreDataClass.swift"; sourceTree = "<group>"; };
 		D8B36B36277E672D004CF4D6 /* WordSearchSave+CoreDataClass.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "WordSearchSave+CoreDataClass.swift"; sourceTree = "<group>"; };
 		D8B36B38277E67BC004CF4D6 /* WordSave+CoreDataProperties.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "WordSave+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		D8B36B3E278A2FA7004CF4D6 /* GoHome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoHome.swift; sourceTree = "<group>"; };
 		D8C59A3F26C6D5F300A0B00B /* Letter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Letter.swift; sourceTree = "<group>"; };
 		D8C59A4126C6D64D00A0B00B /* GenerateGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerateGrid.swift; sourceTree = "<group>"; };
 		D8C59A4326C84D0500A0B00B /* WordSearchNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchNode.swift; sourceTree = "<group>"; };
@@ -201,6 +203,7 @@
 			children = (
 				D8EAFD6426D03CD900BC9FCA /* AppStorage.swift */,
 				D835516826FE49DA00894DE1 /* ColorSource.swift */,
+				D8B36B3E278A2FA7004CF4D6 /* GoHome.swift */,
 			);
 			path = Attributes;
 			sourceTree = "<group>";
@@ -407,6 +410,7 @@
 				D8EAFD6A26DA9BF400BC9FCA /* WordSearchMenu.swift in Sources */,
 				D85A91C426DEF1E000BBF5B6 /* Enums.swift in Sources */,
 				D8C59A4226C6D64D00A0B00B /* GenerateGrid.swift in Sources */,
+				D8B36B3F278A2FA7004CF4D6 /* GoHome.swift in Sources */,
 				D8EAFD6126CEB1F100BC9FCA /* ColorController.swift in Sources */,
 				D812323B26C353EE009F1D77 /* Words.swift in Sources */,
 				D812322F26C1DFBD009F1D77 /* HomePage.swift in Sources */,
@@ -573,7 +577,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.01.25;
+				MARKETING_VERSION = 0.01.26;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
@@ -596,7 +600,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.01.25;
+				MARKETING_VERSION = 0.01.26;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
