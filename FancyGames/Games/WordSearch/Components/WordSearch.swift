@@ -9,7 +9,8 @@ struct WordSearch: View {
     @Environment(\.managedObjectContext) internal var managedObject
 
     @FetchRequest(sortDescriptors: []) var saves: FetchedResults<WordSearchSave>
-    
+    @FetchRequest(sortDescriptors: []) var stats: FetchedResults<WordSearchStats>
+
     @ObservedObject var wordController: WordController
     @ObservedObject var letters = Letters()
     @ObservedObject var timer = TimerController()
@@ -50,11 +51,12 @@ struct WordSearch: View {
             }
             letters.toggleFound(list: selected)
             wordController.used[foundWord.index].found = true
+            updateWordsFound()
             if wordController.allFound() {
                 timer.pause()
                 showPopup = true
                 complete = true
-                save()
+                setStats()
             }
             return true
         }

@@ -1,268 +1,1320 @@
-
 {
-    "Animal": [
-        {"name": "Aardvark", "category": "Mammal"},
-        {"name": "Albatross", "category": "Bird"},
-        {"name": "Alligator", "category": "Reptile"},
-        {"name": "Alpaca", "category": "Mammal"},
-        {"name": "Anaconda", "category": "Reptile,Snake"},
-        {"name": "Ant", "category": "Insect"},
-        {"name": "Anteater", "category": "Mammal"},
-        {"name": "Antelope", "category": "Mammal"},
-        {"name": "Weasel", "category": "Mammal,Rodent"},
-        {"name": "Goat", "category": "Mammal"},
-        {"name": "Ferret", "category": "Mammal,Rodent"},
-        {"name": "Jellyfish", "category": "Marine"},
-        {"name": "Blue Whale", "category": "Mammal,Marine"},
-        {"name": "Blobfish", "category": "Fish,Marine"},
-        {"name": "Crocodile", "category": "Reptile"},
-        {"name": "Snail", "category": ""},
-        {"name": "Great White Shark", "category": "Fish,Marine"},
-        {"name": "Tiger", "category": "Mammal,Big Cat"},
-        {"name": "Lion", "category": "Mammal,Big Cat"},
-        {"name": "Salmon", "category": "Fish"},
-        {"name": "Toad", "category": "Amphibian"},
-        {"name": "Octopus", "category": "Marine"},
-        {"name": "Squirrel", "category": "Mammal,Rodent"},
-        {"name": "Squid", "category": "Marine"},
-        {"name": "Wolverine", "category": "Mammal"},
-        {"name": "Pangolin", "category": "Mammal"},
-        {"name": "Monkey", "category": "Mammal,Primate"},
-        {"name": "Wolf", "category": "Mammal"},
-        {"name": "Beetle", "category": "Insect"},
-        {"name": "Tuna", "category": "Fish"},
-        {"name": "Koala", "category": "Mammal,Marsupial"},
-        {"name": "Panda", "category": "Mammal"},
-        {"name": "Raccoon", "category": "Mammal"},
-        {"name": "Elephant", "category": "Mammal"},
-        {"name": "Dragonfly", "category": "Insect"},
-        {"name": "Impala", "category": "Mammal"},
-        {"name": "Falcon", "category": "Bird"},
-        {"name": "Honey Badger", "category": "Mammal"},
-        {"name": "Camel", "category": "Mammal"},
-        {"name": "Opossum", "category": "Mammal,Marsupial"},
-        {"name": "Bald Eagle", "category": "Bird"},
-        {"name": "Dog", "category": "Mammal"},
-        {"name": "Turtle", "category": "Reptile"},
-        {"name": "Polar Bear", "category": "Mammal,Marine"},
-        {"name": "Flounder", "category": "Fish,Marine"},
-        {"name": "Tapir", "category": "Mammal"},
-        {"name": "Porcupine", "category": "Mammal"},
-        {"name": "Mandrill", "category": "Mammal,Primate"},
-        {"name": "Rat", "category": "Mammal,Rodent"},
-        {"name": "Gopher", "category": "Mammal,Rodent"},
-        {"name": "Frog", "category": "Amphibian"},
-        {"name": "Lemur", "category": "Mammal,Primate"},
-        {"name": "Cheetah", "category": "Mammal,Big Cat"},
-        {"name": "Lynx", "category": "Mammal,Big Cat"},
-        {"name": "Walrus", "category": "Mammal,Marine"},
-        {"name": "Otter", "category": "Mammal,Marine"},
-        {"name": "Manatee", "category": "Mammal,Marine"},
-        {"name": "Bumblebee", "category": "Insect"},
-        {"name": "Owl", "category": "Bird"},
-        {"name": "Capybara", "category": "Mammal,Rodent"},
-        {"name": "Mammoth", "category": "Mammal,Ancient"},
-        {"name": "Cat", "category": "Mammal"},
-        {"name": "Dragon", "category": "Mythical"},
-        {"name": "Grasshopper", "category": "Insect"},
-        {"name": "Mole", "category": "Mammal,Rodent"},
-        {"name": "Bonobo", "category": "Mammal,Primate"},
-        {"name": "Centipede", "category": "Insect"},
-        {"name": "Harpy Eagle", "category": "Bird"},
-        {"name": "Pelican", "category": "Bird"},
-        {"name": "Wildebeest", "category": "Mammal"},
-        {"name": "Turkey", "category": "Bird"},
-        {"name": "Jaguar", "category": "Mammal,Big Cat"},
-        {"name": "Zebra", "category": "Mammal"},
-        {"name": "Moose", "category": "Mammal"},
-        {"name": "Chinchilla", "category": "Mammal,Rodent"},
-        {"name": "Caterpillar", "category": "Insect"},
-        {"name": "Wallaby", "category": "Mammal,Marsupial"},
-        {"name": "Giraffe", "category": "Mammal"},
-        {"name": "Chimpanzee", "category": "Mammal,Primate"},
-        {"name": "Fennec Fox", "category": "Mammal"},
-        {"name": "Tucan", "category": "Bird"},
-        {"name": "Lobster", "category": ""},
-        {"name": "Liger", "category": "Mammal,Big Cat"},
-        {"name": "Puma", "category": "Mammal,Big Cat"},
-        {"name": "Cobra", "category": "Reptile,Snake"},
-        {"name": "Osprey", "category": "Bird"},
-        {"name": "Flamingo", "category": "Bird"},
-        {"name": "Python", "category": "Reptile,Snake"},
-        {"name": "Clown Fish", "category": "Fish,Marine"},
-        {"name": "Cow", "category": "Mammal"},
-        {"name": "Armadillo", "category": "Mammal"},
-        {"name": "Butterfly", "category": "Insect"},
-        {"name": "Barracuda", "category": "Fish,Marine"},
-        {"name": "Worm", "category": ""},
-        {"name": "Penguin", "category": "Bird,Marine"},
-        {"name": "Puffin", "category": "Bird,Marine"},
-        {"name": "Dolphin", "category": "Mammal,Marine"},
-        {"name": "Sun Bear", "category": "Mammal"},
-        {"name": "Catfish", "category": "Fish"},
-        {"name": "Emu", "category": "Bird"},
-        {"name": "Hedgehog", "category": "Mammal,Rodent"},
-        {"name": "Hyena", "category": "Mammal"},
-        {"name": "Slug", "category": ""},
-        {"name": "Orangutan", "category": "Mammal,Primate"},
-        {"name": "Axolotl", "category": "Amphibian"},
-        {"name": "Piranha", "category": "Fish"},
-        {"name": "Seahorse", "category": "Fish,Marine"},
-        {"name": "Shrimp", "category": "Marine"},
-        {"name": "Praying Mantis", "category": "Insect"},
-        {"name": "Pufferfish", "category": "Fish,Marine"},
-        {"name": "Ostrich", "category": "Bird"},
-        {"name": "Chipmunk", "category": "Mammal,Rodent"},
-        {"name": "Narwhal", "category": "Mammal,Marine"},
-        {"name": "Ocelot", "category": "Mammal,Big Cat"},
-        {"name": "Tarantula", "category": ""},
-        {"name": "Whale Shark", "category": "Fish,Marine"},
-        {"name": "Meerkat", "category": "Mammal"},
-        {"name": "Orca", "category": "Mammal,Marine"},
-        {"name": "Parrot", "category": "Bird"},
-        {"name": "Hippopotamus", "category": "Mammal"},
-        {"name": "Iguana", "category": "Reptile"},
-        {"name": "Carp", "category": "Fish"},
-        {"name": "Hammerhead", "category": "Fish,Marine"},
-        {"name": "Electric Eel", "category": "Fish"},
-        {"name": "Aye Aye", "category": "Mammal"},
-        {"name": "Gazelle", "category": "Mammal"},
-        {"name": "Rattlesnake", "category": "Reptile,Snake"},
-        {"name": "Red Panda", "category": "Mammal"},
-        {"name": "Komodo Dragon", "category": "Reptile"},
-        {"name": "Salamander", "category": "Amphibian"},
-        {"name": "Rhinoceros", "category": "Mammal"},
-        {"name": "Gecko", "category": "Reptile"},
-        {"name": "Seal", "category": "Mammal,Marine"},
-        {"name": "Chameleon", "category": "Reptile"},
-        {"name": "Moray Eel", "category": "Fish,Marine"},
-        {"name": "Hornbill", "category": "Bird"},
-        {"name": "Woodpecker", "category": "Bird"},
-        {"name": "Coyote", "category": "Mammal"},
-        {"name": "Blue Jay", "category": "Bird"},
-        {"name": "Badger", "category": "Mammal"},
-        {"name": "Hawk", "category": "Fish"},
-        {"name": "Pig", "category": "Mammal"},
-        {"name": "Deer", "category": "Mammal"},
-        {"name": "Pike", "category": "Fish"},
-        {"name": "Cassowary", "category": "Bird"},
-        {"name": "Lamb", "category": "Mammal"},
-        {"name": "Sloth", "category": "Mammal"},
-        {"name": "Hornet", "category": "Insect"},
-        {"name": "Scorpion", "category": ""},
-        {"name": "Baboon", "category": "Mammal,Primate"},
-        {"name": "Macaw", "category": "Bird"},
-        {"name": "Gibbon", "category": "Mammal,Primate"},
-        {"name": "Unicorn", "category": "Mythical"},
-        {"name": "Grizzley Bear", "category": "Mammal"},
-        {"name": "Condor", "category": "Bird"},
-        {"name": "Donkey", "category": "Mammal"},
-        {"name": "Bat", "category": "Mammal"},
-        {"name": "Tasmanian Devil", "category": "Mammal"},
-        {"name": "Lady Bug", "category": "Insect"},
-        {"name": "Leopard", "category": "Mammal,Big Cat"},
-        {"name": "Boar", "category": "Mammal"},
-        {"name": "Skunk", "category": "Mammal"},
-        {"name": "Stingray", "category": "Fish,Marine"},
-        {"name": "Rooster", "category": "Bird"},
-        {"name": "Discus", "category": "Fish"},
-        {"name": "Humming Bird", "category": "Bird"},
-        {"name": "Horse", "category": "Mammal"},
-        {"name": "Cardinal", "category": "Bird"},
-        {"name": "Ibis", "category": "Bird"},
-        {"name": "Tiger Shark", "category": "Fish,Marine"},
-        {"name": "Fox", "category": "Mammal"},
-        {"name": "Mouse", "category": "Mammal,Rodent"},
-        {"name": "Kiwi", "category": "Bird"},
-        {"name": "Crab", "category": ""},
-        {"name": "Yak", "category": "Mammal"},
-        {"name": "Gorilla", "category": "Mammal,Primate"},
-        {"name": "Sperm Whale", "category": "Mammal,Marine"},
-        {"name": "Elk", "category": "Mammal"},
-        {"name": "Kangaroo", "category": "Mammal"},
-        {"name": "Peacock", "category": "Bird"},
-        {"name": "Chicken", "category": "Bird"},
-        {"name": "Dugong", "category": "Mammal,Marine"},
-        {"name": "Duck", "category": "Bird"},
-        {"name": "Buffalo", "category": "Mammal"},
-        {"name": "Moth", "category": "Insect"},
-        {"name": "Panther", "category": "Mammal,Big Cat"},
-        {"name": "Rabbit", "category": "Mammal,Rodent"},
-        {"name": "Grouper", "category": "Fish,Marine"},
-        {"name": "Tortoise", "category": "Reptile"},
-        {"name": "Vulture", "category": "Bird"},
-        {"name": "Goose", "category": "Bird"},
-        {"name": "Sea Lion", "category": "Mammal,Marine"},
-        {"name": "Beaver", "category": "Mammal"},
-        {"name": "Quail", "category": "Bird"},
-        {"name": "Hellbender", "category": "Amphibian"},
-        {"name": "Llama", "category": "Mammal"},
-        {"name": "Phoenix", "category": "Mythical"},
-        {"name": "Ogre", "category": "Mermaid"},
-        {"name": "Cyclops", "category": "Mythical"},
-        {"name": "Minotaur", "category": "Mythical"},
-        {"name": "Centaur", "category": "Mythical"},
-        {"name": "Werewolf", "category": "Mythical"},
-        {"name": "Loch Ness Monster", "category": "Mythical"},
-        {"name": "Basilisk", "category": "Mythical"},
-        {"name": "Chimera", "category": "Mythical"},
-        {"name": "Hydra", "category": "Mythical"},
-        {"name": "Banshee", "category": "Mythical"},
-        {"name": "Vampire", "category": "Mythical"},
-        {"name": "Zebu", "category": "Mammal"},
-        {"name": "Warthog", "category": "Mammal"},
-        {"name": "Capuchin", "category": "Mammal,Primate"},
-        {"name": "Vole", "category": "Mammal,Rodent"},
-        {"name": "Wasp", "category": "Insect"},
-        {"name": "Tuatara", "category": "Reptile"},
-        {"name": "Termite", "category": ""},
-        {"name": "Mosquito", "category": "Insect"},
-        {"name": "Swan", "category": "Bird"},
-        {"name": "Sparrow", "category": "Bird"},
-        {"name": "Serval", "category": "Mammal"},
-        {"name": "Reindeer", "category": "Mammal"},
-        {"name": "Quokka", "category": "Mammal,Rodent"},
-        {"name": "Marmoset", "category": "Mammal,Primate"},
-        {"name": "Poison Dart Frog", "category": "Amphibian"},
-        {"name": "Platypus", "category": "Mammal,Marsupial"},
-        {"name": "Pheasant", "category": "Bird"},
-        {"name": "Oyster", "category": ""},
-        {"name": "Okapi", "category": "Mammal"},
-        {"name": "Numbat", "category": "Mammal,Marsupial"},
-        {"name": "Mule", "category": "Mammal"},
-        {"name": "Millipede", "category": ""},
-        {"name": "Manta Ray", "category": "Fish,Marine"},
-        {"name": "Lemming", "category": "Mammal,Rodent"},
-        {"name": "Monitor Lizard", "category": "Reptile"},
-        {"name": "Kudu", "category": "Mammal"},
-        {"name": "Kingfisher", "category": "Bird"},
-        {"name": "Jackal", "category": "Mammal"},
-        {"name": "Horseshoe Crab", "category": ""},
-        {"name": "Heron", "category": "Bird"},
-        {"name": "Hermit Crab", "category": ""},
-        {"name": "Hamster", "category": "Mammal,Rodent"},
-        {"name": "Guinea Pig", "category": "Mammal,Rodent"},
-        {"name": "Gila Monster", "category": "Reptile"},
-        {"name": "Gharial", "category": "Reptile"},
-        {"name": "Gar", "category": "Fish"},
-        {"name": "Gerbil", "category": "Mammal,Rodent"},
-        {"name": "Frilled Lizard", "category": "Reptile"},
-        {"name": "Shrew", "category": "Mammal,Rodent"},
-        {"name": "Echidna", "category": "Mammal"},
-        {"name": "Dodo", "category": "Bird,Ancient"},
-        {"name": "Sabre-Toothed Cat", "category": "Mammal,Big Cat,Ancient"},
-        {"name": "Dingo", "category": "Mammal"},
-        {"name": "Dhole", "category": "Mammal"},
-        {"name": "Cuttlefish", "category": ""},
-        {"name": "Crane", "category": "Bird"},
-        {"name": "Cockroach", "category": "Insect"},
-        {"name": "Coati", "category": "Mammal"},
-        {"name": "Cichlid", "category": "Fish"},
-        {"name": "Dik-Dik", "category": "Mammal"},
-        {"name": "Honey Badger", "category": "Mammal"},
-        {"name": "Bandicoot", "category": "Mammal,Rodent"},
-        {"name": "Bobcat", "category": "Mammal,Big Cat"},
-        {"name": "Caiman", "category": "Reptile"},
-        {"name": "Caracal", "category": "Mammal,Big Cat"}
+    "Animals": [
+        {
+            "name": "Aardvark",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Albatross",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Alligator",
+            "category": "Reptile",
+            "found": "0"
+        },
+        {
+            "name": "Alpaca",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Anaconda",
+            "category": "Reptile,Snake",
+            "found": "0"
+        },
+        {
+            "name": "Ant",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Anteater",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Antelope",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Weasel",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Goat",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Ferret",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Jellyfish",
+            "category": "Marine",
+            "found": "0"
+        },
+        {
+            "name": "Blue Whale",
+            "category": "Mammal,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Blobfish",
+            "category": "Fish,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Crocodile",
+            "category": "Reptile",
+            "found": "0"
+        },
+        {
+            "name": "Snail",
+            "category": "",
+            "found": "0"
+        },
+        {
+            "name": "Great White Shark",
+            "category": "Fish,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Tiger",
+            "category": "Mammal,Big Cat",
+            "found": "0"
+        },
+        {
+            "name": "Lion",
+            "category": "Mammal,Big Cat",
+            "found": "0"
+        },
+        {
+            "name": "Salmon",
+            "category": "Fish",
+            "found": "0"
+        },
+        {
+            "name": "Toad",
+            "category": "Amphibian",
+            "found": "0"
+        },
+        {
+            "name": "Octopus",
+            "category": "Marine",
+            "found": "0"
+        },
+        {
+            "name": "Squirrel",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Squid",
+            "category": "Marine",
+            "found": "0"
+        },
+        {
+            "name": "Wolverine",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Pangolin",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Monkey",
+            "category": "Mammal,Primate",
+            "found": "0"
+        },
+        {
+            "name": "Wolf",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Beetle",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Tuna",
+            "category": "Fish",
+            "found": "0"
+        },
+        {
+            "name": "Koala",
+            "category": "Mammal,Marsupial",
+            "found": "0"
+        },
+        {
+            "name": "Panda",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Raccoon",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Elephant",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Dragonfly",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Impala",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Falcon",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Honey Badger",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Camel",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Opossum",
+            "category": "Mammal,Marsupial",
+            "found": "0"
+        },
+        {
+            "name": "Bald Eagle",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Dog",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Turtle",
+            "category": "Reptile",
+            "found": "0"
+        },
+        {
+            "name": "Polar Bear",
+            "category": "Mammal,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Flounder",
+            "category": "Fish,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Tapir",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Porcupine",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Mandrill",
+            "category": "Mammal,Primate",
+            "found": "0"
+        },
+        {
+            "name": "Rat",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Gopher",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Frog",
+            "category": "Amphibian",
+            "found": "0"
+        },
+        {
+            "name": "Lemur",
+            "category": "Mammal,Primate",
+            "found": "0"
+        },
+        {
+            "name": "Cheetah",
+            "category": "Mammal,Big Cat",
+            "found": "0"
+        },
+        {
+            "name": "Lynx",
+            "category": "Mammal,Big Cat",
+            "found": "0"
+        },
+        {
+            "name": "Walrus",
+            "category": "Mammal,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Otter",
+            "category": "Mammal,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Manatee",
+            "category": "Mammal,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Bumblebee",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Owl",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Capybara",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Mammoth",
+            "category": "Mammal,Ancient",
+            "found": "0"
+        },
+        {
+            "name": "Cat",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Dragon",
+            "category": "Mythical",
+            "found": "0"
+        },
+        {
+            "name": "Grasshopper",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Mole",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Bonobo",
+            "category": "Mammal,Primate",
+            "found": "0"
+        },
+        {
+            "name": "Centipede",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Harpy Eagle",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Pelican",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Wildebeest",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Turkey",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Jaguar",
+            "category": "Mammal,Big Cat",
+            "found": "0"
+        },
+        {
+            "name": "Zebra",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Moose",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Chinchilla",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Caterpillar",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Wallaby",
+            "category": "Mammal,Marsupial",
+            "found": "0"
+        },
+        {
+            "name": "Giraffe",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Chimpanzee",
+            "category": "Mammal,Primate",
+            "found": "0"
+        },
+        {
+            "name": "Fennec Fox",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Tucan",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Lobster",
+            "category": "",
+            "found": "0"
+        },
+        {
+            "name": "Liger",
+            "category": "Mammal,Big Cat",
+            "found": "0"
+        },
+        {
+            "name": "Puma",
+            "category": "Mammal,Big Cat",
+            "found": "0"
+        },
+        {
+            "name": "Cobra",
+            "category": "Reptile,Snake",
+            "found": "0"
+        },
+        {
+            "name": "Osprey",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Flamingo",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Python",
+            "category": "Reptile,Snake",
+            "found": "0"
+        },
+        {
+            "name": "Clown Fish",
+            "category": "Fish,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Cow",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Armadillo",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Butterfly",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Barracuda",
+            "category": "Fish,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Worm",
+            "category": "",
+            "found": "0"
+        },
+        {
+            "name": "Penguin",
+            "category": "Bird,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Puffin",
+            "category": "Bird,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Dolphin",
+            "category": "Mammal,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Sun Bear",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Catfish",
+            "category": "Fish",
+            "found": "0"
+        },
+        {
+            "name": "Emu",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Hedgehog",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Hyena",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Slug",
+            "category": "",
+            "found": "0"
+        },
+        {
+            "name": "Orangutan",
+            "category": "Mammal,Primate",
+            "found": "0"
+        },
+        {
+            "name": "Axolotl",
+            "category": "Amphibian",
+            "found": "0"
+        },
+        {
+            "name": "Piranha",
+            "category": "Fish",
+            "found": "0"
+        },
+        {
+            "name": "Seahorse",
+            "category": "Fish,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Shrimp",
+            "category": "Marine",
+            "found": "0"
+        },
+        {
+            "name": "Praying Mantis",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Pufferfish",
+            "category": "Fish,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Ostrich",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Chipmunk",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Narwhal",
+            "category": "Mammal,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Ocelot",
+            "category": "Mammal,Big Cat",
+            "found": "0"
+        },
+        {
+            "name": "Tarantula",
+            "category": "",
+            "found": "0"
+        },
+        {
+            "name": "Whale Shark",
+            "category": "Fish,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Meerkat",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Orca",
+            "category": "Mammal,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Parrot",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Hippopotamus",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Iguana",
+            "category": "Reptile",
+            "found": "0"
+        },
+        {
+            "name": "Carp",
+            "category": "Fish",
+            "found": "0"
+        },
+        {
+            "name": "Hammerhead",
+            "category": "Fish,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Electric Eel",
+            "category": "Fish",
+            "found": "0"
+        },
+        {
+            "name": "Aye Aye",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Gazelle",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Rattlesnake",
+            "category": "Reptile,Snake",
+            "found": "0"
+        },
+        {
+            "name": "Red Panda",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Komodo Dragon",
+            "category": "Reptile",
+            "found": "0"
+        },
+        {
+            "name": "Salamander",
+            "category": "Amphibian",
+            "found": "0"
+        },
+        {
+            "name": "Rhinoceros",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Gecko",
+            "category": "Reptile",
+            "found": "0"
+        },
+        {
+            "name": "Seal",
+            "category": "Mammal,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Chameleon",
+            "category": "Reptile",
+            "found": "0"
+        },
+        {
+            "name": "Moray Eel",
+            "category": "Fish,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Hornbill",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Woodpecker",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Coyote",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Blue Jay",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Badger",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Hawk",
+            "category": "Fish",
+            "found": "0"
+        },
+        {
+            "name": "Pig",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Deer",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Pike",
+            "category": "Fish",
+            "found": "0"
+        },
+        {
+            "name": "Cassowary",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Lamb",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Sloth",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Hornet",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Scorpion",
+            "category": "",
+            "found": "0"
+        },
+        {
+            "name": "Baboon",
+            "category": "Mammal,Primate",
+            "found": "0"
+        },
+        {
+            "name": "Macaw",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Gibbon",
+            "category": "Mammal,Primate",
+            "found": "0"
+        },
+        {
+            "name": "Unicorn",
+            "category": "Mythical",
+            "found": "0"
+        },
+        {
+            "name": "Grizzley Bear",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Condor",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Donkey",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Bat",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Tasmanian Devil",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Lady Bug",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Leopard",
+            "category": "Mammal,Big Cat",
+            "found": "0"
+        },
+        {
+            "name": "Boar",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Skunk",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Stingray",
+            "category": "Fish,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Rooster",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Discus",
+            "category": "Fish",
+            "found": "0"
+        },
+        {
+            "name": "Humming Bird",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Horse",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Cardinal",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Ibis",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Tiger Shark",
+            "category": "Fish,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Fox",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Mouse",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Kiwi",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Crab",
+            "category": "",
+            "found": "0"
+        },
+        {
+            "name": "Yak",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Gorilla",
+            "category": "Mammal,Primate",
+            "found": "0"
+        },
+        {
+            "name": "Sperm Whale",
+            "category": "Mammal,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Elk",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Kangaroo",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Peacock",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Chicken",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Dugong",
+            "category": "Mammal,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Duck",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Buffalo",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Moth",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Panther",
+            "category": "Mammal,Big Cat",
+            "found": "0"
+        },
+        {
+            "name": "Rabbit",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Grouper",
+            "category": "Fish,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Tortoise",
+            "category": "Reptile",
+            "found": "0"
+        },
+        {
+            "name": "Vulture",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Goose",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Sea Lion",
+            "category": "Mammal,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Beaver",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Quail",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Hellbender",
+            "category": "Amphibian",
+            "found": "0"
+        },
+        {
+            "name": "Llama",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Phoenix",
+            "category": "Mythical",
+            "found": "0"
+        },
+        {
+            "name": "Ogre",
+            "category": "Mermaid",
+            "found": "0"
+        },
+        {
+            "name": "Cyclops",
+            "category": "Mythical",
+            "found": "0"
+        },
+        {
+            "name": "Minotaur",
+            "category": "Mythical",
+            "found": "0"
+        },
+        {
+            "name": "Centaur",
+            "category": "Mythical",
+            "found": "0"
+        },
+        {
+            "name": "Werewolf",
+            "category": "Mythical",
+            "found": "0"
+        },
+        {
+            "name": "Loch Ness Monster",
+            "category": "Mythical",
+            "found": "0"
+        },
+        {
+            "name": "Basilisk",
+            "category": "Mythical",
+            "found": "0"
+        },
+        {
+            "name": "Chimera",
+            "category": "Mythical",
+            "found": "0"
+        },
+        {
+            "name": "Hydra",
+            "category": "Mythical",
+            "found": "0"
+        },
+        {
+            "name": "Banshee",
+            "category": "Mythical",
+            "found": "0"
+        },
+        {
+            "name": "Vampire",
+            "category": "Mythical",
+            "found": "0"
+        },
+        {
+            "name": "Zebu",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Warthog",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Capuchin",
+            "category": "Mammal,Primate",
+            "found": "0"
+        },
+        {
+            "name": "Vole",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Wasp",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Tuatara",
+            "category": "Reptile",
+            "found": "0"
+        },
+        {
+            "name": "Termite",
+            "category": "",
+            "found": "0"
+        },
+        {
+            "name": "Mosquito",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Swan",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Sparrow",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Serval",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Reindeer",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Quokka",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Marmoset",
+            "category": "Mammal,Primate",
+            "found": "0"
+        },
+        {
+            "name": "Poison Dart Frog",
+            "category": "Amphibian",
+            "found": "0"
+        },
+        {
+            "name": "Platypus",
+            "category": "Mammal,Marsupial",
+            "found": "0"
+        },
+        {
+            "name": "Pheasant",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Oyster",
+            "category": "",
+            "found": "0"
+        },
+        {
+            "name": "Okapi",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Numbat",
+            "category": "Mammal,Marsupial",
+            "found": "0"
+        },
+        {
+            "name": "Mule",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Millipede",
+            "category": "",
+            "found": "0"
+        },
+        {
+            "name": "Manta Ray",
+            "category": "Fish,Marine",
+            "found": "0"
+        },
+        {
+            "name": "Lemming",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Monitor Lizard",
+            "category": "Reptile",
+            "found": "0"
+        },
+        {
+            "name": "Kudu",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Kingfisher",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Jackal",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Horseshoe Crab",
+            "category": "",
+            "found": "0"
+        },
+        {
+            "name": "Heron",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Hermit Crab",
+            "category": "",
+            "found": "0"
+        },
+        {
+            "name": "Hamster",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Guinea Pig",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Gila Monster",
+            "category": "Reptile",
+            "found": "0"
+        },
+        {
+            "name": "Gharial",
+            "category": "Reptile",
+            "found": "0"
+        },
+        {
+            "name": "Gar",
+            "category": "Fish",
+            "found": "0"
+        },
+        {
+            "name": "Gerbil",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Frilled Lizard",
+            "category": "Reptile",
+            "found": "0"
+        },
+        {
+            "name": "Shrew",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Echidna",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Dodo",
+            "category": "Bird,Ancient",
+            "found": "0"
+        },
+        {
+            "name": "Sabre-Toothed Cat",
+            "category": "Mammal,Big Cat,Ancient",
+            "found": "0"
+        },
+        {
+            "name": "Dingo",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Dhole",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Cuttlefish",
+            "category": "",
+            "found": "0"
+        },
+        {
+            "name": "Crane",
+            "category": "Bird",
+            "found": "0"
+        },
+        {
+            "name": "Cockroach",
+            "category": "Insect",
+            "found": "0"
+        },
+        {
+            "name": "Coati",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Cichlid",
+            "category": "Fish",
+            "found": "0"
+        },
+        {
+            "name": "Dik-Dik",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Honey Badger",
+            "category": "Mammal",
+            "found": "0"
+        },
+        {
+            "name": "Bandicoot",
+            "category": "Mammal,Rodent",
+            "found": "0"
+        },
+        {
+            "name": "Bobcat",
+            "category": "Mammal,Big Cat",
+            "found": "0"
+        },
+        {
+            "name": "Caiman",
+            "category": "Reptile",
+            "found": "0"
+        },
+        {
+            "name": "Caracal",
+            "category": "Mammal,Big Cat",
+            "found": "0"
+        }
     ]
+
 }

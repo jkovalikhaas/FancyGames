@@ -1,120 +1,584 @@
 {
     "Food": [
-        {"name": "Basil", "category": "Herb"},
-        {"name": "Bay", "category": "Herb"},
-        {"name": "Cilantro", "category": "Herb"},
-        {"name": "Dill", "category": "Herb"},
-        {"name": "Mint", "category": "Herb"},
-        {"name": "Oregano", "category": "Herb"},
-        {"name": "Parsley", "category": "Herb"},
-        {"name": "Rosemary", "category": "Herb"},
-        {"name": "Sage", "category": "Herb"},
-        {"name": "Tarragon", "category": "Herb"},
-        {"name": "Thyme", "category": "Herb"},
-        {"name": "Arrowroot", "category": "Spice"},
-        {"name": "Cayenne", "category": "Spice"},
-        {"name": "Cinnamon", "category": "Spice"},
-        {"name": "Coriander", "category": "Spice"},
-        {"name": "Cumin", "category": "Spice"},
-        {"name": "Curry", "category": "Spice"},
-        {"name": "Fennel", "category": "Spice"},
-        {"name": "Ginger", "category": "Spice"},
-        {"name": "Mace", "category": "Spice"},
-        {"name": "Nutmeg", "category": "Spice"},
-        {"name": "Paprika", "category": "Spice"},
-        {"name": "Black Pepper", "category": "Spice"},
-        {"name": "Salt", "category": "Spice"},
-        {"name": "Sesame", "category": "Spice"},
-        {"name": "Turmeric", "category": "Spice"},
-        {"name": "Apple", "category": "Fruit"},
-        {"name": "Apricot", "category": "Fruit"},
-        {"name": "Avocado", "category": "Fruit"},
-        {"name": "Banana", "category": "Fruit"},
-        {"name": "Bilberry", "category": "Fruit"},
-        {"name": "Blackberry", "category": "Fruit"},
-        {"name": "Blackcurrant", "category": "Fruit"},
-        {"name": "Blueberry", "category": "Fruit"},
-        {"name": "Boysenberry", "category": "Fruit"},
-        {"name": "Currant", "category": "Fruit"},
-        {"name": "Cherry", "category": "Fruit"},
-        {"name": "Cherimoya", "category": "Fruit"},
-        {"name": "Cloudberry", "category": "Fruit"},
-        {"name": "Coconut", "category": "Fruit"},
-        {"name": "Cranberry", "category": "Fruit"},
-        {"name": "Cucumber", "category": "Fruit"},
-        {"name": "Custard Apple", "category": "Fruit"},
-        {"name": "Damson", "category": "Fruit"},
-        {"name": "Date", "category": "Fruit"},
-        {"name": "Dragonfruit", "category": "Fruit"},
-        {"name": "Durian", "category": "Fruit"},
-        {"name": "Elderberry", "category": "Fruit"},
-        {"name": "Feijoa", "category": "Fruit"},
-        {"name": "Fig", "category": "Fruit"},
-        {"name": "Goji Berry", "category": "Fruit"},
-        {"name": "Gooseberry", "category": "Fruit"},
-        {"name": "Grape", "category": "Fruit"},
-        {"name": "Raisin", "category": "Fruit"},
-        {"name": "Grapefruit", "category": "Fruit"},
-        {"name": "Guava", "category": "Fruit"},
-        {"name": "Honeyberry", "category": "Fruit"},
-        {"name": "Huckleberry", "category": "Fruit"},
-        {"name": "Jabuticaba", "category": "Fruit"},
-        {"name": "Jackfruit", "category": "Fruit"},
-        {"name": "Jambul", "category": "Fruit"},
-        {"name": "Jujube", "category": "Fruit"},
-        {"name": "Juniper Berry", "category": "Fruit"},
-        {"name": "Kiwano", "category": "Fruit"},
-        {"name": "Kiwifruit", "category": "Fruit"},
-        {"name": "Kumquat", "category": "Fruit"},
-        {"name": "Lemon", "category": "Fruit"},
-        {"name": "Lime", "category": "Fruit"},
-        {"name": "Loquat", "category": "Fruit"},
-        {"name": "Longan", "category": "Fruit"},
-        {"name": "Lychee", "category": "Fruit"},
-        {"name": "Mango", "category": "Fruit"},
-        {"name": "Mangosteen", "category": "Fruit"},
-        {"name": "Marionberry", "category": "Fruit"},
-        {"name": "Melon", "category": "Fruit"},
-        {"name": "Cantaloupe", "category": "Fruit"},
-        {"name": "Honeydew", "category": "Fruit"},
-        {"name": "Watermelon", "category": "Fruit"},
-        {"name": "Mulberry", "category": "Fruit"},
-        {"name": "Nectarine", "category": "Fruit"},
-        {"name": "Nance", "category": "Fruit"},
-        {"name": "Olive", "category": "Fruit"},
-        {"name": "Orange", "category": "Fruit"},
-        {"name": "Blood Orange", "category": "Fruit"},
-        {"name": "Clementine", "category": "Fruit"},
-        {"name": "Mandarine", "category": "Fruit"},
-        {"name": "Tangerine", "category": "Fruit"},
-        {"name": "Papaya", "category": "Fruit"},
-        {"name": "Passionfruit", "category": "Fruit"},
-        {"name": "Peach", "category": "Fruit"},
-        {"name": "Pear", "category": "Fruit"},
-        {"name": "Persimmon", "category": "Fruit"},
-        {"name": "Physalis", "category": "Fruit"},
-        {"name": "Plantain", "category": "Fruit"},
-        {"name": "Plum", "category": "Fruit"},
-        {"name": "Prune", "category": "Fruit"},
-        {"name": "Pineapple", "category": "Fruit"},
-        {"name": "Plumcot", "category": "Fruit"},
-        {"name": "Pomegranate", "category": "Fruit"},
-        {"name": "Pomelo", "category": "Fruit"},
-        {"name": "Purple Mangosteen", "category": "Fruit"},
-        {"name": "Quince", "category": "Fruit"},
-        {"name": "Raspberry", "category": "Fruit"},
-        {"name": "Salmonberry", "category": "Fruit"},
-        {"name": "Rambutan", "category": "Fruit"},
-        {"name": "Redcurrant", "category": "Fruit"},
-        {"name": "Salal Berry", "category": "Fruit"},
-        {"name": "Salak", "category": "Fruit"},
-        {"name": "Satsuma", "category": "Fruit"},
-        {"name": "Soursop", "category": "Fruit"},
-        {"name": "Star Fruit", "category": "Fruit"},
-        {"name": "Solanum Quitoense", "category": "Fruit"},
-        {"name": "Strawberry", "category": "Fruit"},
-        {"name": "Tamarillo", "category": "Fruit"},
-        {"name": "Tamarind", "category": "Fruit"},
-        {"name": "Yuzu", "category": "Fruit"}
+        {
+            "name": "Basil",
+            "category": "Herb",
+            "found": "0"
+        },
+        {
+            "name": "Bay",
+            "category": "Herb",
+            "found": "0"
+        },
+        {
+            "name": "Cilantro",
+            "category": "Herb",
+            "found": "0"
+        },
+        {
+            "name": "Dill",
+            "category": "Herb",
+            "found": "0"
+        },
+        {
+            "name": "Mint",
+            "category": "Herb",
+            "found": "0"
+        },
+        {
+            "name": "Oregano",
+            "category": "Herb",
+            "found": "0"
+        },
+        {
+            "name": "Parsley",
+            "category": "Herb",
+            "found": "0"
+        },
+        {
+            "name": "Rosemary",
+            "category": "Herb",
+            "found": "0"
+        },
+        {
+            "name": "Sage",
+            "category": "Herb",
+            "found": "0"
+        },
+        {
+            "name": "Tarragon",
+            "category": "Herb",
+            "found": "0"
+        },
+        {
+            "name": "Thyme",
+            "category": "Herb",
+            "found": "0"
+        },
+        {
+            "name": "Arrowroot",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Cayenne",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Cinnamon",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Coriander",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Cumin",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Curry",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Fennel",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Ginger",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Mace",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Nutmeg",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Paprika",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Black Pepper",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Salt",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Sesame",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Turmeric",
+            "category": "Spice",
+            "found": "0"
+        },
+        {
+            "name": "Apple",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Apricot",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Avocado",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Banana",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Bilberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Blackberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Blackcurrant",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Blueberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Boysenberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Currant",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Cherry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Cherimoya",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Cloudberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Coconut",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Cranberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Cucumber",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Custard Apple",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Damson",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Date",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Dragonfruit",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Durian",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Elderberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Feijoa",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Fig",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Goji Berry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Gooseberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Grape",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Raisin",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Grapefruit",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Guava",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Honeyberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Huckleberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Jabuticaba",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Jackfruit",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Jambul",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Jujube",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Juniper Berry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Kiwano",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Kiwifruit",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Kumquat",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Lemon",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Lime",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Loquat",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Longan",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Lychee",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Mango",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Mangosteen",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Marionberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Melon",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Cantaloupe",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Honeydew",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Watermelon",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Mulberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Nectarine",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Nance",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Olive",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Orange",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Blood Orange",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Clementine",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Mandarine",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Tangerine",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Papaya",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Passionfruit",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Peach",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Pear",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Persimmon",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Physalis",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Plantain",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Plum",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Prune",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Pineapple",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Plumcot",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Pomegranate",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Pomelo",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Purple Mangosteen",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Quince",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Raspberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Salmonberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Rambutan",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Redcurrant",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Salal Berry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Salak",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Satsuma",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Soursop",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Star Fruit",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Solanum Quitoense",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Strawberry",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Tamarillo",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Tamarind",
+            "category": "Fruit",
+            "found": "0"
+        },
+        {
+            "name": "Yuzu",
+            "category": "Fruit",
+            "found": "0"
+        }
     ]
 }

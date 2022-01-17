@@ -15,6 +15,7 @@ struct Word: Codable, Equatable {
     var length: Int
     var found: Bool = false
     var index: Int = -1
+    var totalFound: Int = 0
 }
 
 class WordController: ObservableObject {
@@ -30,6 +31,7 @@ class WordController: ObservableObject {
     enum WordKeys: String {
         case name = "name"
         case category = "category"
+        case found = "found"
     }
     
     init(size: Int = 10, category: String = "All", subcategory: String = "All") {
@@ -118,6 +120,7 @@ class WordController: ObservableObject {
                     if let name = dict[WordKeys.name.rawValue] {
                         let base = Globals.removeNonAlpha(s: name)
                         let cats = dict[WordKeys.category.rawValue]!.components(separatedBy: ",")
+                        let totalFound: Int = Int(dict[WordKeys.found.rawValue]!)!
                         if !categories.keys.contains(key) {
                             categories[key] = []
                         }
@@ -130,7 +133,7 @@ class WordController: ObservableObject {
                             }
                         }
                         array.append(Word(name: name, base: base, type: key,
-                                          category: cats, length: base.count))
+                                          category: cats, length: base.count, totalFound: totalFound))
                     }
                 }
             }

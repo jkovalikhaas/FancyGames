@@ -26,3 +26,14 @@ struct PersistenceController {
         })
     }
 }
+
+extension NSManagedObjectContext {
+    func trySave() {
+        do {
+            try save()
+        } catch {
+            let nsError = error as NSError
+            fatalError("Unresolved error \(nsError), \(nsError.userInfo)")
+        }
+    }
+}

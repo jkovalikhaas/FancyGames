@@ -25,9 +25,18 @@
         <relationship name="letters" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="LetterSave" inverseName="grid" inverseEntity="LetterSave"/>
         <relationship name="words" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="WordSave" inverseName="list" inverseEntity="WordSave"/>
     </entity>
+    <entity name="WordSearchStats" representedClassName="WordSearchStats" syncable="YES">
+        <attribute name="bestTimes" optional="YES" attributeType="Transformable" customClassName="[Double]"/>
+        <attribute name="lowestMoves" optional="YES" attributeType="Transformable" customClassName="[Int]"/>
+        <attribute name="totalMoves" optional="YES" attributeType="Transformable" customClassName="[Int]"/>
+        <attribute name="totals" optional="YES" attributeType="Transformable" customClassName="[Int]"/>
+        <attribute name="totalTimes" optional="YES" attributeType="Transformable" customClassName="[Double]"/>
+        <attribute name="wordsFound" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+    </entity>
     <elements>
         <element name="WordSave" positionX="-63" positionY="27" width="128" height="104"/>
         <element name="WordSearchSave" positionX="-63" positionY="-18" width="128" height="164"/>
-        <element name="LetterSave" positionX="-54" positionY="54" width="128" height="104"/>
+        <element name="LetterSave" positionX="-196.66015625" positionY="255.19140625" width="128" height="104"/>
+        <element name="WordSearchStats" positionX="325.26171875" positionY="161.99609375" width="128" height="133"/>
     </elements>
 </model>

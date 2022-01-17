@@ -9,6 +9,26 @@ import SwiftUI
 import CoreData
 
 extension WordSearch {
+    
+    func updateWordsFound() {
+
+    }
+    
+    func setStats() {
+        stats.forEach(managedObject.delete)
+        
+        let stat = stats.first ?? WordSearchStats(context: managedObject)
+        let statIndex = Int(size / 2 - 4)
+        
+        stat.updateTotals(save: stats.first, index: statIndex)
+        stat.updateTotalMoves(save: stats.first, index: statIndex, moves: moves)
+        stat.updateLowestMoves(save: stats.first, index: statIndex, moves: moves)
+        stat.updateTotalTimes(save: stats.first, index: statIndex, time: timer.counter)
+        stat.updateBestTime(save: stats.first, index: statIndex, time: timer.counter)
+
+        save()
+    }
+    
     func save() {
         saves.forEach(managedObject.delete)
         
@@ -40,12 +60,7 @@ extension WordSearch {
             save.addToLetters(temp)
             letterIndex += 1
         })
-
-        do {
-            try managedObject.save()
-        } catch {
-            let nsError = error as NSError
-            fatalError("Unresolved error \(nsError), \(nsError.userInfo)")
-        }
+        
+        managedObject.trySave()
     }
 }
