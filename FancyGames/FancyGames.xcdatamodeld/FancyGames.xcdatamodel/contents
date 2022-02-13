@@ -7,6 +7,14 @@
         <attribute name="word" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
         <relationship name="grid" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="WordSearchSave" inverseName="letters" inverseEntity="WordSearchSave"/>
     </entity>
+    <entity name="WordCatalog" representedClassName="WordCatalog" syncable="YES">
+        <attribute name="base" optional="YES" attributeType="String"/>
+        <attribute name="category" optional="YES" attributeType="String"/>
+        <attribute name="found" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="length" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="name" optional="YES" attributeType="String"/>
+        <attribute name="type" optional="YES" attributeType="String"/>
+    </entity>
     <entity name="WordSave" representedClassName="WordSave" syncable="YES">
         <attribute name="base" optional="YES" attributeType="String"/>
         <attribute name="found" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
@@ -31,12 +39,12 @@
         <attribute name="totalMoves" optional="YES" attributeType="Transformable" customClassName="[Int]"/>
         <attribute name="totals" optional="YES" attributeType="Transformable" customClassName="[Int]"/>
         <attribute name="totalTimes" optional="YES" attributeType="Transformable" customClassName="[Double]"/>
-        <attribute name="wordsFound" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
     </entity>
     <elements>
+        <element name="LetterSave" positionX="-196.66015625" positionY="255.19140625" width="128" height="104"/>
         <element name="WordSave" positionX="-63" positionY="27" width="128" height="104"/>
         <element name="WordSearchSave" positionX="-63" positionY="-18" width="128" height="164"/>
-        <element name="LetterSave" positionX="-196.66015625" positionY="255.19140625" width="128" height="104"/>
-        <element name="WordSearchStats" positionX="325.26171875" positionY="161.99609375" width="128" height="133"/>
+        <element name="WordSearchStats" positionX="325.26171875" positionY="161.99609375" width="128" height="104"/>
+        <element name="WordCatalog" positionX="9" positionY="144" width="128" height="119"/>
     </elements>
 </model>

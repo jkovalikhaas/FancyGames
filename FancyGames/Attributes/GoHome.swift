@@ -24,4 +24,3 @@ class GoHome: ObservableObject {
         currentValue = goHome
     }
 }
-

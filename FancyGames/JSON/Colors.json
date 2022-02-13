@@ -1,625 +1,129 @@
 {
-    "Colors": [
-        {
-            "name": "Alizarin",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Amaranth",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Amber",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Amethyst",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Apricot",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Aqua",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Aquamarine",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Asparagus",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Auburn",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Azure",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Beige",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Bistre",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Black",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Blue",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Brass",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Bronze",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Brown",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Buff",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Burgundy",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Caput-Mortuum",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Cardinal",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Carmine",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Celadon",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Cerise",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Cerulean",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Champagne",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Charcoal",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Chartreuse",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Cherry-Blossom-Pink",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Chestnut",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Chocolate",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Cinnabar",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Cinnamon",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Cobalt",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Copper",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Coral",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Corn",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Cornflower",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Cream",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Crimson",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Cyan",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Dandelion",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Denim",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Ecru",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Emerald",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Eggplant",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Firebrick",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Flax",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Fuchsia",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Gamboge",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Gold",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Goldenrod",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Green",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Grey",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Harlequin",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Heliotrope",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Indigo",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Ivory",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Jade",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Khaki",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Lavender",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Lemon",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Lilac",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Lime",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Linen",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Magenta",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Magnolia",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Malachite",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Maroon",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Mauve",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Mint",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Mustard",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Myrtle",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Navy-Blue",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Ochre",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Olive",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Olivine",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Orange",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Orchid",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Peach",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Pear",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Periwinkle",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Persimmon",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Pink",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Platinum",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Plum",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Puce",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Pumpkin",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Purple",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Razzmatazz",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Red",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Robin-Egg-Blue",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Rose",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Royal-Blue",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Royal-Purple",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Ruby",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Russet",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Rust",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Saffron",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Salmon",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Sangria",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Sapphire",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Scarlet",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Sea-Green",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Seashell",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Sepia",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Silver",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Smalt",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Tan",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Tangerine",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Taupe",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Teal",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Thistle",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Tomato",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Turquoise",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Ultramarine",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Vermilion",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Violet",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Viridian",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Wheat",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "White",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Wisteria",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Yellow",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Zucchini",
-            "category": "",
-            "found": "0"
-        }
-    ]
+    "Color": [
+        {"name": "Alizarin", "category": ""},
+        {"name": "Amaranth", "category": ""},
+        {"name": "Amber", "category": ""},
+        {"name": "Amethyst", "category": ""},
+        {"name": "Apricot", "category": ""},
+        {"name": "Aqua", "category": ""},
+        {"name": "Aquamarine", "category": ""},
+        {"name": "Asparagus", "category": ""},
+        {"name": "Auburn", "category": ""},
+        {"name": "Azure", "category": ""},
+        {"name": "Beige", "category": ""},
+        {"name": "Bistre", "category": ""},
+        {"name": "Black", "category": ""},
+        {"name": "Blue", "category": ""},
+        {"name": "Brass", "category": ""},
+        {"name": "Bronze", "category": ""},
+        {"name": "Brown", "category": ""},
+        {"name": "Buff", "category": ""},
+        {"name": "Burgundy", "category": ""},
+        {"name": "Caput-Mortuum", "category": ""},
+        {"name": "Cardinal", "category": ""},
+        {"name": "Carmine", "category": ""},
+        {"name": "Celadon", "category": ""},
+        {"name": "Cerise", "category": ""},
+        {"name": "Cerulean", "category": ""},
+        {"name": "Champagne", "category": ""},
+        {"name": "Charcoal", "category": ""},
+        {"name": "Chartreuse", "category": ""},
+        {"name": "Cherry-Blossom-Pink", "category": ""},
+        {"name": "Chestnut", "category": ""},
+        {"name": "Chocolate", "category": ""},
+        {"name": "Cinnabar", "category": ""},
+        {"name": "Cinnamon", "category": ""},
+        {"name": "Cobalt", "category": ""},
+        {"name": "Copper", "category": ""},
+        {"name": "Coral", "category": ""},
+        {"name": "Corn", "category": ""},
+        {"name": "Cornflower", "category": ""},
+        {"name": "Cream", "category": ""},
+        {"name": "Crimson", "category": ""},
+        {"name": "Cyan", "category": ""},
+        {"name": "Dandelion", "category": ""},
+        {"name": "Denim", "category": ""},
+        {"name": "Ecru", "category": ""},
+        {"name": "Emerald", "category": ""},
+        {"name": "Eggplant", "category": ""},
+        {"name": "Firebrick", "category": ""},
+        {"name": "Flax", "category": ""},
+        {"name": "Fuchsia", "category": ""},
+        {"name": "Gamboge", "category": ""},
+        {"name": "Gold", "category": ""},
+        {"name": "Goldenrod", "category": ""},
+        {"name": "Green", "category": ""},
+        {"name": "Grey", "category": ""},
+        {"name": "Harlequin", "category": ""},
+        {"name": "Heliotrope", "category": ""},
+        {"name": "Indigo", "category": ""},
+        {"name": "Ivory", "category": ""},
+        {"name": "Jade", "category": ""},
+        {"name": "Khaki", "category": ""},
+        {"name": "Lavender", "category": ""},
+        {"name": "Lemon", "category": ""},
+        {"name": "Lilac", "category": ""},
+        {"name": "Lime", "category": ""},
+        {"name": "Linen", "category": ""},
+        {"name": "Magenta", "category": ""},
+        {"name": "Magnolia", "category": ""},
+        {"name": "Malachite", "category": ""},
+        {"name": "Maroon", "category": ""},
+        {"name": "Mauve", "category": ""},
+        {"name": "Mint", "category": ""},
+        {"name": "Mustard", "category": ""},
+        {"name": "Myrtle", "category": ""},
+        {"name": "Navy-Blue", "category": ""},
+        {"name": "Ochre", "category": ""},
+        {"name": "Olive", "category": ""},
+        {"name": "Olivine", "category": ""},
+        {"name": "Orange", "category": ""},
+        {"name": "Orchid", "category": ""},
+        {"name": "Peach", "category": ""},
+        {"name": "Pear", "category": ""},
+        {"name": "Periwinkle", "category": ""},
+        {"name": "Persimmon", "category": ""},
+        {"name": "Pink", "category": ""},
+        {"name": "Platinum", "category": ""},
+        {"name": "Plum", "category": ""},
+        {"name": "Puce", "category": ""},
+        {"name": "Pumpkin", "category": ""},
+        {"name": "Purple", "category": ""},
+        {"name": "Razzmatazz", "category": ""},
+        {"name": "Red", "category": ""},
+        {"name": "Robin-Egg-Blue", "category": ""},
+        {"name": "Rose", "category": ""},
+        {"name": "Royal-Blue", "category": ""},
+        {"name": "Royal-Purple", "category": ""},
+        {"name": "Ruby", "category": ""},
+        {"name": "Russet", "category": ""},
+        {"name": "Rust", "category": ""},
+        {"name": "Saffron", "category": ""},
+        {"name": "Salmon", "category": ""},
+        {"name": "Sangria", "category": ""},
+        {"name": "Sapphire", "category": ""},
+        {"name": "Scarlet", "category": ""},
+        {"name": "Sea-Green", "category": ""},
+        {"name": "Seashell", "category": ""},
+        {"name": "Sepia", "category": ""},
+        {"name": "Silver", "category": ""},
+        {"name": "Smalt", "category": ""},
+        {"name": "Tan", "category": ""},
+        {"name": "Tangerine", "category": ""},
+        {"name": "Taupe", "category": ""},
+        {"name": "Teal", "category": ""},
+        {"name": "Thistle", "category": ""},
+        {"name": "Tomato", "category": ""},
+        {"name": "Turquoise", "category": ""},
+        {"name": "Ultramarine", "category": ""},
+        {"name": "Vermilion", "category": ""},
+        {"name": "Violet", "category": ""},
+        {"name": "Viridian", "category": ""},
+        {"name": "Wheat", "category": ""},
+        {"name": "White", "category": ""},
+        {"name": "Wisteria", "category": ""},
+        {"name": "Yellow", "category": ""},
+        {"name": "Zucchini", "category": ""},
 
+    ]
 }

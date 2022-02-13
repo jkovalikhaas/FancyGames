@@ -16,7 +16,7 @@ struct WordSearchMenu: View {
     @State var subcategory = "All"
     @State var list: [String] = []
     
-    var wordController = WordController()
+    var wordController: WordController
     
     var body: some View {
         VStack {
@@ -54,12 +54,17 @@ struct WordSearchMenu: View {
                 }
             }
             .padding(.horizontal)
-            NavigationLink("Play", destination: WordSearchContainer(size: size, category: category,
-                                                                    subcategory: subcategory, wordController: wordController))
+            NavigationLink("Play", destination: WordSearch(wordController: updateWordController(), size: size))
                 .foregroundColor(colorSource.selectedTheme.primary)
                 .modifier(BaseModifier(size: .small))
         }
         .modifier(BaseView(title: title))
+    }
+    
+    func updateWordController() -> WordController {
+        let newWordController = wordController
+        newWordController.setUp(size: Int(size), category: category, subcategory: subcategory)
+        return newWordController
     }
 }
 

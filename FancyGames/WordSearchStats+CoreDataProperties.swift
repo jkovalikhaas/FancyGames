@@ -15,16 +15,11 @@ extension WordSearchStats {
         return NSFetchRequest<WordSearchStats>(entityName: "WordSearchStats")
     }
 
-    @NSManaged public var wordsFound: Int32
     @NSManaged public var bestTimes: [Double]?
     @NSManaged public var totalTimes: [Double]?
     @NSManaged public var totalMoves: [Int]?
     @NSManaged public var lowestMoves: [Int]?
     @NSManaged public var totals: [Int]?
-    
-    public var unwrappedWordsFound: Int {
-        Int(wordsFound)
-    }
     
     public var unwrappedTotals: [Int] {
         totals ?? Array(repeating: 0, count: 5)

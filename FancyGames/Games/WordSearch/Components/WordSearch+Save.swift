@@ -17,7 +17,7 @@ extension WordSearch {
     func setStats() {
         stats.forEach(managedObject.delete)
         
-        let stat = stats.first ?? WordSearchStats(context: managedObject)
+        let stat = WordSearchStats(context: managedObject)
         let statIndex = Int(size / 2 - 4)
         
         stat.updateTotals(save: stats.first, index: statIndex)

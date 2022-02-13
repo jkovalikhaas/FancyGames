@@ -44,7 +44,7 @@ extension WordSearch {
                     for i in 1...(abs(length)) {
                         selected.append(length > 0 ? startIndex + i : startIndex - i)
                     }
-                } else if (slope == 1) {
+                } else if slope == 1 {
                     // diagonal line
                     let xLength = Int(currentY - startY)
                     let yLength = Int(currentX - startX)

@@ -1,794 +1,163 @@
 {
     "League Champs": [
-        {
-            "name": "Aatrox",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Ahri",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Akali",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Akshan",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Alistar",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Amumu",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Anivia",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Annie",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Aphelios",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Ashe",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Aurelion Sol",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Azir",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Bard",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Blitzcrank",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Brand",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Braum",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Caitlyn",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Camille",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Cassiopeia",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Cho'Gath",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Corki",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Darius",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Diana",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Dr. Mundo",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Draven",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Ekko",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Elise",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Evelynn",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Ezreal",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Fiddlesticks",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Fiora",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Fizz",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Galio",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Gangplank",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Garen",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Gnar",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Gragas",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Graves",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Gwen",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Hecarim",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Heimerdinger",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Illaoi",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Irelia",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Ivern",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Janna",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Jarvan Iv",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Jax",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Jayce",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Jhin",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Jinx",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Kai'Sa",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Kalista",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Karma",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Karthus",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Kassadin",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Katarina",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Kayle",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Kayn",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Kennen",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Kha'Zix",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Kindred",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Kled",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Kog'Maw",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Leblanc",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Lee Sin",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Leona",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Lillia",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Lissandra",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Lucian",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Lulu",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Lux",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Malphite",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Malzahar",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Maokai",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Master Yi",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Miss Fortune",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Mordekaiser",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Morgana",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Nami",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Nasus",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Nautilus",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Neeko",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Nidalee",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Nocturne",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Nunu & Willump",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Olaf",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Orianna",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Ornn",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Pantheon",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Poppy",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Pyke",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Qiyana",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Quinn",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Rakan",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Rammus",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Rek'Sai",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Rell",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Renekton",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Rengar",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Riven",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Rumble",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Ryze",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Samira",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Sejuani",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Senna",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Seraphine",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Sett",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Shaco",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Shen",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Shyvana",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Singed",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Sion",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Sivir",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Skarner",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Sona",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Soraka",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Swain",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Sylas",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Syndra",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Tahm Kench",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Taliyah",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Talon",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Taric",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Teemo",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Thresh",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Tristana",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Trundle",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Tryndamere",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Twisted Fate",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Twitch",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Udyr",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Urgot",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Varus",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Vayne",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Veigar",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Vel'Koz",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Vex",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Vi",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Viego",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Viktor",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Vladimir",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Volibear",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Warwick",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Wukong",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Xayah",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Xerath",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Xin Zhao",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Yasuo",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Yone",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Yorick",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Yuumi",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Zac",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Zed",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Zeri",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Ziggs",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Zilean",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Zoe",
-            "category": "",
-            "found": "0"
-        },
-        {
-            "name": "Zyra",
-            "category": "",
-            "found": "0"
-        }
+        {"name": "Aatrox", "category": ""},
+        {"name": "Ahri", "category": ""},
+        {"name": "Akali", "category": ""},
+        {"name": "Akshan", "category": ""},
+        {"name": "Alistar", "category": ""},
+        {"name": "Amumu", "category": ""},
+        {"name": "Anivia", "category": ""},
+        {"name": "Annie", "category": ""},
+        {"name": "Aphelios", "category": ""},
+        {"name": "Ashe", "category": ""},
+        {"name": "Aurelion Sol", "category": ""},
+        {"name": "Azir", "category": ""},
+        {"name": "Bard", "category": ""},
+        {"name": "Blitzcrank", "category": ""},
+        {"name": "Brand", "category": ""},
+        {"name": "Braum", "category": ""},
+        {"name": "Caitlyn", "category": ""},
+        {"name": "Camille", "category": ""},
+        {"name": "Cassiopeia", "category": ""},
+        {"name": "Cho'Gath", "category": ""},
+        {"name": "Corki", "category": ""},
+        {"name": "Darius", "category": ""},
+        {"name": "Diana", "category": ""},
+        {"name": "Dr. Mundo", "category": ""},
+        {"name": "Draven", "category": ""},
+        {"name": "Ekko", "category": ""},
+        {"name": "Elise", "category": ""},
+        {"name": "Evelynn", "category": ""},
+        {"name": "Ezreal", "category": ""},
+        {"name": "Fiddlesticks", "category": ""},
+        {"name": "Fiora", "category": ""},
+        {"name": "Fizz", "category": ""},
+        {"name": "Galio", "category": ""},
+        {"name": "Gangplank", "category": ""},
+        {"name": "Garen", "category": ""},
+        {"name": "Gnar", "category": ""},
+        {"name": "Gragas", "category": ""},
+        {"name": "Graves", "category": ""},
+        {"name": "Gwen", "category": ""},
+        {"name": "Hecarim", "category": ""},
+        {"name": "Heimerdinger", "category": ""},
+        {"name": "Illaoi", "category": ""},
+        {"name": "Irelia", "category": ""},
+        {"name": "Ivern", "category": ""},
+        {"name": "Janna", "category": ""},
+        {"name": "Jarvan Iv", "category": ""},
+        {"name": "Jax", "category": ""},
+        {"name": "Jayce", "category": ""},
+        {"name": "Jhin", "category": ""},
+        {"name": "Jinx", "category": ""},
+        {"name": "Kai'Sa", "category": ""},
+        {"name": "Kalista", "category": ""},
+        {"name": "Karma", "category": ""},
+        {"name": "Karthus", "category": ""},
+        {"name": "Kassadin", "category": ""},
+        {"name": "Katarina", "category": ""},
+        {"name": "Kayle", "category": ""},
+        {"name": "Kayn", "category": ""},
+        {"name": "Kennen", "category": ""},
+        {"name": "Kha'Zix", "category": ""},
+        {"name": "Kindred", "category": ""},
+        {"name": "Kled", "category": ""},
+        {"name": "Kog'Maw", "category": ""},
+        {"name": "Leblanc", "category": ""},
+        {"name": "Lee Sin", "category": ""},
+        {"name": "Leona", "category": ""},
+        {"name": "Lillia", "category": ""},
+        {"name": "Lissandra", "category": ""},
+        {"name": "Lucian", "category": ""},
+        {"name": "Lulu", "category": ""},
+        {"name": "Lux", "category": ""},
+        {"name": "Malphite", "category": ""},
+        {"name": "Malzahar", "category": ""},
+        {"name": "Maokai", "category": ""},
+        {"name": "Master Yi", "category": ""},
+        {"name": "Miss Fortune", "category": ""},
+        {"name": "Mordekaiser", "category": ""},
+        {"name": "Morgana", "category": ""},
+        {"name": "Nami", "category": ""},
+        {"name": "Nasus", "category": ""},
+        {"name": "Nautilus", "category": ""},
+        {"name": "Neeko", "category": ""},
+        {"name": "Nidalee", "category": ""},
+        {"name": "Nocturne", "category": ""},
+        {"name": "Nunu & Willump", "category": ""},
+        {"name": "Olaf", "category": ""},
+        {"name": "Orianna", "category": ""},
+        {"name": "Ornn", "category": ""},
+        {"name": "Pantheon", "category": ""},
+        {"name": "Poppy", "category": ""},
+        {"name": "Pyke", "category": ""},
+        {"name": "Qiyana", "category": ""},
+        {"name": "Quinn", "category": ""},
+        {"name": "Rakan", "category": ""},
+        {"name": "Rammus", "category": ""},
+        {"name": "Rek'Sai", "category": ""},
+        {"name": "Rell", "category": ""},
+        {"name": "Renata", "category": ""},
+        {"name": "Renekton", "category": ""},
+        {"name": "Rengar", "category": ""},
+        {"name": "Riven", "category": ""},
+        {"name": "Rumble", "category": ""},
+        {"name": "Ryze", "category": ""},
+        {"name": "Samira", "category": ""},
+        {"name": "Sejuani", "category": ""},
+        {"name": "Senna", "category": ""},
+        {"name": "Seraphine", "category": ""},
+        {"name": "Sett", "category": ""},
+        {"name": "Shaco", "category": ""},
+        {"name": "Shen", "category": ""},
+        {"name": "Shyvana", "category": ""},
+        {"name": "Singed", "category": ""},
+        {"name": "Sion", "category": ""},
+        {"name": "Sivir", "category": ""},
+        {"name": "Skarner", "category": ""},
+        {"name": "Sona", "category": ""},
+        {"name": "Soraka", "category": ""},
+        {"name": "Swain", "category": ""},
+        {"name": "Sylas", "category": ""},
+        {"name": "Syndra", "category": ""},
+        {"name": "Tahm Kench", "category": ""},
+        {"name": "Taliyah", "category": ""},
+        {"name": "Talon", "category": ""},
+        {"name": "Taric", "category": ""},
+        {"name": "Teemo", "category": ""},
+        {"name": "Thresh", "category": ""},
+        {"name": "Tristana", "category": ""},
+        {"name": "Trundle", "category": ""},
+        {"name": "Tryndamere", "category": ""},
+        {"name": "Twisted Fate", "category": ""},
+        {"name": "Twitch", "category": ""},
+        {"name": "Udyr", "category": ""},
+        {"name": "Urgot", "category": ""},
+        {"name": "Varus", "category": ""},
+        {"name": "Vayne", "category": ""},
+        {"name": "Veigar", "category": ""},
+        {"name": "Vel'Koz", "category": ""},
+        {"name": "Vex", "category": ""},
+        {"name": "Vi", "category": ""},
+        {"name": "Viego", "category": ""},
+        {"name": "Viktor", "category": ""},
+        {"name": "Vladimir", "category": ""},
+        {"name": "Volibear", "category": ""},
+        {"name": "Warwick", "category": ""},
+        {"name": "Wukong", "category": ""},
+        {"name": "Xayah", "category": ""},
+        {"name": "Xerath", "category": ""},
+        {"name": "Xin Zhao", "category": ""},
+        {"name": "Yasuo", "category": ""},
+        {"name": "Yone", "category": ""},
+        {"name": "Yorick", "category": ""},
+        {"name": "Yuumi", "category": ""},
+        {"name": "Zac", "category": ""},
+        {"name": "Zed", "category": ""},
+        {"name": "Zeri", "category": ""},
+        {"name": "Ziggs", "category": ""},
+        {"name": "Zilean", "category": ""},
+        {"name": "Zoe", "category": ""},
+        {"name": "Zyra", "category": ""}
     ]
 }

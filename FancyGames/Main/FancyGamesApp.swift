@@ -17,6 +17,7 @@ struct FancyGamesApp: App {
                 .environment(\.managedObjectContext, persistenceController.container.viewContext)
                 .environmentObject(ColorSource())
                 .environmentObject(GoHome())
+                .environmentObject(HasLoaded())
         }
     }
 }

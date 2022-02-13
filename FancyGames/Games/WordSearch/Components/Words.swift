@@ -7,6 +7,12 @@
 
 import SwiftUI
 
+enum WordKeys: String {
+    case name = "name"
+    case category = "category"
+    case found = "found"
+}
+
 struct Word: Codable, Equatable {
     var name: String
     var base: String
@@ -22,33 +28,29 @@ class WordController: ObservableObject {
     var size: Int
     var category: String
     var subcategory: String
-    var words = [Word]()
     var used = [Word]()
     var grid = [String]()
     
     var categories: [String: [String]] = ["All": []]
+    var words = [Word]()
     
-    enum WordKeys: String {
-        case name = "name"
-        case category = "category"
-        case found = "found"
-    }
-    
-    init(size: Int = 10, category: String = "All", subcategory: String = "All") {
+    init(size: Int = 10, category: String = "All", subcategory: String = "All", words: [Word]) {
         self.size = size
         self.category = category
         self.subcategory = subcategory
-        words = generateWords()
+        self.words = words
+        setCategories()
         filterCategories()
     }
     
-    init(size: Int = 10, category: String, subcategory: String, used: [Word], grid: [String]) {
+    init(size: Int = 10, category: String, subcategory: String, used: [Word], grid: [String], words: [Word]) {
         self.size = size
         self.category = category
         self.subcategory = subcategory
         self.used = used
         self.grid = grid
-        words = generateWords()
+        self.words = words
+        setCategories()
         filterCategories()
     }
     
@@ -58,6 +60,22 @@ class WordController: ObservableObject {
         self.subcategory = subcategory
         used = getUsedWords()
         grid = GridGenerator(words: used, size: size).finalGrid
+    }
+    
+    func setCategories() {
+        words.forEach { word in
+            if !categories.keys.contains(word.type) {
+                categories[word.type] = []
+            }
+            word.category.forEach { cat in
+                if var temp = categories[word.type] {
+                    if !temp.contains(cat) && cat != "" {
+                        temp.append(cat)
+                        categories[word.type] = temp
+                    }
+                }
+            }
+        }
     }
     
     func filterCategories() {
@@ -104,39 +122,6 @@ class WordController: ObservableObject {
         array.sort(by: { $0.name < $1.name })
         for i in (0...array.count - 1) {
             array[i].index = i
-        }
-        
-        return array
-    }
-    
-    // Generates Words from json
-    func generateWords() -> [Word] {
-        let json = Globals.readJSON()
-        var array: [Word] = []
-
-        for (key, value) in json {
-            value.forEach { list in
-                if let dict = list as? [String: String] {
-                    if let name = dict[WordKeys.name.rawValue] {
-                        let base = Globals.removeNonAlpha(s: name)
-                        let cats = dict[WordKeys.category.rawValue]!.components(separatedBy: ",")
-                        let totalFound: Int = Int(dict[WordKeys.found.rawValue]!)!
-                        if !categories.keys.contains(key) {
-                            categories[key] = []
-                        }
-                        cats.forEach { x in
-                            if var temp = categories[key] {
-                                if !temp.contains(x) && x != "" {
-                                    temp.append(x)
-                                    categories[key] = temp
-                                }
-                            }
-                        }
-                        array.append(Word(name: name, base: base, type: key,
-                                          category: cats, length: base.count, totalFound: totalFound))
-                    }
-                }
-            }
         }
         
         return array

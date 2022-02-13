@@ -27,6 +27,10 @@
 		D85A91CE26E0160700BBF5B6 /* TilePuzzleContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85A91CD26E0160700BBF5B6 /* TilePuzzleContainer.swift */; };
 		D85A91D826E1451700BBF5B6 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85A91D726E1451700BBF5B6 /* GameView.swift */; };
 		D85A91DA26F7B3C600BBF5B6 /* Timer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85A91D926F7B3C600BBF5B6 /* Timer.swift */; };
+		D89F973127B84A660001DD93 /* WordCatalog+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D89F972F27B84A660001DD93 /* WordCatalog+CoreDataClass.swift */; };
+		D89F973227B84A660001DD93 /* WordCatalog+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = D89F973027B84A660001DD93 /* WordCatalog+CoreDataProperties.swift */; };
+		D89F973627B9945B0001DD93 /* WordSearchInitializer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D89F973527B9945B0001DD93 /* WordSearchInitializer.swift */; };
+		D89F973827B996A10001DD93 /* HasLoaded.swift in Sources */ = {isa = PBXBuildFile; fileRef = D89F973727B996A10001DD93 /* HasLoaded.swift */; };
 		D8B36AC727753BC3004CF4D6 /* Pokemon.json in Resources */ = {isa = PBXBuildFile; fileRef = D8B36AC627753BC3004CF4D6 /* Pokemon.json */; };
 		D8B36B19277B9884004CF4D6 /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8B36B18277B9884004CF4D6 /* PersistenceManager.swift */; };
 		D8B36B1D277D0384004CF4D6 /* WordSearch+Save.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8B36B1C277D0384004CF4D6 /* WordSearch+Save.swift */; };
@@ -46,7 +50,6 @@
 		D8C59A4C26C9F87300A0B00B /* NavBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A4B26C9F87300A0B00B /* NavBar.swift */; };
 		D8C59A4E26C9FFD200A0B00B /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C59A4D26C9FFD200A0B00B /* Views.swift */; };
 		D8EAFD5B26CAF1E200BC9FCA /* ViewModifiers.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD5A26CAF1E200BC9FCA /* ViewModifiers.swift */; };
-		D8EAFD5D26CB0DFC00BC9FCA /* WordSearchContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD5C26CB0DFC00BC9FCA /* WordSearchContainer.swift */; };
 		D8EAFD5F26CCA37400BC9FCA /* WordSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD5E26CCA37400BC9FCA /* WordSearch.swift */; };
 		D8EAFD6126CEB1F100BC9FCA /* ColorController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6026CEB1F100BC9FCA /* ColorController.swift */; };
 		D8EAFD6326CEB9ED00BC9FCA /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6226CEB9ED00BC9FCA /* Extensions.swift */; };
@@ -77,6 +80,10 @@
 		D85A91CD26E0160700BBF5B6 /* TilePuzzleContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TilePuzzleContainer.swift; sourceTree = "<group>"; };
 		D85A91D726E1451700BBF5B6 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
 		D85A91D926F7B3C600BBF5B6 /* Timer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Timer.swift; sourceTree = "<group>"; };
+		D89F972F27B84A660001DD93 /* WordCatalog+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WordCatalog+CoreDataClass.swift"; sourceTree = "<group>"; };
+		D89F973027B84A660001DD93 /* WordCatalog+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WordCatalog+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		D89F973527B9945B0001DD93 /* WordSearchInitializer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchInitializer.swift; sourceTree = "<group>"; };
+		D89F973727B996A10001DD93 /* HasLoaded.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HasLoaded.swift; sourceTree = "<group>"; };
 		D8B36AC627753BC3004CF4D6 /* Pokemon.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Pokemon.json; sourceTree = "<group>"; };
 		D8B36B18277B9884004CF4D6 /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
 		D8B36B1C277D0384004CF4D6 /* WordSearch+Save.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WordSearch+Save.swift"; sourceTree = "<group>"; };
@@ -96,7 +103,6 @@
 		D8C59A4B26C9F87300A0B00B /* NavBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavBar.swift; sourceTree = "<group>"; };
 		D8C59A4D26C9FFD200A0B00B /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
 		D8EAFD5A26CAF1E200BC9FCA /* ViewModifiers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModifiers.swift; sourceTree = "<group>"; };
-		D8EAFD5C26CB0DFC00BC9FCA /* WordSearchContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchContainer.swift; sourceTree = "<group>"; };
 		D8EAFD5E26CCA37400BC9FCA /* WordSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearch.swift; sourceTree = "<group>"; };
 		D8EAFD6026CEB1F100BC9FCA /* ColorController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorController.swift; sourceTree = "<group>"; };
 		D8EAFD6226CEB9ED00BC9FCA /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
@@ -182,8 +188,8 @@
 			children = (
 				D85A91CB26E011EB00BBF5B6 /* Logic */,
 				D85A91CA26E011D300BBF5B6 /* Components */,
-				D8EAFD5C26CB0DFC00BC9FCA /* WordSearchContainer.swift */,
 				D8EAFD6926DA9BF400BC9FCA /* WordSearchMenu.swift */,
+				D89F973527B9945B0001DD93 /* WordSearchInitializer.swift */,
 			);
 			path = WordSearch;
 			sourceTree = "<group>";
@@ -207,6 +213,7 @@
 				D8EAFD6426D03CD900BC9FCA /* AppStorage.swift */,
 				D835516826FE49DA00894DE1 /* ColorSource.swift */,
 				D8B36B3E278A2FA7004CF4D6 /* GoHome.swift */,
+				D89F973727B996A10001DD93 /* HasLoaded.swift */,
 			);
 			path = Attributes;
 			sourceTree = "<group>";
@@ -279,9 +286,19 @@
 			path = Games;
 			sourceTree = "<group>";
 		};
+		D89F972E27B84A270001DD93 /* WordCatalog */ = {
+			isa = PBXGroup;
+			children = (
+				D89F972F27B84A660001DD93 /* WordCatalog+CoreDataClass.swift */,
+				D89F973027B84A660001DD93 /* WordCatalog+CoreDataProperties.swift */,
+			);
+			path = WordCatalog;
+			sourceTree = "<group>";
+		};
 		D8B36B17277B980E004CF4D6 /* PersistenceManager */ = {
 			isa = PBXGroup;
 			children = (
+				D89F972E27B84A270001DD93 /* WordCatalog */,
 				D8B36B48278A8E02004CF4D6 /* StatManager */,
 				D8B36B2C277E35A3004CF4D6 /* WordSearchManager */,
 				D8B36B18277B9884004CF4D6 /* PersistenceManager.swift */,
@@ -428,6 +445,7 @@
 				D8B36B3F278A2FA7004CF4D6 /* GoHome.swift in Sources */,
 				D8EAFD6126CEB1F100BC9FCA /* ColorController.swift in Sources */,
 				D812323B26C353EE009F1D77 /* Words.swift in Sources */,
+				D89F973627B9945B0001DD93 /* WordSearchInitializer.swift in Sources */,
 				D812322F26C1DFBD009F1D77 /* HomePage.swift in Sources */,
 				D8C59A4626C87DAC00A0B00B /* WordList.swift in Sources */,
 				D8C59A4026C6D5F300A0B00B /* Letter.swift in Sources */,
@@ -437,6 +455,7 @@
 				D835516926FE49DA00894DE1 /* ColorSource.swift in Sources */,
 				D8B36B33277E66E7004CF4D6 /* WordSearchSave+CoreDataProperties.swift in Sources */,
 				D8B36B19277B9884004CF4D6 /* PersistenceManager.swift in Sources */,
+				D89F973227B84A660001DD93 /* WordCatalog+CoreDataProperties.swift in Sources */,
 				D857B8B326FF700B0033A271 /* WordSearchGesture.swift in Sources */,
 				D8B36B5D278A932C004CF4D6 /* WordSearchStats+CoreDataClass.swift in Sources */,
 				D85A91CE26E0160700BBF5B6 /* TilePuzzleContainer.swift in Sources */,
@@ -446,6 +465,8 @@
 				D8C59A4C26C9F87300A0B00B /* NavBar.swift in Sources */,
 				D8C59A4E26C9FFD200A0B00B /* Views.swift in Sources */,
 				D8B36B1D277D0384004CF4D6 /* WordSearch+Save.swift in Sources */,
+				D89F973127B84A660001DD93 /* WordCatalog+CoreDataClass.swift in Sources */,
+				D89F973827B996A10001DD93 /* HasLoaded.swift in Sources */,
 				D812322626BF2FF6009F1D77 /* Globals.swift in Sources */,
 				D8EAFD6326CEB9ED00BC9FCA /* Extensions.swift in Sources */,
 				D81231F626BE14AF009F1D77 /* FancyGamesApp.swift in Sources */,
@@ -455,7 +476,6 @@
 				D8B36B30277E362E004CF4D6 /* LetterSave+CoreDataProperties.swift in Sources */,
 				D85A91D826E1451700BBF5B6 /* GameView.swift in Sources */,
 				D8B36B39277E67BC004CF4D6 /* WordSave+CoreDataProperties.swift in Sources */,
-				D8EAFD5D26CB0DFC00BC9FCA /* WordSearchContainer.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

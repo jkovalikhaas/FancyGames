@@ -8,6 +8,7 @@ struct WordSearch: View {
     @Environment(\.presentationMode) var presentationMode: Binding<PresentationMode>
     @Environment(\.managedObjectContext) internal var managedObject
 
+    @FetchRequest(sortDescriptors: []) var wordCatalog: FetchedResults<WordCatalog>
     @FetchRequest(sortDescriptors: []) var saves: FetchedResults<WordSearchSave>
     @FetchRequest(sortDescriptors: []) var stats: FetchedResults<WordSearchStats>
 

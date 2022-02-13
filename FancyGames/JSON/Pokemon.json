@@ -1,4504 +1,908 @@
 {
     "Pokemon": [
-        {
-            "name": "Bulbasaur",
-            "category": "Grass,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Ivysaur",
-            "category": "Grass,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Venusaur",
-            "category": "Grass,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Charmander",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Charmeleon",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Charizard",
-            "category": "Fire,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Squirtle",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Wartortle",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Blastoise",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Caterpie",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Metapod",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Butterfree",
-            "category": "Bug,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Weedle",
-            "category": "Bug,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Kakuna",
-            "category": "Bug,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Beedrill",
-            "category": "Bug,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Pidgey",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Pidgeotto",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Pidgeot",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Rattata",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Raticate",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Spearow",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Fearow",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Ekans",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Arbok",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Pikachu",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Raichu",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Sandshrew",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Sandslash",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Nidoran",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Nidorina",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Nidoqueen",
-            "category": "Poison,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Nidorino",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Nidoking",
-            "category": "Poison,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Clefairy",
-            "category": "Normal,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Clefable",
-            "category": "Normal,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Vulpix",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Ninetales",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Jigglypuff",
-            "category": "Normal,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Wigglytuff",
-            "category": "Normal,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Zubat",
-            "category": "Poison,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Golbat",
-            "category": "Poison,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Oddish",
-            "category": "Grass,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Gloom",
-            "category": "Grass,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Vileplume",
-            "category": "Grass,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Paras",
-            "category": "Bug,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Parasect",
-            "category": "Bug,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Venonat",
-            "category": "Bug,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Venomoth",
-            "category": "Bug,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Diglett",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Dugtrio",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Meowth",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Persian",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Psyduck",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Golduck",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Mankey",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Primeape",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Growlithe",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Arcanine",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Poliwag",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Poliwhirl",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Poliwrath",
-            "category": "Water,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Abra",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Kadabra",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Alakazam",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Machop",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Machoke",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Machamp",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Bellsprout",
-            "category": "Grass,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Weepinbell",
-            "category": "Grass,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Victreebel",
-            "category": "Grass,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Tentacool",
-            "category": "Water,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Tentacruel",
-            "category": "Water,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Geodude",
-            "category": "Rock,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Graveler",
-            "category": "Rock,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Golem",
-            "category": "Rock,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Ponyta",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Rapidash",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Slowpoke",
-            "category": "Water,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Slowbro",
-            "category": "Water,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Magnemite",
-            "category": "Electric,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Magneton",
-            "category": "Electric,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Farfetchd",
-            "category": "Normal,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Doduo",
-            "category": "Normal,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Dodrio",
-            "category": "Normal,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Seel",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Dewgong",
-            "category": "Water,Ice",
-            "found": "0"
-        },
-        {
-            "name": "Grimer",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Muk",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Shellder",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Cloyster",
-            "category": "Water,Ice",
-            "found": "0"
-        },
-        {
-            "name": "Gastly",
-            "category": "Ghost,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Haunter",
-            "category": "Ghost,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Gengar",
-            "category": "Ghost,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Onix",
-            "category": "Rock,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Drowzee",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Hypno",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Krabby",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Kingler",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Voltorb",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Electrode",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Exeggcute",
-            "category": "Grass,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Exeggutor",
-            "category": "Grass,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Cubone",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Marowak",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Hitmonlee",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Hitmonchan",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Lickitung",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Koffing",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Weezing",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Rhyhorn",
-            "category": "Ground,Rock",
-            "found": "0"
-        },
-        {
-            "name": "Rhydon",
-            "category": "Ground,Rock",
-            "found": "0"
-        },
-        {
-            "name": "Chansey",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Tangela",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Kangaskhan",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Horsea",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Seadra",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Goldeen",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Seaking",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Staryu",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Starmie",
-            "category": "Water,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Mr. Mime",
-            "category": "Psychic,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Scyther",
-            "category": "Bug,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Jynx",
-            "category": "Ice,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Electabuzz",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Magmar",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Pinsir",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Tauros",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Magikarp",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Gyarados",
-            "category": "Water,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Lapras",
-            "category": "Water,Ice",
-            "found": "0"
-        },
-        {
-            "name": "Ditto",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Eevee",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Vaporeon",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Jolteon",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Flareon",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Porygon",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Omanyte",
-            "category": "Rock,Water",
-            "found": "0"
-        },
-        {
-            "name": "Omastar",
-            "category": "Rock,Water",
-            "found": "0"
-        },
-        {
-            "name": "Kabuto",
-            "category": "Rock,Water",
-            "found": "0"
-        },
-        {
-            "name": "Kabutops",
-            "category": "Rock,Water",
-            "found": "0"
-        },
-        {
-            "name": "Aerodactyl",
-            "category": "Rock,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Snorlax",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Articuno",
-            "category": "Ice,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Zapdos",
-            "category": "Electric,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Moltres",
-            "category": "Fire,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Dratini",
-            "category": "Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Dragonair",
-            "category": "Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Dragonite",
-            "category": "Dragon,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Mewtwo",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Mew",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Chikorita",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Bayleef",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Meganium",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Cyndaquil",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Quilava",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Typhlosion",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Totodile",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Croconaw",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Feraligatr",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Sentret",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Furret",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Hoothoot",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Noctowl",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Ledyba",
-            "category": "Bug,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Ledian",
-            "category": "Bug,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Spinarak",
-            "category": "Bug,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Ariados",
-            "category": "Bug,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Crobat",
-            "category": "Poison,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Chinchou",
-            "category": "Water,Electric",
-            "found": "0"
-        },
-        {
-            "name": "Lanturn",
-            "category": "Water,Electric",
-            "found": "0"
-        },
-        {
-            "name": "Pichu",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Cleffa",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Igglybuff",
-            "category": "Normal,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Togepi",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Togetic",
-            "category": "Fairy,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Natu",
-            "category": "Psychic,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Xatu",
-            "category": "Psychic,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Mareep",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Flaaffy",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Ampharos",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Bellossom",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Marill",
-            "category": "Water,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Azumarill",
-            "category": "Water,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Sudowoodo",
-            "category": "Rock",
-            "found": "0"
-        },
-        {
-            "name": "Politoed",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Hoppip",
-            "category": "Grass,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Skiploom",
-            "category": "Grass,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Jumpluff",
-            "category": "Grass,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Aipom",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Sunkern",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Sunflora",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Yanma",
-            "category": "Bug,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Wooper",
-            "category": "Water,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Quagsire",
-            "category": "Water,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Espeon",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Umbreon",
-            "category": "Dark",
-            "found": "0"
-        },
-        {
-            "name": "Murkrow",
-            "category": "Dark,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Slowking",
-            "category": "Water,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Misdreavus",
-            "category": "Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Unown",
-            "category": "Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Wobbuffet",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Girafarig",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Pineco",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Forretress",
-            "category": "Bug,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Dunsparce",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Gligar",
-            "category": "Ground,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Steelix",
-            "category": "Steel,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Snubbull",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Granbull",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Qwilfish",
-            "category": "Water,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Scizor",
-            "category": "Bug,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Shuckle",
-            "category": "Bug,Rock",
-            "found": "0"
-        },
-        {
-            "name": "Heracross",
-            "category": "Bug,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Sneasel",
-            "category": "Dark,Ice",
-            "found": "0"
-        },
-        {
-            "name": "Teddiursa",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Ursaring",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Slugma",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Magcargo",
-            "category": "Fire,Rock",
-            "found": "0"
-        },
-        {
-            "name": "Swinub",
-            "category": "Ice,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Piloswine",
-            "category": "Ice,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Corsola",
-            "category": "Water,Rock",
-            "found": "0"
-        },
-        {
-            "name": "Remoraid",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Octillery",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Delibird",
-            "category": "Ice,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Mantine",
-            "category": "Water,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Skarmory",
-            "category": "Steel,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Houndour",
-            "category": "Dark,Fire",
-            "found": "0"
-        },
-        {
-            "name": "Houndoom",
-            "category": "Dark,Fire",
-            "found": "0"
-        },
-        {
-            "name": "Kingdra",
-            "category": "Water,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Phanpy",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Donphan",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Porygon2",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Stantler",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Smeargle",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Tyrogue",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Hitmontop",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Smoochum",
-            "category": "Ice,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Elekid",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Magby",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Miltank",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Blissey",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Raikou",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Entei",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Suicune",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Larvitar",
-            "category": "Rock,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Pupitar",
-            "category": "Rock,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Tyranitar",
-            "category": "Rock,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Lugia",
-            "category": "Psychic,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Ho-Oh",
-            "category": "Fire,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Celebi",
-            "category": "Psychic,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Treecko",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Grovyle",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Sceptile",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Torchic",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Combusken",
-            "category": "Fire,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Blaziken",
-            "category": "Fire,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Mudkip",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Marshtomp",
-            "category": "Water,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Swampert",
-            "category": "Water,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Poochyena",
-            "category": "Dark",
-            "found": "0"
-        },
-        {
-            "name": "Mightyena",
-            "category": "Dark",
-            "found": "0"
-        },
-        {
-            "name": "Zigzagoon",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Linoone",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Wurmple",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Silcoon",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Beautifly",
-            "category": "Bug,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Cascoon",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Dustox",
-            "category": "Bug,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Lotad",
-            "category": "Water,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Lombre",
-            "category": "Water,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Ludicolo",
-            "category": "Water,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Seedot",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Nuzleaf",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Shiftry",
-            "category": "Grass,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Taillow",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Swellow",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Wingull",
-            "category": "Water,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Pelipper",
-            "category": "Water,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Ralts",
-            "category": "Psychic,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Kirlia",
-            "category": "Psychic,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Gardevoir",
-            "category": "Psychic,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Surskit",
-            "category": "Bug,Water",
-            "found": "0"
-        },
-        {
-            "name": "Masquerain",
-            "category": "Bug,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Shroomish",
-            "category": "Grass,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Breloom",
-            "category": "Grass,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Slakoth",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Vigoroth",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Slaking",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Nincada",
-            "category": "Bug,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Ninjask",
-            "category": "Bug,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Shedinja",
-            "category": "Bug,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Whismur",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Loudred",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Exploud",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Makuhita",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Hariyama",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Azurill",
-            "category": "Normal,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Nosepass",
-            "category": "Rock",
-            "found": "0"
-        },
-        {
-            "name": "Skitty",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Delcatty",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Sableye",
-            "category": "Dark,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Mawile",
-            "category": "Steel,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Aron",
-            "category": "Steel,Rock",
-            "found": "0"
-        },
-        {
-            "name": "Lairon",
-            "category": "Steel,Rock",
-            "found": "0"
-        },
-        {
-            "name": "Aggron",
-            "category": "Steel,Rock",
-            "found": "0"
-        },
-        {
-            "name": "Meditite",
-            "category": "Fighting,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Medicham",
-            "category": "Fighting,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Electrike",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Manectric",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Plusle",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Minun",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Volbeat",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Illumise",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Roselia",
-            "category": "Grass,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Gulpin",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Swalot",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Carvanha",
-            "category": "Water,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Sharpedo",
-            "category": "Water,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Wailmer",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Wailord",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Numel",
-            "category": "Fire,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Camerupt",
-            "category": "Fire,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Torkoal",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Spoink",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Grumpig",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Spinda",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Trapinch",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Vibrava",
-            "category": "Ground,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Flygon",
-            "category": "Ground,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Cacnea",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Cacturne",
-            "category": "Grass,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Swablu",
-            "category": "Noraml,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Altaria",
-            "category": "Normal,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Zangoose",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Seviper",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Lunatone",
-            "category": "Rock,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Solrock",
-            "category": "Rock,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Barboach",
-            "category": "Water,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Whiscash",
-            "category": "Water,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Corphish",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Crawdaunt",
-            "category": "Water,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Baltoy",
-            "category": "Ground,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Claydol",
-            "category": "Ground,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Lileep",
-            "category": "Rock,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Cradily",
-            "category": "Rock,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Anorith",
-            "category": "Rock,Bug",
-            "found": "0"
-        },
-        {
-            "name": "Armaldo",
-            "category": "Rock,Bug",
-            "found": "0"
-        },
-        {
-            "name": "Feebas",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Milotic",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Castform",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Kecleon",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Shuppet",
-            "category": "Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Banette",
-            "category": "Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Duskull",
-            "category": "Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Dusclops",
-            "category": "Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Tropius",
-            "category": "Grass,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Chimecho",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Absol",
-            "category": "Dark",
-            "found": "0"
-        },
-        {
-            "name": "Wynaut",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Snorunt",
-            "category": "Ice",
-            "found": "0"
-        },
-        {
-            "name": "Glalie",
-            "category": "Ice",
-            "found": "0"
-        },
-        {
-            "name": "Spheal",
-            "category": "Ice,Water",
-            "found": "0"
-        },
-        {
-            "name": "Sealeo",
-            "category": "Ice,Water",
-            "found": "0"
-        },
-        {
-            "name": "Walrein",
-            "category": "Ice,Water",
-            "found": "0"
-        },
-        {
-            "name": "Clamperl",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Huntail",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Gorebyss",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Relicanth",
-            "category": "Water,Rock",
-            "found": "0"
-        },
-        {
-            "name": "Luvdisc",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Bagon",
-            "category": "Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Shelgon",
-            "category": "Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Salamence",
-            "category": "Dragon,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Beldum",
-            "category": "Steel,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Metang",
-            "category": "Steel,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Metagross",
-            "category": "Steel,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Regirock",
-            "category": "Rock",
-            "found": "0"
-        },
-        {
-            "name": "Regice",
-            "category": "Ice",
-            "found": "0"
-        },
-        {
-            "name": "Registeel",
-            "category": "Steel",
-            "found": "0"
-        },
-        {
-            "name": "Latias",
-            "category": "Psychic,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Latios",
-            "category": "Psychic,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Kyogre",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Groudon",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Rayquaza",
-            "category": "Dragon,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Jirachi",
-            "category": "Steel,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Deoxys",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Turtwig",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Grotle",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Torterra",
-            "category": "Grass,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Chimchar",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Monferno",
-            "category": "Fire,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Infernape",
-            "category": "Fire,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Piplup",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Prinplup",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Empoleon",
-            "category": "Water,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Starly",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Staravia",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Staraptor",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Bidoof",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Bibarel",
-            "category": "Normal,Water",
-            "found": "0"
-        },
-        {
-            "name": "Kricketot",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Kricketune",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Shinx",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Luxio",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Luxray",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Budew",
-            "category": "Grass,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Roserade",
-            "category": "Grass,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Cranidos",
-            "category": "Rock",
-            "found": "0"
-        },
-        {
-            "name": "Rampardos",
-            "category": "Rock",
-            "found": "0"
-        },
-        {
-            "name": "Shieldon",
-            "category": "Rock,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Bastiodon",
-            "category": "Rock,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Burmy",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Wormadam",
-            "category": "Bug,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Mothim",
-            "category": "Bug,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Combee",
-            "category": "Bug,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Vespiquen",
-            "category": "Bug,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Pachirisu",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Buizel",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Floatzel",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Cherubi",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Cherrim",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Shellos",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Gastrodon",
-            "category": "Water,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Ambipom",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Drifloon",
-            "category": "Ghost,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Drifblim",
-            "category": "Ghost,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Buneary",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Lopunny",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Mismagius",
-            "category": "Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Honchkrow",
-            "category": "Ghost,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Glameow",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Purugly",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Chingling",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Stunky",
-            "category": "Poison,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Skuntank",
-            "category": "Poison,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Bronzor",
-            "category": "Steel,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Bronzong",
-            "category": "Steel,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Bonsly",
-            "category": "Rock",
-            "found": "0"
-        },
-        {
-            "name": "Mime Jr.",
-            "category": "Psychic,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Happiny",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Chatot",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Spiritomb",
-            "category": "Dark,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Gible",
-            "category": "Dragon,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Gabite",
-            "category": "Dragon,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Garchomp",
-            "category": "Dragon,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Munchlax",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Riolu",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Lucario",
-            "category": "Fighting,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Hippopotas",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Hippowdon",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Skorupi",
-            "category": "Poison,Bug",
-            "found": "0"
-        },
-        {
-            "name": "Drapion",
-            "category": "Poison,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Croagunk",
-            "category": "Poison,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Toxicroak",
-            "category": "Poison,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Carnivine",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Finneon",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Lumineon",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Mantyke",
-            "category": "Water,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Snover",
-            "category": "Ice,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Abomasnow",
-            "category": "Ice,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Weavile",
-            "category": "Dark,Ice",
-            "found": "0"
-        },
-        {
-            "name": "Magnezone",
-            "category": "Electric,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Lickilicky",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Rhyperior",
-            "category": "Rock,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Tangrowth",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Electivire",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Magmortar",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Togekiss",
-            "category": "Flying,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Yanmega",
-            "category": "Bug,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Leafeon",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Glaceon",
-            "category": "Ice",
-            "found": "0"
-        },
-        {
-            "name": "Gliscor",
-            "category": "Ground,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Mamoswine",
-            "category": "Ground,Ice",
-            "found": "0"
-        },
-        {
-            "name": "Porygon-Z",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Gallade",
-            "category": "Psychic,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Probopass",
-            "category": "Rock,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Dusknoir",
-            "category": "Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Froslass",
-            "category": "Ice,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Rotom",
-            "category": "Electric,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Uxie",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Mesprit",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Azelf",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Dialga",
-            "category": "Steel,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Palkia",
-            "category": "Steel,Water",
-            "found": "0"
-        },
-        {
-            "name": "Heatran",
-            "category": "Fire,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Regigigas",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Giratina",
-            "category": "Dragon,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Cresselia",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Phione",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Manaphy",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Darkrai",
-            "category": "Dark",
-            "found": "0"
-        },
-        {
-            "name": "Shaymin",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Arceus",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Victini",
-            "category": "Fire,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Snivy",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Servine",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Serperior",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Tepig",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Pignite",
-            "category": "Fire,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Emboar",
-            "category": "Fire,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Oshawott",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Dewott",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Samurott",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Patrat",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Watchog",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Lillipup",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Herdier",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Stoutland",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Purrloin",
-            "category": "Dark",
-            "found": "0"
-        },
-        {
-            "name": "Liepard",
-            "category": "Dark",
-            "found": "0"
-        },
-        {
-            "name": "Pansage",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Simisage",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Pansear",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Simisear",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Panpour",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Simipour",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Munna",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Musharna",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Pidove",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Tranquill",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Unfezant",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Blitzle",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Zebstrika",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Roggenrola",
-            "category": "Rock",
-            "found": "0"
-        },
-        {
-            "name": "Boldore",
-            "category": "Rock",
-            "found": "0"
-        },
-        {
-            "name": "Gigalith",
-            "category": "Rock",
-            "found": "0"
-        },
-        {
-            "name": "Woobat",
-            "category": "Flying,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Swoobat",
-            "category": "Flying,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Drilbur",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Excadrill",
-            "category": "Ground,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Audino",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Timburr",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Gurdurr",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Conkeldurr",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Tympole",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Palpitoad",
-            "category": "Water,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Seismitoad",
-            "category": "Water,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Throh",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Sawk",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Sewaddle",
-            "category": "Bug,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Swadloon",
-            "category": "Bug,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Leavanny",
-            "category": "Bug,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Venipede",
-            "category": "Bug,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Whirlipede",
-            "category": "Bug,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Scolipede",
-            "category": "Bug,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Cottonee",
-            "category": "Grass,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Whimsicott",
-            "category": "Grass,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Petilil",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Lilligant",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Basculin",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Sandile",
-            "category": "Ground,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Krokorok",
-            "category": "Ground,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Krookodile",
-            "category": "Ground,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Darumaka",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Darmanitan",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Maractus",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Dwebble",
-            "category": "Bug,Rock",
-            "found": "0"
-        },
-        {
-            "name": "Crustle",
-            "category": "Bug,Rock",
-            "found": "0"
-        },
-        {
-            "name": "Scraggy",
-            "category": "Dark,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Scrafty",
-            "category": "Dark,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Sigilyph",
-            "category": "Psychic,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Yamask",
-            "category": "Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Cofagrigus",
-            "category": "Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Tirtouga",
-            "category": "Water,Rock",
-            "found": "0"
-        },
-        {
-            "name": "Carracosta",
-            "category": "Water,Rock",
-            "found": "0"
-        },
-        {
-            "name": "Archen",
-            "category": "Rock,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Archeops",
-            "category": "Rock,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Trubbish",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Garbodor",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Zorua",
-            "category": "Dark",
-            "found": "0"
-        },
-        {
-            "name": "Zoroark",
-            "category": "Dark",
-            "found": "0"
-        },
-        {
-            "name": "Minccino",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Cinccino",
-            "category": "Noraml",
-            "found": "0"
-        },
-        {
-            "name": "Gothita",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Gothorita",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Gothitelle",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Solosis",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Duosion",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Reuniclus",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Ducklett",
-            "category": "Water,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Swanna",
-            "category": "Water,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Vanillite",
-            "category": "Ice",
-            "found": "0"
-        },
-        {
-            "name": "Vanillish",
-            "category": "Ice",
-            "found": "0"
-        },
-        {
-            "name": "Vanilluxe",
-            "category": "Ice",
-            "found": "0"
-        },
-        {
-            "name": "Deerling",
-            "category": "Normal,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Sawsbuck",
-            "category": "Normal,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Emolga",
-            "category": "Electric,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Karrablast",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Escavalier",
-            "category": "Bug,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Foongus",
-            "category": "Grass,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Amoonguss",
-            "category": "Grass,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Frillish",
-            "category": "Water,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Jellicent",
-            "category": "Water,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Alomomola",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Joltik",
-            "category": "Bug,Electric",
-            "found": "0"
-        },
-        {
-            "name": "Galvantula",
-            "category": "Bug,Electric",
-            "found": "0"
-        },
-        {
-            "name": "Ferroseed",
-            "category": "Grass,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Ferrothorn",
-            "category": "Grass,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Klink",
-            "category": "Steel",
-            "found": "0"
-        },
-        {
-            "name": "Klang",
-            "category": "Steel",
-            "found": "0"
-        },
-        {
-            "name": "Klinklang",
-            "category": "Steel",
-            "found": "0"
-        },
-        {
-            "name": "Tynamo",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Eelektrik",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Eelektross",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Elgyem",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Beheeyem",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Litwick",
-            "category": "Fire,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Lampent",
-            "category": "Fire,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Chandelure",
-            "category": "Fire,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Axew",
-            "category": "Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Fraxure",
-            "category": "Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Haxorus",
-            "category": "Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Cubchoo",
-            "category": "Ice",
-            "found": "0"
-        },
-        {
-            "name": "Beartic",
-            "category": "Ice",
-            "found": "0"
-        },
-        {
-            "name": "Cryogonal",
-            "category": "Ice",
-            "found": "0"
-        },
-        {
-            "name": "Shelmet",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Accelgor",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Stunfisk",
-            "category": "Ground,Electric",
-            "found": "0"
-        },
-        {
-            "name": "Mienfoo",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Mienshao",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Druddigon",
-            "category": "Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Golett",
-            "category": "Ghost,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Golurk",
-            "category": "Ghost,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Pawniard",
-            "category": "Dark,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Bisharp",
-            "category": "Dark,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Bouffalant",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Rufflet",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Braviary",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Vullaby",
-            "category": "Dark,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Mandibuzz",
-            "category": "Dark,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Heatmor",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Durant",
-            "category": "Bug,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Deino",
-            "category": "Dark,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Zweilous",
-            "category": "Dark,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Hydreigon",
-            "category": "Dark,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Larvesta",
-            "category": "Bug,Fire",
-            "found": "0"
-        },
-        {
-            "name": "Volcarona",
-            "category": "Bug,Fire",
-            "found": "0"
-        },
-        {
-            "name": "Cobalion",
-            "category": "Steel,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Terrakion",
-            "category": "Rock,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Virizion",
-            "category": "Grass,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Tornadus",
-            "category": "Flying",
-            "found": "0"
-        },
-        {
-            "name": "Thundurus",
-            "category": "Flying,Electric",
-            "found": "0"
-        },
-        {
-            "name": "Reshiram",
-            "category": "Dragon,Fire",
-            "found": "0"
-        },
-        {
-            "name": "Zekrom",
-            "category": "Dragon,Electric",
-            "found": "0"
-        },
-        {
-            "name": "Landorus",
-            "category": "Ground,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Kyurem",
-            "category": "Dragon,Ice",
-            "found": "0"
-        },
-        {
-            "name": "Keldeo",
-            "category": "Water,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Meloetta",
-            "category": "Normal,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Genesect",
-            "category": "Steel,Bug",
-            "found": "0"
-        },
-        {
-            "name": "Chespin",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Quilladin",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Chesnaught",
-            "category": "Grass,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Fennekin",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Braixen",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Delphox",
-            "category": "Fire,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Froakie",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Frogadier",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Greninja",
-            "category": "Water,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Bunnelby",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Diggersby",
-            "category": "Normal,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Fletchling",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Fletchinder",
-            "category": "Fire,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Talonflame",
-            "category": "Fire,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Scatterbug",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Spewpa",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Vivillon",
-            "category": "Bug,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Litleo",
-            "category": "Fire,Normal",
-            "found": "0"
-        },
-        {
-            "name": "Pyroar",
-            "category": "Fire,Normal",
-            "found": "0"
-        },
-        {
-            "name": "Flabebe",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Floette",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Florges",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Skiddo",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Gogoat",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Pancham",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Pangoro",
-            "category": "Fighting,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Furfrou",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Espurr",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Meowstic",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Honedge",
-            "category": "Ghost,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Doublade",
-            "category": "Ghost,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Aegislash",
-            "category": "Ghost,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Spritzee",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Aromatisse",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Swirlix",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Slurpuff",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Inkay",
-            "category": "Dark,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Malamar",
-            "category": "Dark,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Binacle",
-            "category": "Rock,Water",
-            "found": "0"
-        },
-        {
-            "name": "Barbaracle",
-            "category": "Rock,Water",
-            "found": "0"
-        },
-        {
-            "name": "Skrelp",
-            "category": "Poison,Water",
-            "found": "0"
-        },
-        {
-            "name": "Dragalge",
-            "category": "Poison,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Clauncher",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Clawitzer",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Helioptile",
-            "category": "Electric,Normal",
-            "found": "0"
-        },
-        {
-            "name": "Heliolisk",
-            "category": "Electric,Normal",
-            "found": "0"
-        },
-        {
-            "name": "Tyrunt",
-            "category": "Rock,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Tyrantrum",
-            "category": "Rock,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Amaura",
-            "category": "Rock,Ice",
-            "found": "0"
-        },
-        {
-            "name": "Aurorus",
-            "category": "Rock,Ice",
-            "found": "0"
-        },
-        {
-            "name": "Sylveon",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Hawlucha",
-            "category": "Flying,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Dedenne",
-            "category": "Electric,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Carbink",
-            "category": "Rock,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Goomy",
-            "category": "Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Sliggoo",
-            "category": "Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Goodra",
-            "category": "Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Klefki",
-            "category": "Steel,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Phantump",
-            "category": "Grass,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Trevenant",
-            "category": "Grass,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Pumpkaboo",
-            "category": "Grass,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Gourgeist",
-            "category": "Grass,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Bergmite",
-            "category": "Ice",
-            "found": "0"
-        },
-        {
-            "name": "Avalugg",
-            "category": "Ice",
-            "found": "0"
-        },
-        {
-            "name": "Noibat",
-            "category": "Dragon,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Noivern",
-            "category": "Dragon,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Xerneas",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Yveltal",
-            "category": "Flying,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Zygarde",
-            "category": "Dragon,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Diancie",
-            "category": "Rock,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Hoopa",
-            "category": "Psychic,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Volcanion",
-            "category": "Fire,Water",
-            "found": "0"
-        },
-        {
-            "name": "Rowlet",
-            "category": "Grass,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Dartrix",
-            "category": "Grass,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Decidueye",
-            "category": "Grass,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Litten",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Torracat",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Incineroar",
-            "category": "Fire,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Popplio",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Brionne",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Primarina",
-            "category": "Water,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Pikipek",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Trumbeak",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Toucannon",
-            "category": "Normal,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Yungoos",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Gumshoos",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Grubbin",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Charjabug",
-            "category": "Bug,Electric",
-            "found": "0"
-        },
-        {
-            "name": "Vikavolt",
-            "category": "Bug,Electric",
-            "found": "0"
-        },
-        {
-            "name": "Crabrawler",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Crabominable",
-            "category": "Fighting,Ice",
-            "found": "0"
-        },
-        {
-            "name": "Oricorio",
-            "category": "Flying,Fire,Electric,Psychic,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Cutiefly",
-            "category": "Bug,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Ribombee",
-            "category": "Bug,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Rockruff",
-            "category": "Rock",
-            "found": "0"
-        },
-        {
-            "name": "Lycanroc",
-            "category": "Rock",
-            "found": "0"
-        },
-        {
-            "name": "Wishiwashi",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Mareanie",
-            "category": "Water,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Toxapex",
-            "category": "Water,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Mudbray",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Mudsdale",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Dewpider",
-            "category": "Water,Bug",
-            "found": "0"
-        },
-        {
-            "name": "Araquanid",
-            "category": "Water,Bug",
-            "found": "0"
-        },
-        {
-            "name": "Fomantis",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Lurantis",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Morelull",
-            "category": "Grass,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Shiinotic",
-            "category": "Grass,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Salandit",
-            "category": "Poison,Fire",
-            "found": "0"
-        },
-        {
-            "name": "Salazzle",
-            "category": "Poison,Fire",
-            "found": "0"
-        },
-        {
-            "name": "Stufful",
-            "category": "Normal,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Bewear",
-            "category": "Normal,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Bounsweet",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Steenee",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Tsareena",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Comfey",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Oranguru",
-            "category": "Normal,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Passimian",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Wimpod",
-            "category": "Bug,Water",
-            "found": "0"
-        },
-        {
-            "name": "Golisopod",
-            "category": "Bug,Water",
-            "found": "0"
-        },
-        {
-            "name": "Sandygast",
-            "category": "Ghost,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Palossand",
-            "category": "Ghost,Ground",
-            "found": "0"
-        },
-        {
-            "name": "Pyukumuku",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Type Null",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Silvally",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Minior",
-            "category": "Rock,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Komala",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Turtonator",
-            "category": "Fire,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Togedemaru",
-            "category": "Electric,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Mimikyu",
-            "category": "Ghost,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Bruxish",
-            "category": "Water,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Drampa",
-            "category": "Normal,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Dhelmise",
-            "category": "Ghost,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Jangmo-O",
-            "category": "Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Hakamo-O",
-            "category": "Dragon,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Kommo-O",
-            "category": "Dragon,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Tapu Koko",
-            "category": "Electric,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Tapu Lele",
-            "category": "Psychic,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Tapu Bulu",
-            "category": "Grass,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Tapu Fini",
-            "category": "Water,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Cosmog",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Cosmoem",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Solgaleo",
-            "category": "Psychic,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Lunala",
-            "category": "Psychic,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Nihilego",
-            "category": "Rock,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Buzzwole",
-            "category": "Bug,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Pheromosa",
-            "category": "Bug,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Xurkitree",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Celesteela",
-            "category": "Steel,Flying",
-            "found": "0"
-        },
-        {
-            "name": "Kartana",
-            "category": "Grass,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Guzzlord",
-            "category": "Dark,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Necrozma",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Magearna",
-            "category": "Steel,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Marshadow",
-            "category": "Fighting,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Poipole",
-            "category": "Poison",
-            "found": "0"
-        },
-        {
-            "name": "Naganadel",
-            "category": "Poison,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Stakataka",
-            "category": "Rock,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Blacephalon",
-            "category": "Fire,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Zeraora",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Meltan",
-            "category": "Steel",
-            "found": "0"
-        },
-        {
-            "name": "Melmetal",
-            "category": "Steel",
-            "found": "0"
-        },
-        {
-            "name": "Grookey",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Thwackey",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Rillaboom",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Scorbunny",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Raboot",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Cinderace",
-            "category": "Fire",
-            "found": "0"
-        },
-        {
-            "name": "Sobble",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Drizzile",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Inteleon",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Skwovet",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Greedent",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Rookidee",
-            "category": "Flying",
-            "found": "0"
-        },
-        {
-            "name": "Corvisquire",
-            "category": "Flying",
-            "found": "0"
-        },
-        {
-            "name": "Corviknight",
-            "category": "Flying,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Blipbug",
-            "category": "Bug",
-            "found": "0"
-        },
-        {
-            "name": "Dottler",
-            "category": "Bug,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Orbeetle",
-            "category": "Bug,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Nickit",
-            "category": "Dark",
-            "found": "0"
-        },
-        {
-            "name": "Thievul",
-            "category": "Dark",
-            "found": "0"
-        },
-        {
-            "name": "Gossifleur",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Eldegoss",
-            "category": "Grass",
-            "found": "0"
-        },
-        {
-            "name": "Wooloo",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Dubwool",
-            "category": "Normal",
-            "found": "0"
-        },
-        {
-            "name": "Chewtle",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Drednaw",
-            "category": "Water,Rock",
-            "found": "0"
-        },
-        {
-            "name": "Yamper",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Boltund",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Rolycoly",
-            "category": "Rock",
-            "found": "0"
-        },
-        {
-            "name": "Carkol",
-            "category": "Rock,Fire",
-            "found": "0"
-        },
-        {
-            "name": "Coalossal",
-            "category": "Rock,Fire",
-            "found": "0"
-        },
-        {
-            "name": "Applin",
-            "category": "Grass,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Flapple",
-            "category": "Grass,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Appletun",
-            "category": "Grass,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Silicobra",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Sandaconda",
-            "category": "Ground",
-            "found": "0"
-        },
-        {
-            "name": "Cramorant",
-            "category": "Flying,Water",
-            "found": "0"
-        },
-        {
-            "name": "Arrokuda",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Barraskewda",
-            "category": "Water",
-            "found": "0"
-        },
-        {
-            "name": "Toxel",
-            "category": "Electric,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Toxtricity",
-            "category": "Electric,Poison",
-            "found": "0"
-        },
-        {
-            "name": "Sizzlipede",
-            "category": "Fire,Bug",
-            "found": "0"
-        },
-        {
-            "name": "Centiskorch",
-            "category": "Fire,Bug",
-            "found": "0"
-        },
-        {
-            "name": "Clobbopus",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Grapploct",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Sinistea",
-            "category": "Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Polteageist",
-            "category": "Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Hatenna",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Hattrem",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Hatterene",
-            "category": "Psychic,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Impidimp",
-            "category": "Dark,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Morgrem",
-            "category": "Dark,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Grimmsnarl",
-            "category": "Dark,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Obstagoon",
-            "category": "Dark,Normal",
-            "found": "0"
-        },
-        {
-            "name": "Perrserker",
-            "category": "Steel",
-            "found": "0"
-        },
-        {
-            "name": "Cursola",
-            "category": "Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Sirfetchd",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Mr. Rime",
-            "category": "Ice,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Runerigus",
-            "category": "Ground,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Milcery",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Alcremie",
-            "category": "Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Falinks",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Pincurchin",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Snom",
-            "category": "Ice,Bug",
-            "found": "0"
-        },
-        {
-            "name": "Frosmoth",
-            "category": "Ice,Bug",
-            "found": "0"
-        },
-        {
-            "name": "Stonjourner",
-            "category": "Rock",
-            "found": "0"
-        },
-        {
-            "name": "Eiscue",
-            "category": "Ice",
-            "found": "0"
-        },
-        {
-            "name": "Indeedee",
-            "category": "Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Morpeko",
-            "category": "Electric,Dark",
-            "found": "0"
-        },
-        {
-            "name": "Cufant",
-            "category": "Steel",
-            "found": "0"
-        },
-        {
-            "name": "Copperajah",
-            "category": "Steel",
-            "found": "0"
-        },
-        {
-            "name": "Dracozolt",
-            "category": "Dragon,Electric",
-            "found": "0"
-        },
-        {
-            "name": "Arctozolt",
-            "category": "Ice,Electric",
-            "found": "0"
-        },
-        {
-            "name": "Dracovish",
-            "category": "Water,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Arctovish",
-            "category": "Water,Ice",
-            "found": "0"
-        },
-        {
-            "name": "Duraludon",
-            "category": "Dragon,Steel",
-            "found": "0"
-        },
-        {
-            "name": "Dreepy",
-            "category": "Dragon,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Drakloak",
-            "category": "Dragon,Ghos",
-            "found": "0"
-        },
-        {
-            "name": "Dragapult",
-            "category": "Dragon,Ghos",
-            "found": "0"
-        },
-        {
-            "name": "Zacian",
-            "category": "Steel,Fairy",
-            "found": "0"
-        },
-        {
-            "name": "Zamazenta",
-            "category": "Steel,Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Eternatus",
-            "category": "Poison,Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Kubfu",
-            "category": "Fighting",
-            "found": "0"
-        },
-        {
-            "name": "Urshifu",
-            "category": "Fighting,Dark,Water",
-            "found": "0"
-        },
-        {
-            "name": "Zarude",
-            "category": "Dark,Grass",
-            "found": "0"
-        },
-        {
-            "name": "Regieleki",
-            "category": "Electric",
-            "found": "0"
-        },
-        {
-            "name": "Regidrago",
-            "category": "Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Glastrier",
-            "category": "Ice",
-            "found": "0"
-        },
-        {
-            "name": "Spectrier",
-            "category": "Dragon",
-            "found": "0"
-        },
-        {
-            "name": "Calyrex",
-            "category": "Grass,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Wyrdeer",
-            "category": "Normal,Psychic",
-            "found": "0"
-        },
-        {
-            "name": "Basculegion",
-            "category": "Water,Ghost",
-            "found": "0"
-        },
-        {
-            "name": "Kleavor",
-            "category": "Bug,Rock",
-            "found": "0"
-        }
+        {"name": "Bulbasaur", "category": "Grass,Poison"},
+        {"name": "Ivysaur", "category": "Grass,Poison"},
+        {"name": "Venusaur", "category": "Grass,Poison"},
+        {"name": "Charmander", "category": "Fire"},
+        {"name": "Charmeleon", "category": "Fire"},
+        {"name": "Charizard", "category": "Fire,Flying"},
+        {"name": "Squirtle", "category": "Water"},
+        {"name": "Wartortle", "category": "Water"},
+        {"name": "Blastoise", "category": "Water"},
+        {"name": "Caterpie", "category": "Bug"},
+        {"name": "Metapod", "category": "Bug"},
+        {"name": "Butterfree", "category": "Bug,Flying"},
+        {"name": "Weedle", "category": "Bug,Poison"},
+        {"name": "Kakuna", "category": "Bug,Poison"},
+        {"name": "Beedrill", "category": "Bug,Poison"},
+        {"name": "Pidgey", "category": "Normal,Flying"},
+        {"name": "Pidgeotto", "category": "Normal,Flying"},
+        {"name": "Pidgeot", "category": "Normal,Flying"},
+        {"name": "Rattata", "category": "Normal"},
+        {"name": "Raticate", "category": "Normal"},
+        {"name": "Spearow", "category": "Normal,Flying"},
+        {"name": "Fearow", "category": "Normal,Flying"},
+        {"name": "Ekans", "category": "Poison"},
+        {"name": "Arbok", "category": "Poison"},
+        {"name": "Pikachu", "category": "Electric"},
+        {"name": "Raichu", "category": "Electric"},
+        {"name": "Sandshrew", "category": "Ground"},
+        {"name": "Sandslash", "category": "Ground"},
+        {"name": "Nidoran", "category": "Poison"},
+        {"name": "Nidorina", "category": "Poison"},
+        {"name": "Nidoqueen", "category": "Poison,Ground"},
+        {"name": "Nidorino", "category": "Poison"},
+        {"name": "Nidoking", "category": "Poison,Ground"},
+        {"name": "Clefairy", "category": "Normal,Fairy"},
+        {"name": "Clefable", "category": "Normal,Fairy"},
+        {"name": "Vulpix", "category": "Fire"},
+        {"name": "Ninetales", "category": "Fire"},
+        {"name": "Jigglypuff", "category": "Normal,Fairy"},
+        {"name": "Wigglytuff", "category": "Normal,Fairy"},
+        {"name": "Zubat", "category": "Poison,Flying"},
+        {"name": "Golbat", "category": "Poison,Flying"},
+        {"name": "Oddish", "category": "Grass,Poison"},
+        {"name": "Gloom", "category": "Grass,Poison"},
+        {"name": "Vileplume", "category": "Grass,Poison"},
+        {"name": "Paras", "category": "Bug,Grass"},
+        {"name": "Parasect", "category": "Bug,Grass"},
+        {"name": "Venonat", "category": "Bug,Poison"},
+        {"name": "Venomoth", "category": "Bug,Poison"},
+        {"name": "Diglett", "category": "Ground"},
+        {"name": "Dugtrio", "category": "Ground"},
+        {"name": "Meowth", "category": "Normal"},
+        {"name": "Persian", "category": "Normal"},
+        {"name": "Psyduck", "category": "Water"},
+        {"name": "Golduck", "category": "Water"},
+        {"name": "Mankey", "category": "Fighting"},
+        {"name": "Primeape", "category": "Fighting"},
+        {"name": "Growlithe", "category": "Fire"},
+        {"name": "Arcanine", "category": "Fire"},
+        {"name": "Poliwag", "category": "Water"},
+        {"name": "Poliwhirl", "category": "Water"},
+        {"name": "Poliwrath", "category": "Water,Fighting"},
+        {"name": "Abra", "category": "Psychic"},
+        {"name": "Kadabra", "category": "Psychic"},
+        {"name": "Alakazam", "category": "Psychic"},
+        {"name": "Machop", "category": "Fighting"},
+        {"name": "Machoke", "category": "Fighting"},
+        {"name": "Machamp", "category": "Fighting"},
+        {"name": "Bellsprout", "category": "Grass,Poison"},
+        {"name": "Weepinbell", "category": "Grass,Poison"},
+        {"name": "Victreebel", "category": "Grass,Poison"},
+        {"name": "Tentacool", "category": "Water,Poison"},
+        {"name": "Tentacruel", "category": "Water,Poison"},
+        {"name": "Geodude", "category": "Rock,Ground"},
+        {"name": "Graveler", "category": "Rock,Ground"},
+        {"name": "Golem", "category": "Rock,Ground"},
+        {"name": "Ponyta", "category": "Fire"},
+        {"name": "Rapidash", "category": "Fire"},
+        {"name": "Slowpoke", "category": "Water,Psychic"},
+        {"name": "Slowbro", "category": "Water,Psychic"},
+        {"name": "Magnemite", "category": "Electric,Steel"},
+        {"name": "Magneton", "category": "Electric,Steel"},
+        {"name": "Farfetchd", "category": "Normal,Fairy"},
+        {"name": "Doduo", "category": "Normal,Fairy"},
+        {"name": "Dodrio", "category": "Normal,Fairy"},
+        {"name": "Seel", "category": "Water"},
+        {"name": "Dewgong", "category": "Water,Ice"},
+        {"name": "Grimer", "category": "Poison"},
+        {"name": "Muk", "category": "Poison"},
+        {"name": "Shellder", "category": "Water"},
+        {"name": "Cloyster", "category": "Water,Ice"},
+        {"name": "Gastly", "category": "Ghost,Poison"},
+        {"name": "Haunter", "category": "Ghost,Poison"},
+        {"name": "Gengar", "category": "Ghost,Poison"},
+        {"name": "Onix", "category": "Rock,Ground"},
+        {"name": "Drowzee", "category": "Psychic"},
+        {"name": "Hypno", "category": "Psychic"},
+        {"name": "Krabby", "category": "Water"},
+        {"name": "Kingler", "category": "Water"},
+        {"name": "Voltorb", "category": "Electric"},
+        {"name": "Electrode", "category": "Electric"},
+        {"name": "Exeggcute", "category": "Grass,Psychic"},
+        {"name": "Exeggutor", "category": "Grass,Psychic"},
+        {"name": "Cubone", "category": "Ground"},
+        {"name": "Marowak", "category": "Ground"},
+        {"name": "Hitmonlee", "category": "Fighting"},
+        {"name": "Hitmonchan", "category": "Fighting"},
+        {"name": "Lickitung", "category": "Normal"},
+        {"name": "Koffing", "category": "Poison"},
+        {"name": "Weezing", "category": "Poison"},
+        {"name": "Rhyhorn", "category": "Ground,Rock"},
+        {"name": "Rhydon", "category": "Ground,Rock"},
+        {"name": "Chansey", "category": "Normal"},
+        {"name": "Tangela", "category": "Grass"},
+        {"name": "Kangaskhan", "category": "Normal"},
+        {"name": "Horsea", "category": "Water"},
+        {"name": "Seadra", "category": "Water"},
+        {"name": "Goldeen", "category": "Water"},
+        {"name": "Seaking", "category": "Water"},
+        {"name": "Staryu", "category": "Water"},
+        {"name": "Starmie", "category": "Water,Psychic"},
+        {"name": "Mr. Mime", "category": "Psychic,Fairy"},
+        {"name": "Scyther", "category": "Bug,Flying"},
+        {"name": "Jynx", "category": "Ice,Psychic"},
+        {"name": "Electabuzz", "category": "Electric"},
+        {"name": "Magmar", "category": "Fire"},
+        {"name": "Pinsir", "category": "Bug"},
+        {"name": "Tauros", "category": "Normal"},
+        {"name": "Magikarp", "category": "Water"},
+        {"name": "Gyarados", "category": "Water,Flying"},
+        {"name": "Lapras", "category": "Water,Ice"},
+        {"name": "Ditto", "category": "Normal"},
+        {"name": "Eevee", "category": "Normal"},
+        {"name": "Vaporeon", "category": "Water"},
+        {"name": "Jolteon", "category": "Electric"},
+        {"name": "Flareon", "category": "Fire"},
+        {"name": "Porygon", "category": "Normal"},
+        {"name": "Omanyte", "category": "Rock,Water"},
+        {"name": "Omastar", "category": "Rock,Water"},
+        {"name": "Kabuto", "category": "Rock,Water"},
+        {"name": "Kabutops", "category": "Rock,Water"},
+        {"name": "Aerodactyl", "category": "Rock,Flying"},
+        {"name": "Snorlax", "category": "Normal"},
+        {"name": "Articuno", "category": "Ice,Flying"},
+        {"name": "Zapdos", "category": "Electric,Flying"},
+        {"name": "Moltres", "category": "Fire,Flying"},
+        {"name": "Dratini", "category": "Dragon"},
+        {"name": "Dragonair", "category": "Dragon"},
+        {"name": "Dragonite", "category": "Dragon,Flying"},
+        {"name": "Mewtwo", "category": "Psychic"},
+        {"name": "Mew", "category": "Psychic"},
+        {"name": "Chikorita", "category": "Grass"},
+        {"name": "Bayleef", "category": "Grass"},
+        {"name": "Meganium", "category": "Grass"},
+        {"name": "Cyndaquil", "category": "Fire"},
+        {"name": "Quilava", "category": "Fire"},
+        {"name": "Typhlosion", "category": "Fire"},
+        {"name": "Totodile", "category": "Water"},
+        {"name": "Croconaw", "category": "Water"},
+        {"name": "Feraligatr", "category": "Water"},
+        {"name": "Sentret", "category": "Normal"},
+        {"name": "Furret", "category": "Normal"},
+        {"name": "Hoothoot", "category": "Normal,Flying"},
+        {"name": "Noctowl", "category": "Normal,Flying"},
+        {"name": "Ledyba", "category": "Bug,Flying"},
+        {"name": "Ledian", "category": "Bug,Flying"},
+        {"name": "Spinarak", "category": "Bug,Poison"},
+        {"name": "Ariados", "category": "Bug,Poison"},
+        {"name": "Crobat", "category": "Poison,Flying"},
+        {"name": "Chinchou", "category": "Water,Electric"},
+        {"name": "Lanturn", "category": "Water,Electric"},
+        {"name": "Pichu", "category": "Electric"},
+        {"name": "Cleffa", "category": "Fairy"},
+        {"name": "Igglybuff", "category": "Normal,Fairy"},
+        {"name": "Togepi", "category": "Fairy"},
+        {"name": "Togetic", "category": "Fairy,Flying"},
+        {"name": "Natu", "category": "Psychic,Flying"},
+        {"name": "Xatu", "category": "Psychic,Flying"},
+        {"name": "Mareep", "category": "Electric"},
+        {"name": "Flaaffy", "category": "Electric"},
+        {"name": "Ampharos", "category": "Electric"},
+        {"name": "Bellossom", "category": "Grass"},
+        {"name": "Marill", "category": "Water,Fairy"},
+        {"name": "Azumarill", "category": "Water,Fairy"},
+        {"name": "Sudowoodo", "category": "Rock"},
+        {"name": "Politoed", "category": "Water"},
+        {"name": "Hoppip", "category": "Grass,Flying"},
+        {"name": "Skiploom", "category": "Grass,Flying"},
+        {"name": "Jumpluff", "category": "Grass,Flying"},
+        {"name": "Aipom", "category": "Normal"},
+        {"name": "Sunkern", "category": "Grass"},
+        {"name": "Sunflora", "category": "Grass"},
+        {"name": "Yanma", "category": "Bug,Flying"},
+        {"name": "Wooper", "category": "Water,Ground"},
+        {"name": "Quagsire", "category": "Water,Ground"},
+        {"name": "Espeon", "category": "Psychic"},
+        {"name": "Umbreon", "category": "Dark"},
+        {"name": "Murkrow", "category": "Dark,Flying"},
+        {"name": "Slowking", "category": "Water,Psychic"},
+        {"name": "Misdreavus", "category": "Ghost"},
+        {"name": "Unown", "category": "Ghost"},
+        {"name": "Wobbuffet", "category": "Psychic"},
+        {"name": "Girafarig", "category": "Psychic"},
+        {"name": "Pineco", "category": "Bug"},
+        {"name": "Forretress", "category": "Bug,Steel"},
+        {"name": "Dunsparce", "category": "Normal"},
+        {"name": "Gligar", "category": "Ground,Flying"},
+        {"name": "Steelix", "category": "Steel,Ground"},
+        {"name": "Snubbull", "category": "Fairy"},
+        {"name": "Granbull", "category": "Fairy"},
+        {"name": "Qwilfish", "category": "Water,Poison"},
+        {"name": "Scizor", "category": "Bug,Steel"},
+        {"name": "Shuckle", "category": "Bug,Rock"},
+        {"name": "Heracross", "category": "Bug,Fighting"},
+        {"name": "Sneasel", "category": "Dark,Ice"},
+        {"name": "Teddiursa", "category": "Normal"},
+        {"name": "Ursaring", "category": "Normal"},
+        {"name": "Slugma", "category": "Fire"},
+        {"name": "Magcargo", "category": "Fire,Rock"},
+        {"name": "Swinub", "category": "Ice,Ground"},
+        {"name": "Piloswine", "category": "Ice,Ground"},
+        {"name": "Corsola", "category": "Water,Rock"},
+        {"name": "Remoraid", "category": "Water"},
+        {"name": "Octillery", "category": "Water"},
+        {"name": "Delibird", "category": "Ice,Flying"},
+        {"name": "Mantine", "category": "Water,Flying"},
+        {"name": "Skarmory", "category": "Steel,Flying"},
+        {"name": "Houndour", "category": "Dark,Fire"},
+        {"name": "Houndoom", "category": "Dark,Fire"},
+        {"name": "Kingdra", "category": "Water,Dragon"},
+        {"name": "Phanpy", "category": "Ground"},
+        {"name": "Donphan", "category": "Ground"},
+        {"name": "Porygon2", "category": "Normal"},
+        {"name": "Stantler", "category": "Normal"},
+        {"name": "Smeargle", "category": "Normal"},
+        {"name": "Tyrogue", "category": "Fighting"},
+        {"name": "Hitmontop", "category": "Fighting"},
+        {"name": "Smoochum", "category": "Ice,Psychic"},
+        {"name": "Elekid", "category": "Electric"},
+        {"name": "Magby", "category": "Fire"},
+        {"name": "Miltank", "category": "Normal"},
+        {"name": "Blissey", "category": "Normal"},
+        {"name": "Raikou", "category": "Electric"},
+        {"name": "Entei", "category": "Fire"},
+        {"name": "Suicune", "category": "Water"},
+        {"name": "Larvitar", "category": "Rock,Ground"},
+        {"name": "Pupitar", "category": "Rock,Ground"},
+        {"name": "Tyranitar", "category": "Rock,Dark"},
+        {"name": "Lugia", "category": "Psychic,Flying"},
+        {"name": "Ho-Oh", "category": "Fire,Flying"},
+        {"name": "Celebi", "category": "Psychic,Grass"},
+        {"name": "Treecko", "category": "Grass"},
+        {"name": "Grovyle", "category": "Grass"},
+        {"name": "Sceptile", "category": "Grass"},
+        {"name": "Torchic", "category": "Fire"},
+        {"name": "Combusken", "category": "Fire,Fighting"},
+        {"name": "Blaziken", "category": "Fire,Fighting"},
+        {"name": "Mudkip", "category": "Water"},
+        {"name": "Marshtomp", "category": "Water,Ground"},
+        {"name": "Swampert", "category": "Water,Ground"},
+        {"name": "Poochyena", "category": "Dark"},
+        {"name": "Mightyena", "category": "Dark"},
+        {"name": "Zigzagoon", "category": "Normal"},
+        {"name": "Linoone", "category": "Normal"},
+        {"name": "Wurmple", "category": "Bug"},
+        {"name": "Silcoon", "category": "Bug"},
+        {"name": "Beautifly", "category": "Bug,Flying"},
+        {"name": "Cascoon", "category": "Bug"},
+        {"name": "Dustox", "category": "Bug,Poison"},
+        {"name": "Lotad", "category": "Water,Grass"},
+        {"name": "Lombre", "category": "Water,Grass"},
+        {"name": "Ludicolo", "category": "Water,Grass"},
+        {"name": "Seedot", "category": "Grass"},
+        {"name": "Nuzleaf", "category": "Grass"},
+        {"name": "Shiftry", "category": "Grass,Dark"},
+        {"name": "Taillow", "category": "Normal,Flying"},
+        {"name": "Swellow", "category": "Normal,Flying"},
+        {"name": "Wingull", "category": "Water,Flying"},
+        {"name": "Pelipper", "category": "Water,Flying"},
+        {"name": "Ralts", "category": "Psychic,Fairy"},
+        {"name": "Kirlia", "category": "Psychic,Fairy"},
+        {"name": "Gardevoir", "category": "Psychic,Fairy"},
+        {"name": "Surskit", "category": "Bug,Water"},
+        {"name": "Masquerain", "category": "Bug,Flying"},
+        {"name": "Shroomish", "category": "Grass,Fighting"},
+        {"name": "Breloom", "category": "Grass,Fighting"},
+        {"name": "Slakoth", "category": "Normal"},
+        {"name": "Vigoroth", "category": "Normal"},
+        {"name": "Slaking", "category": "Normal"},
+        {"name": "Nincada", "category": "Bug,Ground"},
+        {"name": "Ninjask", "category": "Bug,Flying"},
+        {"name": "Shedinja", "category": "Bug,Ghost"},
+        {"name": "Whismur", "category": "Normal"},
+        {"name": "Loudred", "category": "Normal"},
+        {"name": "Exploud", "category": "Normal"},
+        {"name": "Makuhita", "category": "Fighting"},
+        {"name": "Hariyama", "category": "Fighting"},
+        {"name": "Azurill", "category": "Normal,Fairy"},
+        {"name": "Nosepass", "category": "Rock"},
+        {"name": "Skitty", "category": "Normal"},
+        {"name": "Delcatty", "category": "Normal"},
+        {"name": "Sableye", "category": "Dark,Ghost"},
+        {"name": "Mawile", "category": "Steel,Fairy"},
+        {"name": "Aron", "category": "Steel,Rock"},
+        {"name": "Lairon", "category": "Steel,Rock"},
+        {"name": "Aggron", "category": "Steel,Rock"},
+        {"name": "Meditite", "category": "Fighting,Psychic"},
+        {"name": "Medicham", "category": "Fighting,Psychic"},
+        {"name": "Electrike", "category": "Electric"},
+        {"name": "Manectric", "category": "Electric"},
+        {"name": "Plusle", "category": "Electric"},
+        {"name": "Minun", "category": "Electric"},
+        {"name": "Volbeat", "category": "Bug"},
+        {"name": "Illumise", "category": "Bug"},
+        {"name": "Roselia", "category": "Grass,Poison"},
+        {"name": "Gulpin", "category": "Poison"},
+        {"name": "Swalot", "category": "Poison"},
+        {"name": "Carvanha", "category": "Water,Dark"},
+        {"name": "Sharpedo", "category": "Water,Dark"},
+        {"name": "Wailmer", "category": "Water"},
+        {"name": "Wailord", "category": "Water"},
+        {"name": "Numel", "category": "Fire,Ground"},
+        {"name": "Camerupt", "category": "Fire,Ground"},
+        {"name": "Torkoal", "category": "Fire"},
+        {"name": "Spoink", "category": "Psychic"},
+        {"name": "Grumpig", "category": "Psychic"},
+        {"name": "Spinda", "category": "Normal"},
+        {"name": "Trapinch", "category": "Ground"},
+        {"name": "Vibrava", "category": "Ground,Dragon"},
+        {"name": "Flygon", "category": "Ground,Dragon"},
+        {"name": "Cacnea", "category": "Grass"},
+        {"name": "Cacturne", "category": "Grass,Dark"},
+        {"name": "Swablu", "category": "Noraml,Flying"},
+        {"name": "Altaria", "category": "Normal,Dragon"},
+        {"name": "Zangoose", "category": "Normal"},
+        {"name": "Seviper", "category": "Poison"},
+        {"name": "Lunatone", "category": "Rock,Psychic"},
+        {"name": "Solrock", "category": "Rock,Psychic"},
+        {"name": "Barboach", "category": "Water,Ground"},
+        {"name": "Whiscash", "category": "Water,Ground"},
+        {"name": "Corphish", "category": "Water"},
+        {"name": "Crawdaunt", "category": "Water,Dark"},
+        {"name": "Baltoy", "category": "Ground,Psychic"},
+        {"name": "Claydol", "category": "Ground,Psychic"},
+        {"name": "Lileep", "category": "Rock,Grass"},
+        {"name": "Cradily", "category": "Rock,Grass"},
+        {"name": "Anorith", "category": "Rock,Bug"},
+        {"name": "Armaldo", "category": "Rock,Bug"},
+        {"name": "Feebas", "category": "Water"},
+        {"name": "Milotic", "category": "Water"},
+        {"name": "Castform", "category": "Normal"},
+        {"name": "Kecleon", "category": "Normal"},
+        {"name": "Shuppet", "category": "Ghost"},
+        {"name": "Banette", "category": "Ghost"},
+        {"name": "Duskull", "category": "Ghost"},
+        {"name": "Dusclops", "category": "Ghost"},
+        {"name": "Tropius", "category": "Grass,Flying"},
+        {"name": "Chimecho", "category": "Psychic"},
+        {"name": "Absol", "category": "Dark"},
+        {"name": "Wynaut", "category": "Psychic"},
+        {"name": "Snorunt", "category": "Ice"},
+        {"name": "Glalie", "category": "Ice"},
+        {"name": "Spheal", "category": "Ice,Water"},
+        {"name": "Sealeo", "category": "Ice,Water"},
+        {"name": "Walrein", "category": "Ice,Water"},
+        {"name": "Clamperl", "category": "Water"},
+        {"name": "Huntail", "category": "Water"},
+        {"name": "Gorebyss", "category": "Water"},
+        {"name": "Relicanth", "category": "Water,Rock"},
+        {"name": "Luvdisc", "category": "Water"},
+        {"name": "Bagon", "category": "Dragon"},
+        {"name": "Shelgon", "category": "Dragon"},
+        {"name": "Salamence", "category": "Dragon,Flying"},
+        {"name": "Beldum", "category": "Steel,Psychic"},
+        {"name": "Metang", "category": "Steel,Psychic"},
+        {"name": "Metagross", "category": "Steel,Psychic"},
+        {"name": "Regirock", "category": "Rock"},
+        {"name": "Regice", "category": "Ice"},
+        {"name": "Registeel", "category": "Steel"},
+        {"name": "Latias", "category": "Psychic,Flying"},
+        {"name": "Latios", "category": "Psychic,Flying"},
+        {"name": "Kyogre", "category": "Water"},
+        {"name": "Groudon", "category": "Ground"},
+        {"name": "Rayquaza", "category": "Dragon,Flying"},
+        {"name": "Jirachi", "category": "Steel,Psychic"},
+        {"name": "Deoxys", "category": "Psychic"},
+        {"name": "Turtwig", "category": "Grass"},
+        {"name": "Grotle", "category": "Grass"},
+        {"name": "Torterra", "category": "Grass,Ground"},
+        {"name": "Chimchar", "category": "Fire"},
+        {"name": "Monferno", "category": "Fire,Fighting"},
+        {"name": "Infernape", "category": "Fire,Fighting"},
+        {"name": "Piplup", "category": "Water"},
+        {"name": "Prinplup", "category": "Water"},
+        {"name": "Empoleon", "category": "Water,Steel"},
+        {"name": "Starly", "category": "Normal,Flying"},
+        {"name": "Staravia", "category": "Normal,Flying"},
+        {"name": "Staraptor", "category": "Normal,Flying"},
+        {"name": "Bidoof", "category": "Normal"},
+        {"name": "Bibarel", "category": "Normal,Water"},
+        {"name": "Kricketot", "category": "Bug"},
+        {"name": "Kricketune", "category": "Bug"},
+        {"name": "Shinx", "category": "Electric"},
+        {"name": "Luxio", "category": "Electric"},
+        {"name": "Luxray", "category": "Electric"},
+        {"name": "Budew", "category": "Grass,Poison"},
+        {"name": "Roserade", "category": "Grass,Poison"},
+        {"name": "Cranidos", "category": "Rock"},
+        {"name": "Rampardos", "category": "Rock"},
+        {"name": "Shieldon", "category": "Rock,Steel"},
+        {"name": "Bastiodon", "category": "Rock,Steel"},
+        {"name": "Burmy", "category": "Bug"},
+        {"name": "Wormadam", "category": "Bug,Grass"},
+        {"name": "Mothim", "category": "Bug,Flying"},
+        {"name": "Combee", "category": "Bug,Flying"},
+        {"name": "Vespiquen", "category": "Bug,Flying"},
+        {"name": "Pachirisu", "category": "Electric"},
+        {"name": "Buizel", "category": "Water"},
+        {"name": "Floatzel", "category": "Water"},
+        {"name": "Cherubi", "category": "Grass"},
+        {"name": "Cherrim", "category": "Grass"},
+        {"name": "Shellos", "category": "Water"},
+        {"name": "Gastrodon", "category": "Water,Ground"},
+        {"name": "Ambipom", "category": "Normal"},
+        {"name": "Drifloon", "category": "Ghost,Flying"},
+        {"name": "Drifblim", "category": "Ghost,Flying"},
+        {"name": "Buneary", "category": "Normal"},
+        {"name": "Lopunny", "category": "Normal"},
+        {"name": "Mismagius", "category": "Ghost"},
+        {"name": "Honchkrow", "category": "Ghost,Flying"},
+        {"name": "Glameow", "category": "Normal"},
+        {"name": "Purugly", "category": "Normal"},
+        {"name": "Chingling", "category": "Psychic"},
+        {"name": "Stunky", "category": "Poison,Dark"},
+        {"name": "Skuntank", "category": "Poison,Dark"},
+        {"name": "Bronzor", "category": "Steel,Psychic"},
+        {"name": "Bronzong", "category": "Steel,Psychic"},
+        {"name": "Bonsly", "category": "Rock"},
+        {"name": "Mime Jr.", "category": "Psychic,Fairy"},
+        {"name": "Happiny", "category": "Normal"},
+        {"name": "Chatot", "category": "Normal,Flying"},
+        {"name": "Spiritomb", "category": "Dark,Ghost"},
+        {"name": "Gible", "category": "Dragon,Ground"},
+        {"name": "Gabite", "category": "Dragon,Ground"},
+        {"name": "Garchomp", "category": "Dragon,Ground"},
+        {"name": "Munchlax", "category": "Normal"},
+        {"name": "Riolu", "category": "Fighting"},
+        {"name": "Lucario", "category": "Fighting,Steel"},
+        {"name": "Hippopotas", "category": "Ground"},
+        {"name": "Hippowdon", "category": "Ground"},
+        {"name": "Skorupi", "category": "Poison,Bug"},
+        {"name": "Drapion", "category": "Poison,Dark"},
+        {"name": "Croagunk", "category": "Poison,Fighting"},
+        {"name": "Toxicroak", "category": "Poison,Fighting"},
+        {"name": "Carnivine", "category": "Grass"},
+        {"name": "Finneon", "category": "Water"},
+        {"name": "Lumineon", "category": "Water"},
+        {"name": "Mantyke", "category": "Water,Flying"},
+        {"name": "Snover", "category": "Ice,Grass"},
+        {"name": "Abomasnow", "category": "Ice,Grass"},
+        {"name": "Weavile", "category": "Dark,Ice"},
+        {"name": "Magnezone", "category": "Electric,Steel"},
+        {"name": "Lickilicky", "category": "Normal"},
+        {"name": "Rhyperior", "category": "Rock,Ground"},
+        {"name": "Tangrowth", "category": "Grass"},
+        {"name": "Electivire", "category": "Electric"},
+        {"name": "Magmortar", "category": "Fire"},
+        {"name": "Togekiss", "category": "Flying,Fairy"},
+        {"name": "Yanmega", "category": "Bug,Flying"},
+        {"name": "Leafeon", "category": "Grass"},
+        {"name": "Glaceon", "category": "Ice"},
+        {"name": "Gliscor", "category": "Ground,Flying"},
+        {"name": "Mamoswine", "category": "Ground,Ice"},
+        {"name": "Porygon-Z", "category": "Normal"},
+        {"name": "Gallade", "category": "Psychic,Fighting"},
+        {"name": "Probopass", "category": "Rock,Steel"},
+        {"name": "Dusknoir", "category": "Ghost"},
+        {"name": "Froslass", "category": "Ice,Ghost"},
+        {"name": "Rotom", "category": "Electric,Ghost"},
+        {"name": "Uxie", "category": "Psychic"},
+        {"name": "Mesprit", "category": "Psychic"},
+        {"name": "Azelf", "category": "Psychic"},
+        {"name": "Dialga", "category": "Steel,Dragon"},
+        {"name": "Palkia", "category": "Steel,Water"},
+        {"name": "Heatran", "category": "Fire,Steel"},
+        {"name": "Regigigas", "category": "Normal"},
+        {"name": "Giratina", "category": "Dragon,Ghost"},
+        {"name": "Cresselia", "category": "Psychic"},
+        {"name": "Phione", "category": "Water"},
+        {"name": "Manaphy", "category": "Water"},
+        {"name": "Darkrai", "category": "Dark"},
+        {"name": "Shaymin", "category": "Grass"},
+        {"name": "Arceus", "category": "Normal"},
+        {"name": "Victini", "category": "Fire,Psychic"},
+        {"name": "Snivy", "category": "Grass"},
+        {"name": "Servine", "category": "Grass"},
+        {"name": "Serperior", "category": "Grass"},
+        {"name": "Tepig", "category": "Fire"},
+        {"name": "Pignite", "category": "Fire,Fighting"},
+        {"name": "Emboar", "category": "Fire,Fighting"},
+        {"name": "Oshawott", "category": "Water"},
+        {"name": "Dewott", "category": "Water"},
+        {"name": "Samurott", "category": "Water"},
+        {"name": "Patrat", "category": "Normal"},
+        {"name": "Watchog", "category": "Normal"},
+        {"name": "Lillipup", "category": "Normal"},
+        {"name": "Herdier", "category": "Normal"},
+        {"name": "Stoutland", "category": "Normal"},
+        {"name": "Purrloin", "category": "Dark"},
+        {"name": "Liepard", "category": "Dark"},
+        {"name": "Pansage", "category": "Grass"},
+        {"name": "Simisage", "category": "Grass"},
+        {"name": "Pansear", "category": "Fire"},
+        {"name": "Simisear", "category": "Fire"},
+        {"name": "Panpour", "category": "Water"},
+        {"name": "Simipour", "category": "Water"},
+        {"name": "Munna", "category": "Psychic"},
+        {"name": "Musharna", "category": "Psychic"},
+        {"name": "Pidove", "category": "Normal,Flying"},
+        {"name": "Tranquill", "category": "Normal,Flying"},
+        {"name": "Unfezant", "category": "Normal,Flying"},
+        {"name": "Blitzle", "category": "Electric"},
+        {"name": "Zebstrika", "category": "Electric"},
+        {"name": "Roggenrola", "category": "Rock"},
+        {"name": "Boldore", "category": "Rock"},
+        {"name": "Gigalith", "category": "Rock"},
+        {"name": "Woobat", "category": "Flying,Psychic"},
+        {"name": "Swoobat", "category": "Flying,Psychic"},
+        {"name": "Drilbur", "category": "Ground"},
+        {"name": "Excadrill", "category": "Ground,Steel"},
+        {"name": "Audino", "category": "Normal"},
+        {"name": "Timburr", "category": "Fighting"},
+        {"name": "Gurdurr", "category": "Fighting"},
+        {"name": "Conkeldurr", "category": "Fighting"},
+        {"name": "Tympole", "category": "Water"},
+        {"name": "Palpitoad", "category": "Water,Ground"},
+        {"name": "Seismitoad", "category": "Water,Ground"},
+        {"name": "Throh", "category": "Fighting"},
+        {"name": "Sawk", "category": "Fighting"},
+        {"name": "Sewaddle", "category": "Bug,Grass"},
+        {"name": "Swadloon", "category": "Bug,Grass"},
+        {"name": "Leavanny", "category": "Bug,Grass"},
+        {"name": "Venipede", "category": "Bug,Poison"},
+        {"name": "Whirlipede", "category": "Bug,Poison"},
+        {"name": "Scolipede", "category": "Bug,Poison"},
+        {"name": "Cottonee", "category": "Grass,Fairy"},
+        {"name": "Whimsicott", "category": "Grass,Fairy"},
+        {"name": "Petilil", "category": "Grass"},
+        {"name": "Lilligant", "category": "Grass"},
+        {"name": "Basculin", "category": "Water"},
+        {"name": "Sandile", "category": "Ground,Dark"},
+        {"name": "Krokorok", "category": "Ground,Dark"},
+        {"name": "Krookodile", "category": "Ground,Dark"},
+        {"name": "Darumaka", "category": "Fire"},
+        {"name": "Darmanitan", "category": "Fire"},
+        {"name": "Maractus", "category": "Grass"},
+        {"name": "Dwebble", "category": "Bug,Rock"},
+        {"name": "Crustle", "category": "Bug,Rock"},
+        {"name": "Scraggy", "category": "Dark,Fighting"},
+        {"name": "Scrafty", "category": "Dark,Fighting"},
+        {"name": "Sigilyph", "category": "Psychic,Flying"},
+        {"name": "Yamask", "category": "Ghost"},
+        {"name": "Cofagrigus", "category": "Ghost"},
+        {"name": "Tirtouga", "category": "Water,Rock"},
+        {"name": "Carracosta", "category": "Water,Rock"},
+        {"name": "Archen", "category": "Rock,Flying"},
+        {"name": "Archeops", "category": "Rock,Flying"},
+        {"name": "Trubbish", "category": "Poison"},
+        {"name": "Garbodor", "category": "Poison"},
+        {"name": "Zorua", "category": "Dark"},
+        {"name": "Zoroark", "category": "Dark"},
+        {"name": "Minccino", "category": "Normal"},
+        {"name": "Cinccino", "category": "Noraml"},
+        {"name": "Gothita", "category": "Psychic"},
+        {"name": "Gothorita", "category": "Psychic"},
+        {"name": "Gothitelle", "category": "Psychic"},
+        {"name": "Solosis", "category": "Psychic"},
+        {"name": "Duosion", "category": "Psychic"},
+        {"name": "Reuniclus", "category": "Psychic"},
+        {"name": "Ducklett", "category": "Water,Flying"},
+        {"name": "Swanna", "category": "Water,Flying"},
+        {"name": "Vanillite", "category": "Ice"},
+        {"name": "Vanillish", "category": "Ice"},
+        {"name": "Vanilluxe", "category": "Ice"},
+        {"name": "Deerling", "category": "Normal,Grass"},
+        {"name": "Sawsbuck", "category": "Normal,Grass"},
+        {"name": "Emolga", "category": "Electric,Flying"},
+        {"name": "Karrablast", "category": "Bug"},
+        {"name": "Escavalier", "category": "Bug,Steel"},
+        {"name": "Foongus", "category": "Grass,Poison"},
+        {"name": "Amoonguss", "category": "Grass,Poison"},
+        {"name": "Frillish", "category": "Water,Ghost"},
+        {"name": "Jellicent", "category": "Water,Ghost"},
+        {"name": "Alomomola", "category": "Water"},
+        {"name": "Joltik", "category": "Bug,Electric"},
+        {"name": "Galvantula", "category": "Bug,Electric"},
+        {"name": "Ferroseed", "category": "Grass,Steel"},
+        {"name": "Ferrothorn", "category": "Grass,Steel"},
+        {"name": "Klink", "category": "Steel"},
+        {"name": "Klang", "category": "Steel"},
+        {"name": "Klinklang", "category": "Steel"},
+        {"name": "Tynamo", "category": "Electric"},
+        {"name": "Eelektrik", "category": "Electric"},
+        {"name": "Eelektross", "category": "Electric"},
+        {"name": "Elgyem", "category": "Psychic"},
+        {"name": "Beheeyem", "category": "Psychic"},
+        {"name": "Litwick", "category": "Fire,Ghost"},
+        {"name": "Lampent", "category": "Fire,Ghost"},
+        {"name": "Chandelure", "category": "Fire,Ghost"},
+        {"name": "Axew", "category": "Dragon"},
+        {"name": "Fraxure", "category": "Dragon"},
+        {"name": "Haxorus", "category": "Dragon"},
+        {"name": "Cubchoo", "category": "Ice"},
+        {"name": "Beartic", "category": "Ice"},
+        {"name": "Cryogonal", "category": "Ice"},
+        {"name": "Shelmet", "category": "Bug"},
+        {"name": "Accelgor", "category": "Bug"},
+        {"name": "Stunfisk", "category": "Ground,Electric"},
+        {"name": "Mienfoo", "category": "Fighting"},
+        {"name": "Mienshao", "category": "Fighting"},
+        {"name": "Druddigon", "category": "Dragon"},
+        {"name": "Golett", "category": "Ghost,Ground"},
+        {"name": "Golurk", "category": "Ghost,Ground"},
+        {"name": "Pawniard", "category": "Dark,Steel"},
+        {"name": "Bisharp", "category": "Dark,Steel"},
+        {"name": "Bouffalant", "category": "Normal"},
+        {"name": "Rufflet", "category": "Normal,Flying"},
+        {"name": "Braviary", "category": "Normal,Flying"},
+        {"name": "Vullaby", "category": "Dark,Flying"},
+        {"name": "Mandibuzz", "category": "Dark,Flying"},
+        {"name": "Heatmor", "category": "Fire"},
+        {"name": "Durant", "category": "Bug,Steel"},
+        {"name": "Deino", "category": "Dark,Dragon"},
+        {"name": "Zweilous", "category": "Dark,Dragon"},
+        {"name": "Hydreigon", "category": "Dark,Dragon"},
+        {"name": "Larvesta", "category": "Bug,Fire"},
+        {"name": "Volcarona", "category": "Bug,Fire"},
+        {"name": "Cobalion", "category": "Steel,Fighting"},
+        {"name": "Terrakion", "category": "Rock,Fighting"},
+        {"name": "Virizion", "category": "Grass,Fighting"},
+        {"name": "Tornadus", "category": "Flying"},
+        {"name": "Thundurus", "category": "Flying,Electric"},
+        {"name": "Reshiram", "category": "Dragon,Fire"},
+        {"name": "Zekrom", "category": "Dragon,Electric"},
+        {"name": "Landorus", "category": "Ground,Flying"},
+        {"name": "Kyurem", "category": "Dragon,Ice"},
+        {"name": "Keldeo", "category": "Water,Fighting"},
+        {"name": "Meloetta", "category": "Normal,Psychic"},
+        {"name": "Genesect", "category": "Steel,Bug"},
+        {"name": "Chespin", "category": "Grass"},
+        {"name": "Quilladin", "category": "Grass"},
+        {"name": "Chesnaught", "category": "Grass,Fighting"},
+        {"name": "Fennekin", "category": "Fire"},
+        {"name": "Braixen", "category": "Fire"},
+        {"name": "Delphox", "category": "Fire,Psychic"},
+        {"name": "Froakie", "category": "Water"},
+        {"name": "Frogadier", "category": "Water"},
+        {"name": "Greninja", "category": "Water,Dark"},
+        {"name": "Bunnelby", "category": "Normal"},
+        {"name": "Diggersby", "category": "Normal,Ground"},
+        {"name": "Fletchling", "category": "Normal,Flying"},
+        {"name": "Fletchinder", "category": "Fire,Flying"},
+        {"name": "Talonflame", "category": "Fire,Flying"},
+        {"name": "Scatterbug", "category": "Bug"},
+        {"name": "Spewpa", "category": "Bug"},
+        {"name": "Vivillon", "category": "Bug,Flying"},
+        {"name": "Litleo", "category": "Fire,Normal"},
+        {"name": "Pyroar", "category": "Fire,Normal"},
+        {"name": "Flabebe", "category": "Fairy"},
+        {"name": "Floette", "category": "Fairy"},
+        {"name": "Florges", "category": "Fairy"},
+        {"name": "Skiddo", "category": "Grass"},
+        {"name": "Gogoat", "category": "Grass"},
+        {"name": "Pancham", "category": "Fighting"},
+        {"name": "Pangoro", "category": "Fighting,Dark"},
+        {"name": "Furfrou", "category": "Normal"},
+        {"name": "Espurr", "category": "Psychic"},
+        {"name": "Meowstic", "category": "Psychic"},
+        {"name": "Honedge", "category": "Ghost,Steel"},
+        {"name": "Doublade", "category": "Ghost,Steel"},
+        {"name": "Aegislash", "category": "Ghost,Steel"},
+        {"name": "Spritzee", "category": "Fairy"},
+        {"name": "Aromatisse", "category": "Fairy"},
+        {"name": "Swirlix", "category": "Fairy"},
+        {"name": "Slurpuff", "category": "Fairy"},
+        {"name": "Inkay", "category": "Dark,Psychic"},
+        {"name": "Malamar", "category": "Dark,Psychic"},
+        {"name": "Binacle", "category": "Rock,Water"},
+        {"name": "Barbaracle", "category": "Rock,Water"},
+        {"name": "Skrelp", "category": "Poison,Water"},
+        {"name": "Dragalge", "category": "Poison,Dragon"},
+        {"name": "Clauncher", "category": "Water"},
+        {"name": "Clawitzer", "category": "Water"},
+        {"name": "Helioptile", "category": "Electric,Normal"},
+        {"name": "Heliolisk", "category": "Electric,Normal"},
+        {"name": "Tyrunt", "category": "Rock,Dragon"},
+        {"name": "Tyrantrum", "category": "Rock,Dragon"},
+        {"name": "Amaura", "category": "Rock,Ice"},
+        {"name": "Aurorus", "category": "Rock,Ice"},
+        {"name": "Sylveon", "category": "Fairy"},
+        {"name": "Hawlucha", "category": "Flying,Fighting"},
+        {"name": "Dedenne", "category": "Electric,Fairy"},
+        {"name": "Carbink", "category": "Rock,Fairy"},
+        {"name": "Goomy", "category": "Dragon"},
+        {"name": "Sliggoo", "category": "Dragon"},
+        {"name": "Goodra", "category": "Dragon"},
+        {"name": "Klefki", "category": "Steel,Fairy"},
+        {"name": "Phantump", "category": "Grass,Ghost"},
+        {"name": "Trevenant", "category": "Grass,Ghost"},
+        {"name": "Pumpkaboo", "category": "Grass,Ghost"},
+        {"name": "Gourgeist", "category": "Grass,Ghost"},
+        {"name": "Bergmite", "category": "Ice"},
+        {"name": "Avalugg", "category": "Ice"},
+        {"name": "Noibat", "category": "Dragon,Flying"},
+        {"name": "Noivern", "category": "Dragon,Flying"},
+        {"name": "Xerneas", "category": "Fairy"},
+        {"name": "Yveltal", "category": "Flying,Dark"},
+        {"name": "Zygarde", "category": "Dragon,Ground"},
+        {"name": "Diancie", "category": "Rock,Flying"},
+        {"name": "Hoopa", "category": "Psychic,Ghost"},
+        {"name": "Volcanion", "category": "Fire,Water"},
+        {"name": "Rowlet", "category": "Grass,Flying"},
+        {"name": "Dartrix", "category": "Grass,Flying"},
+        {"name": "Decidueye", "category": "Grass,Ghost"},
+        {"name": "Litten", "category": "Fire"},
+        {"name": "Torracat", "category": "Fire"},
+        {"name": "Incineroar", "category": "Fire,Dark"},
+        {"name": "Popplio", "category": "Water"},
+        {"name": "Brionne", "category": "Water"},
+        {"name": "Primarina", "category": "Water,Fairy"},
+        {"name": "Pikipek", "category": "Normal,Flying"},
+        {"name": "Trumbeak", "category": "Normal,Flying"},
+        {"name": "Toucannon", "category": "Normal,Flying"},
+        {"name": "Yungoos", "category": "Normal"},
+        {"name": "Gumshoos", "category": "Normal"},
+        {"name": "Grubbin", "category": "Bug"},
+        {"name": "Charjabug", "category": "Bug,Electric"},
+        {"name": "Vikavolt", "category": "Bug,Electric"},
+        {"name": "Crabrawler", "category": "Fighting"},
+        {"name": "Crabominable", "category": "Fighting,Ice"},
+        {"name": "Oricorio", "category": "Flying,Fire,Electric,Psychic,Ghost"},
+        {"name": "Cutiefly", "category": "Bug,Fairy"},
+        {"name": "Ribombee", "category": "Bug,Fairy"},
+        {"name": "Rockruff", "category": "Rock"},
+        {"name": "Lycanroc", "category": "Rock"},
+        {"name": "Wishiwashi", "category": "Water"},
+        {"name": "Mareanie", "category": "Water,Poison"},
+        {"name": "Toxapex", "category": "Water,Poison"},
+        {"name": "Mudbray", "category": "Ground"},
+        {"name": "Mudsdale", "category": "Ground"},
+        {"name": "Dewpider", "category": "Water,Bug"},
+        {"name": "Araquanid", "category": "Water,Bug"},
+        {"name": "Fomantis", "category": "Grass"},
+        {"name": "Lurantis", "category": "Grass"},
+        {"name": "Morelull", "category": "Grass,Fairy"},
+        {"name": "Shiinotic", "category": "Grass,Fairy"},
+        {"name": "Salandit", "category": "Poison,Fire"},
+        {"name": "Salazzle", "category": "Poison,Fire"},
+        {"name": "Stufful", "category": "Normal,Fighting"},
+        {"name": "Bewear", "category": "Normal,Fighting"},
+        {"name": "Bounsweet", "category": "Grass"},
+        {"name": "Steenee", "category": "Grass"},
+        {"name": "Tsareena", "category": "Grass"},
+        {"name": "Comfey", "category": "Fairy"},
+        {"name": "Oranguru", "category": "Normal,Psychic"},
+        {"name": "Passimian", "category": "Fighting"},
+        {"name": "Wimpod", "category": "Bug,Water"},
+        {"name": "Golisopod", "category": "Bug,Water"},
+        {"name": "Sandygast", "category": "Ghost,Ground"},
+        {"name": "Palossand", "category": "Ghost,Ground"},
+        {"name": "Pyukumuku", "category": "Water"},
+        {"name": "Type Null", "category": "Normal"},
+        {"name": "Silvally", "category": "Normal"},
+        {"name": "Minior", "category": "Rock,Flying"},
+        {"name": "Komala", "category": "Normal"},
+        {"name": "Turtonator", "category": "Fire,Dragon"},
+        {"name": "Togedemaru", "category": "Electric,Steel"},
+        {"name": "Mimikyu", "category": "Ghost,Fairy"},
+        {"name": "Bruxish", "category": "Water,Psychic"},
+        {"name": "Drampa", "category": "Normal,Dragon"},
+        {"name": "Dhelmise", "category": "Ghost,Grass"},
+        {"name": "Jangmo-O", "category": "Dragon"},
+        {"name": "Hakamo-O", "category": "Dragon,Fighting"},
+        {"name": "Kommo-O", "category": "Dragon,Fighting"},
+        {"name": "Tapu Koko", "category": "Electric,Fairy"},
+        {"name": "Tapu Lele", "category": "Psychic,Fairy"},
+        {"name": "Tapu Bulu", "category": "Grass,Fairy"},
+        {"name": "Tapu Fini", "category": "Water,Fairy"},
+        {"name": "Cosmog", "category": "Psychic"},
+        {"name": "Cosmoem", "category": "Psychic"},
+        {"name": "Solgaleo", "category": "Psychic,Steel"},
+        {"name": "Lunala", "category": "Psychic,Ghost"},
+        {"name": "Nihilego", "category": "Rock,Poison"},
+        {"name": "Buzzwole", "category": "Bug,Fighting"},
+        {"name": "Pheromosa", "category": "Bug,Fighting"},
+        {"name": "Xurkitree", "category": "Electric"},
+        {"name": "Celesteela", "category": "Steel,Flying"},
+        {"name": "Kartana", "category": "Grass,Steel"},
+        {"name": "Guzzlord", "category": "Dark,Dragon"},
+        {"name": "Necrozma", "category": "Psychic"},
+        {"name": "Magearna", "category": "Steel,Fairy"},
+        {"name": "Marshadow", "category": "Fighting,Ghost"},
+        {"name": "Poipole", "category": "Poison"},
+        {"name": "Naganadel", "category": "Poison,Dragon"},
+        {"name": "Stakataka", "category": "Rock,Steel"},
+        {"name": "Blacephalon", "category": "Fire,Ghost"},
+        {"name": "Zeraora", "category": "Electric"},
+        {"name": "Meltan", "category": "Steel"},
+        {"name": "Melmetal", "category": "Steel"},
+        {"name": "Grookey", "category": "Grass"},
+        {"name": "Thwackey", "category": "Grass"},
+        {"name": "Rillaboom", "category": "Grass"},
+        {"name": "Scorbunny", "category": "Fire"},
+        {"name": "Raboot", "category": "Fire"},
+        {"name": "Cinderace", "category": "Fire"},
+        {"name": "Sobble", "category": "Water"},
+        {"name": "Drizzile", "category": "Water"},
+        {"name": "Inteleon", "category": "Water"},
+        {"name": "Skwovet", "category": "Normal"},
+        {"name": "Greedent", "category": "Normal"},
+        {"name": "Rookidee", "category": "Flying"},
+        {"name": "Corvisquire", "category": "Flying"},
+        {"name": "Corviknight", "category": "Flying,Steel"},
+        {"name": "Blipbug", "category": "Bug"},
+        {"name": "Dottler", "category": "Bug,Psychic"},
+        {"name": "Orbeetle", "category": "Bug,Psychic"},
+        {"name": "Nickit", "category": "Dark"},
+        {"name": "Thievul", "category": "Dark"},
+        {"name": "Gossifleur", "category": "Grass"},
+        {"name": "Eldegoss", "category": "Grass"},
+        {"name": "Wooloo", "category": "Normal"},
+        {"name": "Dubwool", "category": "Normal"},
+        {"name": "Chewtle", "category": "Water"},
+        {"name": "Drednaw", "category": "Water,Rock"},
+        {"name": "Yamper", "category": "Electric"},
+        {"name": "Boltund", "category": "Electric"},
+        {"name": "Rolycoly", "category": "Rock"},
+        {"name": "Carkol", "category": "Rock,Fire"},
+        {"name": "Coalossal", "category": "Rock,Fire"},
+        {"name": "Applin", "category": "Grass,Dragon"},
+        {"name": "Flapple", "category": "Grass,Dragon"},
+        {"name": "Appletun", "category": "Grass,Dragon"},
+        {"name": "Silicobra", "category": "Ground"},
+        {"name": "Sandaconda", "category": "Ground"},
+        {"name": "Cramorant", "category": "Flying,Water"},
+        {"name": "Arrokuda", "category": "Water"},
+        {"name": "Barraskewda", "category": "Water"},
+        {"name": "Toxel", "category": "Electric,Poison"},
+        {"name": "Toxtricity", "category": "Electric,Poison"},
+        {"name": "Sizzlipede", "category": "Fire,Bug"},
+        {"name": "Centiskorch", "category": "Fire,Bug"},
+        {"name": "Clobbopus", "category": "Fighting"},
+        {"name": "Grapploct", "category": "Fighting"},
+        {"name": "Sinistea", "category": "Ghost"},
+        {"name": "Polteageist", "category": "Ghost"},
+        {"name": "Hatenna", "category": "Psychic"},
+        {"name": "Hattrem", "category": "Psychic"},
+        {"name": "Hatterene", "category": "Psychic,Fairy"},
+        {"name": "Impidimp", "category": "Dark,Fairy"},
+        {"name": "Morgrem", "category": "Dark,Fairy"},
+        {"name": "Grimmsnarl", "category": "Dark,Fairy"},
+        {"name": "Obstagoon", "category": "Dark,Normal"},
+        {"name": "Perrserker", "category": "Steel"},
+        {"name": "Cursola", "category": "Ghost"},
+        {"name": "Sirfetchd", "category": "Fighting"},
+        {"name": "Mr. Rime", "category": "Ice,Psychic"},
+        {"name": "Runerigus", "category": "Ground,Ghost"},
+        {"name": "Milcery", "category": "Fairy"},
+        {"name": "Alcremie", "category": "Fairy"},
+        {"name": "Falinks", "category": "Fighting"},
+        {"name": "Pincurchin", "category": "Electric"},
+        {"name": "Snom", "category": "Ice,Bug"},
+        {"name": "Frosmoth", "category": "Ice,Bug"},
+        {"name": "Stonjourner", "category": "Rock"},
+        {"name": "Eiscue", "category": "Ice"},
+        {"name": "Indeedee", "category": "Psychic"},
+        {"name": "Morpeko", "category": "Electric,Dark"},
+        {"name": "Cufant", "category": "Steel"},
+        {"name": "Copperajah", "category": "Steel"},
+        {"name": "Dracozolt", "category": "Dragon,Electric"},
+        {"name": "Arctozolt", "category": "Ice,Electric"},
+        {"name": "Dracovish", "category": "Water,Dragon"},
+        {"name": "Arctovish", "category": "Water,Ice"},
+        {"name": "Duraludon", "category": "Dragon,Steel"},
+        {"name": "Dreepy", "category": "Dragon,Ghost"},
+        {"name": "Drakloak", "category": "Dragon,Ghos"},
+        {"name": "Dragapult", "category": "Dragon,Ghos"},
+        {"name": "Zacian", "category": "Steel,Fairy"},
+        {"name": "Zamazenta", "category": "Steel,Fighting"},
+        {"name": "Eternatus", "category": "Poison,Dragon"},
+        {"name": "Kubfu", "category": "Fighting"},
+        {"name": "Urshifu", "category": "Fighting,Dark,Water"},
+        {"name": "Zarude", "category": "Dark,Grass"},
+        {"name": "Regieleki", "category": "Electric"},
+        {"name": "Regidrago", "category": "Dragon"},
+        {"name": "Glastrier", "category": "Ice"},
+        {"name": "Spectrier", "category": "Dragon"},
+        {"name": "Calyrex", "category": "Grass,Psychic"},
+        {"name": "Wyrdeer", "category": "Normal,Psychic"},
+        {"name": "Basculegion", "category": "Water,Ghost"},
+        {"name": "Kleavor", "category": "Bug,Rock"},
+        {"name": "Overqwil", "category": "Dark,Poison"},
+        {"name": "Ursaluna", "category": "Normal,Ground"},
+        {"name": "Sneasler", "category": "Fighting,Poison"},
+        {"name": "Enamorus", "category": "Flying,Fairy"}
     ]
 }
