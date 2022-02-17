@@ -10,5 +10,4 @@ import SwiftUI
 enum AppStorageKeys: String {
     case ColorTheme = "colorTheme"
     case GoHome = "goHome"
-    case HasLoaded = "hasLoaded"
 }

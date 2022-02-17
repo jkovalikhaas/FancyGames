@@ -34,11 +34,11 @@
         <relationship name="words" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="WordSave" inverseName="list" inverseEntity="WordSave"/>
     </entity>
     <entity name="WordSearchStats" representedClassName="WordSearchStats" syncable="YES">
-        <attribute name="bestTimes" optional="YES" attributeType="Transformable" customClassName="[Double]"/>
-        <attribute name="lowestMoves" optional="YES" attributeType="Transformable" customClassName="[Int]"/>
-        <attribute name="totalMoves" optional="YES" attributeType="Transformable" customClassName="[Int]"/>
-        <attribute name="totals" optional="YES" attributeType="Transformable" customClassName="[Int]"/>
-        <attribute name="totalTimes" optional="YES" attributeType="Transformable" customClassName="[Double]"/>
+        <attribute name="bestTimes" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="[Double]"/>
+        <attribute name="lowestMoves" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="[Int]"/>
+        <attribute name="totalMoves" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="[Int]"/>
+        <attribute name="totals" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="[Int]"/>
+        <attribute name="totalTimes" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="[Double]"/>
     </entity>
     <elements>
         <element name="LetterSave" positionX="-196.66015625" positionY="255.19140625" width="128" height="104"/>

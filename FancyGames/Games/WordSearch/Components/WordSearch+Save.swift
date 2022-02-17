@@ -10,8 +10,17 @@ import CoreData
 
 extension WordSearch {
     
-    func updateWordsFound() {
-
+    func updateWordsFound(foundWord: Word) {
+        let catalog = WordCatalog(context: managedObject)
+        if let temp = wordCatalog.filter({ $0.name == foundWord.name }).first {
+            catalog.name = temp.unwrappedName
+            catalog.base = temp.unwrappedBase
+            catalog.type = temp.unwrappedType
+            catalog.category = temp.unwrappedCategory
+            catalog.length = temp.length
+            catalog.found = temp.found + 1
+            managedObject.delete(temp)
+        }
     }
     
     func setStats() {

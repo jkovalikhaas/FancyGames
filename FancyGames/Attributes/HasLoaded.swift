@@ -14,7 +14,7 @@ class HasLoaded: ObservableObject {
         }
     }
     
-    @Published var currentValue: Bool = false
+    @Published var currentValue: Bool = true
     
     func updateTheme() {
         currentValue = hasLoaded

@@ -262,6 +262,9 @@
         {"name": "Bandicoot", "category": "Mammal,Rodent"},
         {"name": "Bobcat", "category": "Mammal,Big Cat"},
         {"name": "Caiman", "category": "Reptile"},
-        {"name": "Caracal", "category": "Mammal,Big Cat"}
+        {"name": "Caracal", "category": "Mammal,Big Cat"},
+        {"name": "Bullfrog", "category": "Amphibian"},
+        {"name": "Caecilian", "category": "Amphibian"},
+        {"name": "Mudpuppy", "category": "Amphibian"}
     ]
 }

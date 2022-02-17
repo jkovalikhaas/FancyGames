@@ -52,7 +52,7 @@ struct WordSearch: View {
             }
             letters.toggleFound(list: selected)
             wordController.used[foundWord.index].found = true
-            updateWordsFound()
+            updateWordsFound(foundWord: foundWord)
             if wordController.allFound() {
                 timer.pause()
                 showPopup = true
