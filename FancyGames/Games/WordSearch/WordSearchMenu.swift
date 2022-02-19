@@ -73,7 +73,7 @@ struct WordSearchSlider: View {
     @Binding var size: Double
     
     let min = 8.0
-    let max = 16.0
+    let max = 14.0
     
     var body: some View {
         HStack {

@@ -19,13 +19,15 @@ struct HomePage: View {
     
     @EnvironmentObject var colorSource: ColorSource
     @EnvironmentObject var goHome: GoHome
+    @EnvironmentObject var hasLoaded: HasLoaded
     
     var body: some View {
         NavigationView {
             MainMenu()
                 .onAppear {
-                    if !goHome.currentValue {
+                    if !hasLoaded.currentValue {
                         loadWordCatalog()
+                        hasLoaded.hasLoaded = true
                     }
                     goHome.goHome = false
                 }

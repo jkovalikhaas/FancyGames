@@ -10,7 +10,7 @@ import SwiftUI
 enum MenuName: String {
     // Main
     case Games = "Games"
-    case Profile = "Profile"
+    case Achievements = "Achievements"
     case Settings = "Settings"
     // Games
     case Resume = "Resume"
@@ -32,7 +32,7 @@ struct MainMenu: View {
     var title: String = Globals.title
     var menu: [MenuItem] = [
         MenuItem(name: MenuName.Games.rawValue, view: AnyView(GameMenu())),
-        MenuItem(name: MenuName.Profile.rawValue, view: AnyView(Test(text: MenuName.Profile.rawValue))),
+        MenuItem(name: MenuName.Achievements.rawValue, view: AnyView(AchievementContainer())),
         MenuItem(name: MenuName.Settings.rawValue, view: AnyView(SettingsContainer()))
     ]
     

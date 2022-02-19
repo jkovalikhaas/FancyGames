@@ -12,6 +12,7 @@ extension WordSearch {
     
     func updateWordsFound(foundWord: Word) {
         let catalog = WordCatalog(context: managedObject)
+
         if let temp = wordCatalog.filter({ $0.name == foundWord.name }).first {
             catalog.name = temp.unwrappedName
             catalog.base = temp.unwrappedBase
@@ -21,6 +22,8 @@ extension WordSearch {
             catalog.found = temp.found + 1
             managedObject.delete(temp)
         }
+        
+        managedObject.trySave()
     }
     
     func setStats() {

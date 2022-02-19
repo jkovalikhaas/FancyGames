@@ -40,9 +40,6 @@ class TimerController: ObservableObject {
     }
     
     func getTime() -> String {
-        let minutes = Int(counter) / 60 % 60
-        let seconds = Int(counter) % 60
-        let mili = Int(counter * 10) - Int(counter) * 10
-        return String(format: "%02i:%02i.%01i", minutes, seconds, mili)
+        return counter.time()
     }
 }

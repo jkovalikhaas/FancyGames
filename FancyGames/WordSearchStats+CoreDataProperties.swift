@@ -44,6 +44,13 @@ extension WordSearchStats {
 
 extension WordSearchStats {
     
+    func getTotal() -> Int {
+        if var array = self.totals {
+            return array.combine()
+        }
+        return 0
+    }
+    
     func updateTotals(save: WordSearchStats?, index: Int) {
         var array = Array(repeating: 0, count: 5)
         if let temp = save {

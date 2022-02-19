@@ -7,6 +7,20 @@
 
 import SwiftUI
 
+extension Double {
+    func round(_ places: Int) -> Double {
+        let divisor = pow(10.0, Double(places))
+        return (self * divisor).rounded() / divisor
+    }
+    
+    func time() -> String {
+        let minutes = Int(self) / 60 % 60
+        let seconds = Int(self) % 60
+        let mili = Int(self * 10) - Int(self) * 10
+        return String(format: "%02i:%02i.%01i", minutes, seconds, mili)
+    }
+}
+
 extension Color {
     init(hex: Int, opacity: Double = 1.0) {
         let red = Double((hex & 0xff0000) >> 16) / 255.0
@@ -26,3 +40,20 @@ extension Array {
         self.push(elem)
     }
 }
+
+extension Array where Element == Int {
+    mutating func combine() -> Int {
+        return self.reduce(0, { x, y in
+            x + y
+        })
+    }
+}
+
+extension Array where Element == Double {
+    mutating func combine() -> Double {
+        return self.reduce(0, { x, y in
+            x + y
+        })
+    }
+}
+

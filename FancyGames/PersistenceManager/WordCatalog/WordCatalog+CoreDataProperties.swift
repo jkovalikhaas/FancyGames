@@ -8,6 +8,7 @@
 
 import Foundation
 import CoreData
+import SwiftUI
 
 
 extension WordCatalog {
@@ -45,6 +46,38 @@ extension WordCatalog {
     
     public var unwrappedLength: Int {
         Int(length)
+    }
+}
+
+extension FetchedResults where Element == WordCatalog {
+    func generateWords() -> [Word] {
+        return self.map { word in
+            return word.toWord()
+        }
+    }
+    
+    func uniqueFound() -> Int {
+        return self.filter({ $0.found > 0 }).count
+    }
+    
+    func totalFound() -> Int {
+        var counter = 0
+        self.forEach {
+            counter += Int($0.found)
+        }
+        return counter
+    }
+    
+    func printFound() {
+        print(self.filter({ $0.found > 0 }).map({$0.name!}))
+    }
+}
+
+extension WordCatalog {
+    func toWord() -> Word {
+        let cats = self.unwrappedCategory.components(separatedBy: ",")
+        return Word(name: self.unwrappedName, base: self.unwrappedBase, type: self.unwrappedType,
+                          category: cats, length: self.unwrappedLength, totalFound: self.unwrappedFound)
     }
 }
 

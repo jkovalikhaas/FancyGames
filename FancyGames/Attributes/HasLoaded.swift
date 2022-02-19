@@ -2,21 +2,25 @@
 //  HasLoaded.swift
 //  FancyGames
 //
-//  Created by Joe Kovalk-Haas on 2/12/22.
+//  Created by Joe Kovalk-Haas on 2/17/22.
 //
 
 import SwiftUI
 
 class HasLoaded: ObservableObject {
-    @AppStorage(AppStorageKeys.HasLoaded.rawValue) var hasLoaded: Bool = false {
+    @AppStorage(AppStorageKeys.GoHome.rawValue) var hasLoaded: Bool = false {
         didSet {
-            updateTheme()
+            updateValue()
         }
     }
     
-    @Published var currentValue: Bool = true
+    init() {
+        currentValue = false
+    }
     
-    func updateTheme() {
+    @Published var currentValue: Bool = false
+    
+    func updateValue() {
         currentValue = hasLoaded
     }
 }

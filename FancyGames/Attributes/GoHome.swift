@@ -10,17 +10,17 @@ import SwiftUI
 class GoHome: ObservableObject {
     @AppStorage(AppStorageKeys.GoHome.rawValue) var goHome: Bool = false {
         didSet {
-            updateTheme()
+            updateValue()
         }
     }
     
     init() {
-        updateTheme()
+        updateValue()
     }
     
     @Published var currentValue: Bool = false
     
-    func updateTheme() {
+    func updateValue() {
         currentValue = goHome
     }
 }

@@ -30,7 +30,7 @@ struct GameMenu: View {
             if goHome.currentValue {
                 self.presentationMode.wrappedValue.dismiss()
             }
-            words = generateWords()
+            words = wordCatalog.generateWords()
             menu = []
             createMenu()
             addResume()
@@ -66,17 +66,5 @@ struct GameMenu: View {
         } else {
             menu.removeAll(where: { $0.name == MenuName.Resume.rawValue })
         }
-    }
-    
-    func generateWords() -> [Word] {
-        var array: [Word] = []
-
-        wordCatalog.forEach { word in
-            let cats = word.unwrappedCategory.components(separatedBy: ",")
-            array.append(Word(name: word.unwrappedName, base: word.unwrappedBase, type: word.unwrappedType,
-                              category: cats, length: word.unwrappedLength, totalFound: word.unwrappedFound))
-        }
-        
-        return array
     }
 }
