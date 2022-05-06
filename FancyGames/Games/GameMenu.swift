@@ -40,7 +40,7 @@ struct GameMenu: View {
     func createMenu() {
         let wordController = WordController(words: words)
         
-        menu.push(MenuItem(name: MenuName.TilePuzzle.rawValue, view: AnyView(Test(text: MenuName.TilePuzzle.rawValue))))
+        menu.push(MenuItem(name: MenuName.TilePuzzle.rawValue, view: AnyView(TilePuzzle())))
         menu.push(MenuItem(name: MenuName.WordSearch.rawValue, view: AnyView(WordSearchMenu(wordController: wordController))))
     }
     
@@ -61,7 +61,7 @@ struct GameMenu: View {
             let wordController = WordController(size: Int(save.size), category: save.category!, subcategory: save.subcategory!,
                                                 used: used, grid: grid, words: words)
             let newItem = MenuItem(name: MenuName.Resume.rawValue, view:
-                                    AnyView(  WordSearch(wordController: wordController, size: Double(save.size), moves: Int(save.moves), oldTime: save.time, letterSave: save.letterArray)))
+                                    AnyView(WordSearch(wordController: wordController, size: Double(save.size), moves: Int(save.moves), oldTime: save.time, letterSave: save.letterArray)))
             menu.insert(newItem, at: 0)
         } else {
             menu.removeAll(where: { $0.name == MenuName.Resume.rawValue })
