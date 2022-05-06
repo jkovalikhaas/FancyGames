@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VariablesViewState
+   version = "1.0">
+   <ContextStates>
+      <ContextState
+         contextName = "closure #2 in WordSearchInitializer.body.getter:WordSearchInitializer.swift">
+         <PersistentStrings>
+            <PersistentString
+               value = "(FancyGames.WordSearchSave)self.wordsearchSave">
+            </PersistentString>
+            <PersistentString
+               value = "(FancyGames.WordSearchSave!)save">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "GameMenu.addResume():GameMenu.swift">
+         <PersistentStrings>
+            <PersistentString
+               value = "(WordSearchSave)save">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "mach_msg_trap:(null)">
+      </ContextState>
+   </ContextStates>
+</VariablesViewState>
