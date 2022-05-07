@@ -8,6 +8,10 @@
 import SwiftUI
 
 extension Double {
+    func toInt() -> Int {
+        return Int(self.rounded(.down))
+    }
+    
     func round(_ places: Int) -> Double {
         let divisor = pow(10.0, Double(places))
         return (self * divisor).rounded() / divisor
@@ -27,6 +31,12 @@ extension Color {
         let green = Double((hex & 0xff00) >> 8) / 255.0
         let blue = Double((hex & 0xff) >> 0) / 255.0
         self.init(.sRGB, red: red, green: green, blue: blue, opacity: opacity)
+    }
+}
+
+extension CGFloat {
+    func toInt() -> Int {
+        return Int(self.rounded(.down))
     }
 }
 

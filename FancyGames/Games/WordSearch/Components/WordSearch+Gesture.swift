@@ -14,16 +14,16 @@ extension WordSearch {
                 // Start timer
                 timer.start()
                 
-                let startX = Int((value.startLocation.x / cellSize).rounded(.down))
-                let startY = Int((value.startLocation.y / cellSize).rounded(.down))
+                let startX = (value.startLocation.x / cellSize).toInt()
+                let startY = (value.startLocation.y / cellSize).toInt()
                 let startIndex = startX + startY * Int(size)
                 // Return if either starting coordinate is out of bounds
                 if startX < 0 || startX > Int(size) - 1 || startY < 0 || startY > Int(size) - 1 {
                     return
                 }
                 
-                let currentX = Int((value.location.x / cellSize).rounded(.down))
-                let currentY = Int((value.location.y / cellSize).rounded(.down))
+                let currentX = (value.location.x / cellSize).toInt()
+                let currentY = (value.location.y / cellSize).toInt()
                 // return if any click values are out of bounds
                 if currentX < 0 || currentX > Int(size) - 1 || currentY < 0 || currentY > Int(size) - 1 {
                     return

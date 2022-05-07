@@ -57,7 +57,7 @@ struct TilePuzzleMenu: View {
         for i in (0...Globals.images - 1) {
             let name = "\(category.replacingOccurrences(of: " ", with: ""))\(i)"
             if let temp = UIImage(named: name) {
-                list.append(ImageOption(image: Image(uiImage: temp), name: name))
+                list.append(ImageOption(image: Image(uiImage: temp), name: name, selected: i == 0 ? true : false))
             }
         }
         images = list
