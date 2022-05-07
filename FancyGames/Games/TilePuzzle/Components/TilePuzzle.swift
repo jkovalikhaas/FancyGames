@@ -25,7 +25,7 @@ struct TilePuzzle: View {
     @State var cellSize: CGFloat = 30.0
     @State var length = 9
     @State var board: [Tile] = []
-    @State var image = "0"
+    @State var image = "Pets0"
     
     var oldTime: Double = -1.0
 

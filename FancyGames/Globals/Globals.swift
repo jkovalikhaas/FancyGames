@@ -14,6 +14,7 @@ import SwiftUI
 struct Globals {
     static let title = "Fancy Games"
     static let caps = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
+    static let images = 243
     
     // Static Variables
     static let screenWidth = UIScreen.main.bounds.size.width

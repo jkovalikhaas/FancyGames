@@ -24,7 +24,7 @@ struct WordSearchMenu: View {
                 Text("Size: \(Int(size))")
                     .font(.body)
                     .foregroundColor(colorSource.selectedTheme.primary)
-                WordSearchSlider(size: $size)
+                SizeSlider(size: $size)
                 Text("Category: \(category)")
                     .font(.body)
                     .foregroundColor(colorSource.selectedTheme.primary)
@@ -65,25 +65,5 @@ struct WordSearchMenu: View {
         let newWordController = wordController
         newWordController.setUp(size: Int(size), category: category, subcategory: subcategory)
         return newWordController
-    }
-}
-
-struct WordSearchSlider: View {
-    @EnvironmentObject var colorSource: ColorSource
-    @Binding var size: Double
-    
-    let min = 8.0
-    let max = 14.0
-    
-    var body: some View {
-        HStack {
-            Text(String(Int(min)))
-                .foregroundColor(colorSource.selectedTheme.primary)
-            Slider(value: $size, in: min...max, step: 2)
-                .accentColor(colorSource.selectedTheme.primary)
-            Text(String(Int(max)))
-                .foregroundColor(colorSource.selectedTheme.primary)
-        }
-        .padding(.horizontal)
     }
 }

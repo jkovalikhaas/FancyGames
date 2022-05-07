@@ -19,3 +19,22 @@ enum JSONFiles: String, CaseIterable {
     case LeagueChamps = "League Champs"
     case Pokemon = "Pokemon"
 }
+
+enum AssetFolders: String, CaseIterable {
+    case Pets = "Pets"
+    case Farm = "Farm"
+    case Hooved = "Hooved"
+    case SmallMammals = "Small Mammals"
+    case LargeMammals = "Large Mammals"
+    case BigCats = "Big Cats"
+    case Carnivores = "Carnivores"
+    case Primates = "Primates"
+    case SmallBirds = "Small Birds"
+    case LargeBirds = "Large Birds"
+    case Amphibian = "Amphibian"
+    case SmallReptiles = "Small Reptiles"
+    case LargeReptiles = "Large Reptiles"
+    case Fish = "Fish"
+    case Marine = "Marine"
+    case Bugs = "Bugs"
+}

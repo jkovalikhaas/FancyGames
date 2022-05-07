@@ -40,7 +40,7 @@ struct GameMenu: View {
     func createMenu() {
         let wordController = WordController(words: words)
         
-        menu.push(MenuItem(name: MenuName.TilePuzzle.rawValue, view: AnyView(TilePuzzle())))
+        menu.push(MenuItem(name: MenuName.TilePuzzle.rawValue, view: AnyView(TilePuzzleMenu())))
         menu.push(MenuItem(name: MenuName.WordSearch.rawValue, view: AnyView(WordSearchMenu(wordController: wordController))))
     }
     
