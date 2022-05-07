@@ -31,6 +31,12 @@ struct ImageOption: View, Identifiable {
     }
 }
 
+extension Array where Element == ImageOption {
+    func selected() -> ImageOption {
+        return self.filter({$0.selected}).first!
+    }
+}
+
 struct TilePuzzleMenu: View {
     var title = "Tile Puzzle Menu"
     
@@ -54,10 +60,15 @@ struct TilePuzzleMenu: View {
     
     func createImages() {
         var list: [ImageOption] = []
-        for i in (0...Globals.images - 1) {
+        var first = true
+        for i in (0..<Globals.images) {
             let name = "\(category.replacingOccurrences(of: " ", with: ""))\(i)"
             if let temp = UIImage(named: name) {
-                list.append(ImageOption(image: Image(uiImage: temp), name: name, selected: i == 0 ? true : false))
+                if first {
+                    self.selected = name
+                    first = false
+                }
+                list.append(ImageOption(image: Image(uiImage: temp), name: name, selected: selected == name ? true : false))
             }
         }
         images = list
@@ -66,11 +77,13 @@ struct TilePuzzleMenu: View {
     var body: some View {
         VStack {
             Spacer()
-            VStack(alignment: .leading) {
-                Text("Size: \(Int(size))")
-                    .font(.body)
-                    .foregroundColor(colorSource.selectedTheme.primary)
-                SizeSlider(size: $size, min: 3.0, max: 6.0, step: 1)
+            VStack {
+                HStack {
+                    Text("Size: \(Int(size))")
+                        .font(.body)
+                        .foregroundColor(colorSource.selectedTheme.primary)
+                    SizeSlider(size: $size, min: 3.0, max: 6.0, step: 1)
+                }
                 Text("Category: \(category)")
                     .font(.body)
                     .foregroundColor(colorSource.selectedTheme.primary)
@@ -96,13 +109,12 @@ struct TilePuzzleMenu: View {
                             }
                     }
                 }
-                .aspectRatio(1.0, contentMode: .fit)
-                .frame(width: nil)
             }
+            .frame(width: nil, height: Globals.screenHeight / 3, alignment: .center)
+            Spacer()
             NavigationLink("Play", destination: TilePuzzle(size: size, image: selected))
                 .foregroundColor(colorSource.selectedTheme.primary)
                 .modifier(BaseModifier(size: .small))
-            Spacer()
         }
         .onAppear {
             DispatchQueue.main.async {

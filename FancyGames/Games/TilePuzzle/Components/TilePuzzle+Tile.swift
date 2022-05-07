@@ -19,6 +19,11 @@ struct Tile: View, Identifiable {
     var index: Int
     var cellSize: CGFloat
     var blank: Bool = false
+    var checked: Bool = false
+    
+    func isCorrect(_ val: Int) -> Bool {
+        val == self.index
+    }
     
     var body: some View {
         image
@@ -28,7 +33,22 @@ struct Tile: View, Identifiable {
                 RoundedRectangle(cornerRadius: 2)
                     .stroke(colorSource.selectedTheme.primary, lineWidth: 1)
             )
-            .opacity(blank ? 0 : 1)
+            .opacity(blank || checked ? 0 : 1)
+    }
+}
+
+extension Array where Element == Tile {
+    func checked() -> [Tile] {
+        var temp = self
+        for i in (0..<self.count) {
+            let tempImage = self[i].image
+            let tempIndex = self[i].index
+            let cellSize = self[i].cellSize
+            if !self[i].isCorrect(i) {
+                temp[i] = Tile(image: tempImage, index: tempIndex, cellSize: cellSize, checked: true)
+            }
+        }
+        return temp
     }
 }
 

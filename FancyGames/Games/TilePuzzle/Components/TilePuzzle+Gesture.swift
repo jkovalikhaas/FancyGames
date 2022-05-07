@@ -7,13 +7,14 @@
 
 import SwiftUI
 
-extension TilePuzzle {
+extension TilePuzzle {    
     var tileDrag: some Gesture {
         DragGesture(coordinateSpace: .named(coordSpace))
             .onEnded { value in
                 if complete {
                     return
                 }
+                timer.start()
                 
                 let startX = value.startLocation.x / cellSize
                 let startY = value.startLocation.y / cellSize
@@ -29,7 +30,7 @@ extension TilePuzzle {
                 // slope from start to current
                 let slope: CGFloat = abs(CGFloat(currentY.toInt() - startY.toInt()) / CGFloat(currentX.toInt() - startX.toInt()))
 
-                if slope == .infinity {
+                if slope > 1 {
                     // vertical line
                     if currentY < startY {
                         // up
@@ -46,7 +47,7 @@ extension TilePuzzle {
                             }
                         }
                     }
-                } else if slope == 0 {
+                } else if slope < 1 {
                     // horizontal line
                     if currentX > startX {
                         // right
@@ -65,8 +66,10 @@ extension TilePuzzle {
                     }
                 }
                 
+                moves += 1
                 if board.map({$0.index}) == Array(0...length) {
                     complete = true
+                    timer.pause()
                 }
             }
     }

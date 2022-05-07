@@ -16,44 +16,90 @@ struct TilePuzzle: View {
     @Environment(\.managedObjectContext) internal var managedObject
     
     @ObservedObject var timer = TimerController()
+    @GestureState var isPressing = false
     
     @State var showPopup: Bool = false
     @State var complete: Bool = false
+    @State var showing: Bool = false
+    @State var checking: Bool = false
+    
     @State var size: Double = 3.0
-    @State var moves: Int = 0
     @State var cells = [GridItem]()
     @State var cellSize: CGFloat = 30.0
     @State var length = 9
+    
     @State var board: [Tile] = []
     @State var image = "Pets0"
     
+    @State var moves: Int = 0
+    
     var oldTime: Double = -1.0
-
+    let boardSize = Globals.screenWidth * 0.9
+    
     func reset() {
         
     }
     
     var body: some View {
         ZStack {
-            Spacer()
-            ZStack {
-                LazyVGrid(columns: cells, spacing: 0) {
-                    ForEach(board, id: \.id) { tile in
-                        tile
-                    }
+            VStack {
+                Spacer()
+                HStack {
+                    Text("Moves: \(moves)")
+                        .foregroundColor(colorSource.selectedTheme.primary)
+                    Spacer()
+                    Text("Timer: \(timer.getTime())")
+                        .foregroundColor(colorSource.selectedTheme.primary)
                 }
-                .aspectRatio(1.0, contentMode: .fit)
-                .frame(width: nil)
+                .padding(.horizontal)
+                Spacer()
+                ZStack {
+                    LazyVGrid(columns: cells, spacing: 0) {
+                        ForEach(checking ? board.checked() : board, id: \.id) { tile in
+                            tile
+                        }
+                    }
+//                    .aspectRatio(1.0, contentMode: .fit)
+//                    .frame(width: nil)
+                    .opacity(complete || showing ? 0 : 1)
+                    .coordinateSpace(name: coordSpace)
+                    .gesture(tileDrag)
+                    Image(image)
+                        .resizable()
+                        .frame(width: boardSize, height: boardSize, alignment: .center)
+                        .overlay(
+                            RoundedRectangle(cornerRadius: 2)
+                                .stroke(colorSource.selectedTheme.primary, lineWidth: 1)
+                        )
+                        .opacity(complete || showing ? 1 : 0)
+                }
+                .padding(.horizontal)
+                Spacer()
+                HStack {
+                    Text("Check")
+                        .foregroundColor(colorSource.selectedTheme.primary)
+                        .modifier(BaseModifier(size: .small))
+                        .onTapGesture {
+                            if showing {
+                                return
+                            }
+                            self.checking.toggle()
+                        }
+                    Spacer()
+                    Text("Show")
+                        .foregroundColor(colorSource.selectedTheme.primary)
+                        .modifier(BaseModifier(size: .small))
+                        .onTapGesture {
+                            if checking {
+                                return
+                            }
+                            self.showing.toggle()
+                        }
+                }
                 .opacity(complete ? 0 : 1)
-                .coordinateSpace(name: coordSpace)
-                .gesture(tileDrag)
-                Image(image)
-                    .resizable()
-                    .frame(width: Globals.screenWidth * 0.8, height: Globals.screenWidth * 0.8, alignment: .center)
-                    .opacity(complete ? 1 : 0)
+                .padding(.horizontal)
+                Spacer()
             }
-                .modifier(Centered())
-            Spacer()
         }
         .onAppear {
             DispatchQueue.main.async {
@@ -61,7 +107,7 @@ struct TilePuzzle: View {
                     timer.setTime(time: oldTime)
                 }
                 cells = Array(repeating: .init(.flexible()), count: Int(size))
-                cellSize = (Globals.screenWidth * 0.8) / CGFloat(size)
+                cellSize = boardSize / CGFloat(size)
                 length = Int(size * size) - 1
                 board = createTiles()
                 shuffleBoard()
