@@ -40,6 +40,14 @@ struct TilePuzzle: View {
         
     }
     
+    func checkComplete() {
+        if board.map({$0.index}) == Array(0...length) {
+            showPopup = true
+            complete = true
+            timer.pause()
+        }
+    }
+    
     var body: some View {
         ZStack {
             VStack {
@@ -59,8 +67,8 @@ struct TilePuzzle: View {
                             tile
                         }
                     }
-//                    .aspectRatio(1.0, contentMode: .fit)
-//                    .frame(width: nil)
+                    .aspectRatio(1.0, contentMode: .fit)
+                    .frame(width: nil)
                     .opacity(complete || showing ? 0 : 1)
                     .coordinateSpace(name: coordSpace)
                     .gesture(tileDrag)
@@ -73,7 +81,7 @@ struct TilePuzzle: View {
                         )
                         .opacity(complete || showing ? 1 : 0)
                 }
-                .padding(.horizontal)
+                .modifier(Centered())
                 Spacer()
                 HStack {
                     Text("Check")
@@ -111,6 +119,13 @@ struct TilePuzzle: View {
                 length = Int(size * size) - 1
                 board = createTiles()
                 shuffleBoard()
+            }
+        }
+        .onChange(of: showPopup) { _ in
+            if !showPopup {
+                complete = false
+            } else {
+
             }
         }
         .modifier(GameView(title: "Tile", reset: reset,

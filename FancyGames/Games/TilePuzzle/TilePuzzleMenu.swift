@@ -84,19 +84,24 @@ struct TilePuzzleMenu: View {
                         .foregroundColor(colorSource.selectedTheme.primary)
                     SizeSlider(size: $size, min: 3.0, max: 6.0, step: 1)
                 }
-                Text("Category: \(category)")
-                    .font(.body)
-                    .foregroundColor(colorSource.selectedTheme.primary)
-                Picker("Category", selection: $category) {
-                    ForEach(categories, id: \.self) { cat in
-                        Text(cat)
-                            .font(.body)
-                            .foregroundColor(colorSource.selectedTheme.primary)
+                HStack {
+                    Text("Category: \(category)")
+                        .font(.body)
+                        .foregroundColor(colorSource.selectedTheme.primary)
+                    Spacer()
+                    Picker("Category", selection: $category) {
+                        ForEach(categories, id: \.self) { cat in
+                            Text(cat)
+                                .font(.body)
+                                .foregroundColor(colorSource.selectedTheme.primary)
+                        }
                     }
-                }
-                .pickerStyle(.wheel)
-                .onChange(of: category) { x in
-                    createImages()
+                    .pickerStyle(.wheel)
+                    .frame(width: Globals.screenWidth * 0.35)
+                    .clipped()
+                    .onChange(of: category) { x in
+                        createImages()
+                    }
                 }
             }
             .padding(.horizontal)

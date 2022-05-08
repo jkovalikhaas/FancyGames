@@ -38,10 +38,9 @@ struct WordSearch: View {
         showPopup = false
         complete = false
         timer.reset()
-        wordController.reset(size: Int(size))
-        cells = Array(repeating: .init(.flexible()), count: Int(size))
-        cellSize = (Globals.screenWidth * 0.8) / CGFloat(size)
-        letters.createList(list: wordController.grid, size: cellSize)
+        moves = 0
+        wordController.reset()
+        letters.reset()
     }
     
     // returns true if Selected "finds" a string

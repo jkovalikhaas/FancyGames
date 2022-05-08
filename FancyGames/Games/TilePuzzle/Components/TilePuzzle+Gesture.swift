@@ -65,12 +65,8 @@ extension TilePuzzle {
                         }
                     }
                 }
-                
                 moves += 1
-                if board.map({$0.index}) == Array(0...length) {
-                    complete = true
-                    timer.pause()
-                }
+                checkComplete()
             }
     }
 }

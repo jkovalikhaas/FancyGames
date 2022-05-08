@@ -98,6 +98,13 @@ class Letters: ObservableObject {
         }
     }
     
+    func reset() {
+        for x in 0..<self.letters.count {
+            let temp = self.letters[x]
+            letters[x] = Letter(color: .Base, letter: temp.letter, size: temp.size, word: temp.word, found: false)
+        }
+    }
+    
     func updateColor(list: [Int], color: ColorType = .Base) {
         for x in 0..<self.letters.count {
             let temp = self.letters[x]
