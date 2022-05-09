@@ -20,7 +20,8 @@ enum JSONFiles: String, CaseIterable {
     case Pokemon = "Pokemon"
 }
 
-enum AssetFolders: String, CaseIterable {
+enum TileCategories: String, CaseIterable {
+    case Random = "Random"
     case Pets = "Pets"
     case Farm = "Farm"
     case Hooved = "Hooved"

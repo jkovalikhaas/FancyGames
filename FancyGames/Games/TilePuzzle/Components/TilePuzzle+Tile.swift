@@ -98,13 +98,13 @@ extension TilePuzzle {
     
     func createTiles() -> [Tile] {
         var array: [Tile] = []
-        
+
         for i in (0...length) {
             let x = i % Int(size)
             let y = i / Int(size)
-            let subSize: CGFloat = UIImage(named: image)!.size.width / size
+            let subSize: CGFloat = image.uiImage.size.width / size
             let crop = CGRect(x: subSize * CGFloat(x), y: subSize * CGFloat(y), width: subSize, height: subSize)
-            let temp = UIImage(named: image)!.cgImage?.cropping(to: crop)
+            let temp = image.uiImage.cgImage?.cropping(to: crop)
             array.append(Tile(image: Image(uiImage: UIImage(cgImage: temp!)),
                                   index: i, cellSize: cellSize, blank: i == length))
         }

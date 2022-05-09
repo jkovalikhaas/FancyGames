@@ -29,7 +29,8 @@ struct TilePuzzle: View {
     @State var length = 9
     
     @State var board: [Tile] = []
-    @State var image = "Pets0"
+    @State var startBoard: [Tile] = []
+    @State var image = ImageOption()
     
     @State var moves: Int = 0
     
@@ -37,7 +38,11 @@ struct TilePuzzle: View {
     let boardSize = Globals.screenWidth * 0.9
     
     func reset() {
-        
+        showPopup = false
+        complete = false
+        timer.reset()
+        moves = 0
+        board = startBoard
     }
     
     func checkComplete() {
@@ -72,7 +77,7 @@ struct TilePuzzle: View {
                     .opacity(complete || showing ? 0 : 1)
                     .coordinateSpace(name: coordSpace)
                     .gesture(tileDrag)
-                    Image(image)
+                    image.image
                         .resizable()
                         .frame(width: boardSize, height: boardSize, alignment: .center)
                         .overlay(
@@ -119,6 +124,7 @@ struct TilePuzzle: View {
                 length = Int(size * size) - 1
                 board = createTiles()
                 shuffleBoard()
+                startBoard = board
             }
         }
         .onChange(of: showPopup) { _ in

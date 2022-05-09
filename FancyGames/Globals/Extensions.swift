@@ -7,6 +7,12 @@
 
 import SwiftUI
 
+extension Int {
+    func random() -> Int {
+        return Int.random(in: 0...self)
+    }
+}
+
 extension Double {
     func toInt() -> Int {
         return Int(self.rounded(.down))
@@ -25,18 +31,18 @@ extension Double {
     }
 }
 
+extension CGFloat {
+    func toInt() -> Int {
+        return Int(self.rounded(.down))
+    }
+}
+
 extension Color {
     init(hex: Int, opacity: Double = 1.0) {
         let red = Double((hex & 0xff0000) >> 16) / 255.0
         let green = Double((hex & 0xff00) >> 8) / 255.0
         let blue = Double((hex & 0xff) >> 0) / 255.0
         self.init(.sRGB, red: red, green: green, blue: blue, opacity: opacity)
-    }
-}
-
-extension CGFloat {
-    func toInt() -> Int {
-        return Int(self.rounded(.down))
     }
 }
 

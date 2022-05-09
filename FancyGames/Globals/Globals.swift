@@ -14,7 +14,7 @@ import SwiftUI
 struct Globals {
     static let title = "Fancy Games"
     static let caps = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
-    static let images = 244
+    static let images = 243
     
     // Static Variables
     static let screenWidth = UIScreen.main.bounds.size.width
@@ -107,5 +107,29 @@ struct Globals {
         }
         
         return dict
+    }
+    
+    //
+    static func getImages(category: String) -> [ImageOption] {
+        var array = [ImageOption]()
+        
+        let fm = FileManager.default
+        let path = Bundle.main.resourcePath!
+        let imagePath = "\(path)/\(category)"
+
+        do {
+            let items = try fm.contentsOfDirectory(atPath: imagePath)
+            
+            for item in items {
+                let url = URL(fileURLWithPath: "\(imagePath)/\(item)")
+                let data = try Data(contentsOf: url)
+                if let image = UIImage(data: data) {
+                    array.append(ImageOption(image: Image(uiImage: image), name: item, uiImage: image))
+                }
+            }
+        } catch {
+            // failed to read directory – bad permissions, perhaps?
+        }
+        return array.sorted(by: {$0.name < $1.name})
     }
 }
