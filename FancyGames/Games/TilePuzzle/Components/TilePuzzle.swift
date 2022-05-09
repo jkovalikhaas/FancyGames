@@ -127,6 +127,7 @@ struct TilePuzzle: View {
                 startBoard = board
             }
         }
+        //test
         .onChange(of: showPopup) { _ in
             if !showPopup {
                 complete = false
