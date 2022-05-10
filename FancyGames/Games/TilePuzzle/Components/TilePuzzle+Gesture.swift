@@ -7,7 +7,7 @@
 
 import SwiftUI
 
-extension TilePuzzle {    
+extension TilePuzzle {
     var tileDrag: some Gesture {
         DragGesture(coordinateSpace: .named(coordSpace))
             .onEnded { value in
@@ -66,6 +66,7 @@ extension TilePuzzle {
                     }
                 }
                 moves += 1
+                save()
                 checkComplete()
             }
     }

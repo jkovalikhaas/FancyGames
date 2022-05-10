@@ -19,22 +19,6 @@
 		D8285909282576280047E56D /* TilePuzzle+Gesture.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8285908282576280047E56D /* TilePuzzle+Gesture.swift */; };
 		D828590B2825C5970047E56D /* SizeSlider.swift in Sources */ = {isa = PBXBuildFile; fileRef = D828590A2825C5970047E56D /* SizeSlider.swift */; };
 		D828590D2825C7050047E56D /* TilePuzzleMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = D828590C2825C7050047E56D /* TilePuzzleMenu.swift */; };
-		D8285922282857AF0047E56D /* Small Birds in Resources */ = {isa = PBXBuildFile; fileRef = D8285912282857AE0047E56D /* Small Birds */; };
-		D8285923282857AF0047E56D /* Small Reptiles in Resources */ = {isa = PBXBuildFile; fileRef = D8285913282857AF0047E56D /* Small Reptiles */; };
-		D8285924282857AF0047E56D /* Big Cats in Resources */ = {isa = PBXBuildFile; fileRef = D8285914282857AF0047E56D /* Big Cats */; };
-		D8285925282857AF0047E56D /* Large Reptiles in Resources */ = {isa = PBXBuildFile; fileRef = D8285915282857AF0047E56D /* Large Reptiles */; };
-		D8285926282857AF0047E56D /* Amphibian in Resources */ = {isa = PBXBuildFile; fileRef = D8285916282857AF0047E56D /* Amphibian */; };
-		D8285927282857AF0047E56D /* Hooved in Resources */ = {isa = PBXBuildFile; fileRef = D8285917282857AF0047E56D /* Hooved */; };
-		D8285928282857AF0047E56D /* Small Mammals in Resources */ = {isa = PBXBuildFile; fileRef = D8285918282857AF0047E56D /* Small Mammals */; };
-		D8285929282857AF0047E56D /* Farm in Resources */ = {isa = PBXBuildFile; fileRef = D8285919282857AF0047E56D /* Farm */; };
-		D828592A282857AF0047E56D /* Marine in Resources */ = {isa = PBXBuildFile; fileRef = D828591A282857AF0047E56D /* Marine */; };
-		D828592B282857AF0047E56D /* Fish in Resources */ = {isa = PBXBuildFile; fileRef = D828591B282857AF0047E56D /* Fish */; };
-		D828592C282857AF0047E56D /* Large Birds in Resources */ = {isa = PBXBuildFile; fileRef = D828591C282857AF0047E56D /* Large Birds */; };
-		D828592D282857AF0047E56D /* Large Mammals in Resources */ = {isa = PBXBuildFile; fileRef = D828591D282857AF0047E56D /* Large Mammals */; };
-		D828592E282857AF0047E56D /* Bugs in Resources */ = {isa = PBXBuildFile; fileRef = D828591E282857AF0047E56D /* Bugs */; };
-		D828592F282857AF0047E56D /* Pets in Resources */ = {isa = PBXBuildFile; fileRef = D828591F282857AF0047E56D /* Pets */; };
-		D8285930282857AF0047E56D /* Primates in Resources */ = {isa = PBXBuildFile; fileRef = D8285920282857AF0047E56D /* Primates */; };
-		D8285931282857AF0047E56D /* Carnivores in Resources */ = {isa = PBXBuildFile; fileRef = D8285921282857AF0047E56D /* Carnivores */; };
 		D835516926FE49DA00894DE1 /* ColorSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = D835516826FE49DA00894DE1 /* ColorSource.swift */; };
 		D8497B1527BF30B9009EF409 /* AchievementContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8497B1427BF30B9009EF409 /* AchievementContainer.swift */; };
 		D8497B1727BF3708009EF409 /* HasLoaded.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8497B1627BF3708009EF409 /* HasLoaded.swift */; };
@@ -76,6 +60,9 @@
 		D8EAFD6326CEB9ED00BC9FCA /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6226CEB9ED00BC9FCA /* Extensions.swift */; };
 		D8EAFD6526D03CD900BC9FCA /* AppStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6426D03CD900BC9FCA /* AppStorage.swift */; };
 		D8EAFD6A26DA9BF400BC9FCA /* WordSearchMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6926DA9BF400BC9FCA /* WordSearchMenu.swift */; };
+		D8F62D5A282A0F8A000147C8 /* TilePuzzle+Save.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F62D59282A0F8A000147C8 /* TilePuzzle+Save.swift */; };
+		D8F62D5D282A105A000147C8 /* TilePuzzleSave+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F62D5B282A105A000147C8 /* TilePuzzleSave+CoreDataClass.swift */; };
+		D8F62D5E282A105A000147C8 /* TilePuzzleSave+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F62D5C282A105A000147C8 /* TilePuzzleSave+CoreDataProperties.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -93,22 +80,6 @@
 		D8285908282576280047E56D /* TilePuzzle+Gesture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzle+Gesture.swift"; sourceTree = "<group>"; };
 		D828590A2825C5970047E56D /* SizeSlider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SizeSlider.swift; sourceTree = "<group>"; };
 		D828590C2825C7050047E56D /* TilePuzzleMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TilePuzzleMenu.swift; sourceTree = "<group>"; };
-		D8285912282857AE0047E56D /* Small Birds */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Small Birds"; path = "../../../../images/used/Small Birds"; sourceTree = "<group>"; };
-		D8285913282857AF0047E56D /* Small Reptiles */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Small Reptiles"; path = "../../../../images/used/Small Reptiles"; sourceTree = "<group>"; };
-		D8285914282857AF0047E56D /* Big Cats */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Big Cats"; path = "../../../../images/used/Big Cats"; sourceTree = "<group>"; };
-		D8285915282857AF0047E56D /* Large Reptiles */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Large Reptiles"; path = "../../../../images/used/Large Reptiles"; sourceTree = "<group>"; };
-		D8285916282857AF0047E56D /* Amphibian */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Amphibian; path = ../../../../images/used/Amphibian; sourceTree = "<group>"; };
-		D8285917282857AF0047E56D /* Hooved */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Hooved; path = ../../../../images/used/Hooved; sourceTree = "<group>"; };
-		D8285918282857AF0047E56D /* Small Mammals */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Small Mammals"; path = "../../../../images/used/Small Mammals"; sourceTree = "<group>"; };
-		D8285919282857AF0047E56D /* Farm */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Farm; path = ../../../../images/used/Farm; sourceTree = "<group>"; };
-		D828591A282857AF0047E56D /* Marine */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Marine; path = ../../../../images/used/Marine; sourceTree = "<group>"; };
-		D828591B282857AF0047E56D /* Fish */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Fish; path = ../../../../images/used/Fish; sourceTree = "<group>"; };
-		D828591C282857AF0047E56D /* Large Birds */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Large Birds"; path = "../../../../images/used/Large Birds"; sourceTree = "<group>"; };
-		D828591D282857AF0047E56D /* Large Mammals */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Large Mammals"; path = "../../../../images/used/Large Mammals"; sourceTree = "<group>"; };
-		D828591E282857AF0047E56D /* Bugs */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Bugs; path = ../../../../images/used/Bugs; sourceTree = "<group>"; };
-		D828591F282857AF0047E56D /* Pets */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Pets; path = ../../../../images/used/Pets; sourceTree = "<group>"; };
-		D8285920282857AF0047E56D /* Primates */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Primates; path = ../../../../images/used/Primates; sourceTree = "<group>"; };
-		D8285921282857AF0047E56D /* Carnivores */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Carnivores; path = ../../../../images/used/Carnivores; sourceTree = "<group>"; };
 		D835516826FE49DA00894DE1 /* ColorSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorSource.swift; sourceTree = "<group>"; };
 		D8497B1427BF30B9009EF409 /* AchievementContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementContainer.swift; sourceTree = "<group>"; };
 		D8497B1627BF3708009EF409 /* HasLoaded.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HasLoaded.swift; sourceTree = "<group>"; };
@@ -150,6 +121,9 @@
 		D8EAFD6226CEB9ED00BC9FCA /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
 		D8EAFD6426D03CD900BC9FCA /* AppStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStorage.swift; sourceTree = "<group>"; };
 		D8EAFD6926DA9BF400BC9FCA /* WordSearchMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchMenu.swift; sourceTree = "<group>"; };
+		D8F62D59282A0F8A000147C8 /* TilePuzzle+Save.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzle+Save.swift"; sourceTree = "<group>"; };
+		D8F62D5B282A105A000147C8 /* TilePuzzleSave+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzleSave+CoreDataClass.swift"; sourceTree = "<group>"; };
+		D8F62D5C282A105A000147C8 /* TilePuzzleSave+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzleSave+CoreDataProperties.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -191,7 +165,6 @@
 				D8B36B17277B980E004CF4D6 /* PersistenceManager */,
 				D8444E9426FE480900FD93A1 /* Attributes */,
 				D812323926C3524D009F1D77 /* JSON */,
-				D828590E282845A90047E56D /* Images */,
 				D81231F926BE14B2009F1D77 /* Assets.xcassets */,
 				D812320326BE14B2009F1D77 /* Info.plist */,
 				D812320026BE14B2009F1D77 /* FancyGames.xcdatamodeld */,
@@ -249,29 +222,6 @@
 				D8B36AC627753BC3004CF4D6 /* Pokemon.json */,
 			);
 			path = JSON;
-			sourceTree = "<group>";
-		};
-		D828590E282845A90047E56D /* Images */ = {
-			isa = PBXGroup;
-			children = (
-				D8285916282857AF0047E56D /* Amphibian */,
-				D8285914282857AF0047E56D /* Big Cats */,
-				D828591E282857AF0047E56D /* Bugs */,
-				D8285921282857AF0047E56D /* Carnivores */,
-				D8285919282857AF0047E56D /* Farm */,
-				D828591B282857AF0047E56D /* Fish */,
-				D8285917282857AF0047E56D /* Hooved */,
-				D828591C282857AF0047E56D /* Large Birds */,
-				D828591D282857AF0047E56D /* Large Mammals */,
-				D8285915282857AF0047E56D /* Large Reptiles */,
-				D828591A282857AF0047E56D /* Marine */,
-				D828591F282857AF0047E56D /* Pets */,
-				D8285920282857AF0047E56D /* Primates */,
-				D8285912282857AE0047E56D /* Small Birds */,
-				D8285918282857AF0047E56D /* Small Mammals */,
-				D8285913282857AF0047E56D /* Small Reptiles */,
-			);
-			path = Images;
 			sourceTree = "<group>";
 		};
 		D8444E9426FE480900FD93A1 /* Attributes */ = {
@@ -349,6 +299,7 @@
 				D8285904282469740047E56D /* TilePuzzle.swift */,
 				D828590628248FA20047E56D /* TilePuzzle+Tile.swift */,
 				D8285908282576280047E56D /* TilePuzzle+Gesture.swift */,
+				D8F62D59282A0F8A000147C8 /* TilePuzzle+Save.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -377,6 +328,7 @@
 		D8B36B17277B980E004CF4D6 /* PersistenceManager */ = {
 			isa = PBXGroup;
 			children = (
+				D8F62D5F282A1060000147C8 /* TilePuzzleManager */,
 				D89F972E27B84A270001DD93 /* WordCatalog */,
 				D8B36B48278A8E02004CF4D6 /* StatManager */,
 				D8B36B2C277E35A3004CF4D6 /* WordSearchManager */,
@@ -440,6 +392,15 @@
 			path = Settings;
 			sourceTree = "<group>";
 		};
+		D8F62D5F282A1060000147C8 /* TilePuzzleManager */ = {
+			isa = PBXGroup;
+			children = (
+				D8F62D5B282A105A000147C8 /* TilePuzzleSave+CoreDataClass.swift */,
+				D8F62D5C282A105A000147C8 /* TilePuzzleSave+CoreDataProperties.swift */,
+			);
+			path = TilePuzzleManager;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -497,28 +458,12 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D828592B282857AF0047E56D /* Fish in Resources */,
-				D8285930282857AF0047E56D /* Primates in Resources */,
-				D8285927282857AF0047E56D /* Hooved in Resources */,
-				D8285922282857AF0047E56D /* Small Birds in Resources */,
-				D828592A282857AF0047E56D /* Marine in Resources */,
-				D8285924282857AF0047E56D /* Big Cats in Resources */,
 				D85A91BE26DDDE9900BBF5B6 /* LeagueChamps.json in Resources */,
-				D8285931282857AF0047E56D /* Carnivores in Resources */,
-				D8285928282857AF0047E56D /* Small Mammals in Resources */,
-				D8285929282857AF0047E56D /* Farm in Resources */,
 				D81231FA26BE14B2009F1D77 /* Assets.xcassets in Resources */,
-				D828592E282857AF0047E56D /* Bugs in Resources */,
 				D8B36AC727753BC3004CF4D6 /* Pokemon.json in Resources */,
-				D8285925282857AF0047E56D /* Large Reptiles in Resources */,
-				D8285926282857AF0047E56D /* Amphibian in Resources */,
-				D8285923282857AF0047E56D /* Small Reptiles in Resources */,
 				D85A91B826DD439D00BBF5B6 /* Food.json in Resources */,
 				D812323726C33DF1009F1D77 /* Animals.json in Resources */,
-				D828592F282857AF0047E56D /* Pets in Resources */,
 				D85A91BA26DD57C200BBF5B6 /* Countries.json in Resources */,
-				D828592C282857AF0047E56D /* Large Birds in Resources */,
-				D828592D282857AF0047E56D /* Large Mammals in Resources */,
 				D85A91B626DBC30400BBF5B6 /* Colors.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -551,8 +496,10 @@
 				D8285909282576280047E56D /* TilePuzzle+Gesture.swift in Sources */,
 				D812320226BE14B2009F1D77 /* FancyGames.xcdatamodeld in Sources */,
 				D835516926FE49DA00894DE1 /* ColorSource.swift in Sources */,
+				D8F62D5A282A0F8A000147C8 /* TilePuzzle+Save.swift in Sources */,
 				D8B36B33277E66E7004CF4D6 /* WordSearchSave+CoreDataProperties.swift in Sources */,
 				D8B36B19277B9884004CF4D6 /* PersistenceManager.swift in Sources */,
+				D8F62D5D282A105A000147C8 /* TilePuzzleSave+CoreDataClass.swift in Sources */,
 				D89F973227B84A660001DD93 /* WordCatalog+CoreDataProperties.swift in Sources */,
 				D857B8B326FF700B0033A271 /* WordSearch+Gesture.swift in Sources */,
 				D828590B2825C5970047E56D /* SizeSlider.swift in Sources */,
@@ -572,6 +519,7 @@
 				D8B36B37277E672D004CF4D6 /* WordSearchSave+CoreDataClass.swift in Sources */,
 				D8B36B2F277E362E004CF4D6 /* LetterSave+CoreDataClass.swift in Sources */,
 				D8497B1727BF3708009EF409 /* HasLoaded.swift in Sources */,
+				D8F62D5E282A105A000147C8 /* TilePuzzleSave+CoreDataProperties.swift in Sources */,
 				D85A91C026DEBD0E00BBF5B6 /* SettingsContainer.swift in Sources */,
 				D8B36B30277E362E004CF4D6 /* LetterSave+CoreDataProperties.swift in Sources */,
 				D85A91D826E1451700BBF5B6 /* GameView.swift in Sources */,

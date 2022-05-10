@@ -18,6 +18,7 @@ struct WordSearch: View {
     @FetchRequest(sortDescriptors: []) var wordCatalog: FetchedResults<WordCatalog>
     @FetchRequest(sortDescriptors: []) var saves: FetchedResults<WordSearchSave>
     @FetchRequest(sortDescriptors: []) var stats: FetchedResults<WordSearchStats>
+    @FetchRequest(sortDescriptors: []) var tilePuzzle: FetchedResults<TilePuzzleSave>
 
     @ObservedObject var wordController: WordController
     @ObservedObject var letters = Letters()
@@ -109,6 +110,8 @@ struct WordSearch: View {
                 } else {
                     letters.createList(list: letterSave, size: cellSize)
                 }
+                
+                tilePuzzle.forEach(managedObject.delete)
                 save()
             }
         }

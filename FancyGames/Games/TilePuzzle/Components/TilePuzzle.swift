@@ -15,6 +15,9 @@ struct TilePuzzle: View {
     @Environment(\.presentationMode) var presentationMode: Binding<PresentationMode>
     @Environment(\.managedObjectContext) internal var managedObject
     
+    @FetchRequest(sortDescriptors: []) var saves: FetchedResults<TilePuzzleSave>
+    @FetchRequest(sortDescriptors: []) var wordSearch: FetchedResults<WordSearchSave>
+    
     @ObservedObject var timer = TimerController()
     @GestureState var isPressing = false
     
@@ -31,11 +34,13 @@ struct TilePuzzle: View {
     @State var board: [Tile] = []
     @State var startBoard: [Tile] = []
     @State var image = ImageOption()
-    
     @State var moves: Int = 0
     
     var oldTime: Double = -1.0
     let boardSize = Globals.screenWidth * 0.9
+    
+    @State var intBoard: [Int] = []
+    @State var intStart: [Int] = []
     
     func reset() {
         showPopup = false
@@ -50,6 +55,7 @@ struct TilePuzzle: View {
             showPopup = true
             complete = true
             timer.pause()
+            save()
         }
     }
     
@@ -123,15 +129,20 @@ struct TilePuzzle: View {
                 cellSize = boardSize / CGFloat(size)
                 length = Int(size * size) - 1
                 board = createTiles()
-                shuffleBoard()
-                startBoard = board
+                if intBoard.isEmpty {
+                    shuffleBoard()
+                    startBoard = board
+                } else {
+                    board = board.conform(array: intBoard)
+                    startBoard = board.conform(array: intStart)
+                }
             }
         }
         .onChange(of: showPopup) { _ in
             if !showPopup {
                 complete = false
             } else {
-
+                save()
             }
         }
         .modifier(GameView(title: "Tile", reset: reset,

@@ -17,6 +17,7 @@ struct GameMenu: View {
     @Environment(\.presentationMode) var presentationMode: Binding<PresentationMode>
     
     @FetchRequest(sortDescriptors: []) var wordSearchSave: FetchedResults<WordSearchSave>
+    @FetchRequest(sortDescriptors: []) var tilePuzzleSave: FetchedResults<TilePuzzleSave>
     @FetchRequest(sortDescriptors: []) var wordCatalog: FetchedResults<WordCatalog>
 
     @State var words = [Word]()
@@ -47,6 +48,8 @@ struct GameMenu: View {
     func addResume() {
         if let save = wordSearchSave.first {
             wordSearchResume(save: save)
+        } else if let save = tilePuzzleSave.first {
+            tilePuzzleResume(save: save)
         }
     }
     
@@ -62,6 +65,20 @@ struct GameMenu: View {
                                                 used: used, grid: grid, words: words)
             let newItem = MenuItem(name: MenuName.Resume.rawValue, view:
                                     AnyView(WordSearch(wordController: wordController, size: Double(save.size), moves: Int(save.moves), oldTime: save.time, letterSave: save.letterArray)))
+            menu.insert(newItem, at: 0)
+        } else {
+            menu.removeAll(where: { $0.name == MenuName.Resume.rawValue })
+        }
+    }
+    
+    func tilePuzzleResume(save: TilePuzzleSave) {
+        let isSaved = save.complete
+        if !isSaved {
+            let image = ImageOption(image: Image(save.unwrappedName), name: save.unwrappedName, category: save.unwrappedCategory)
+            let newItem = MenuItem(name: MenuName.Resume.rawValue, view:
+                                    AnyView(TilePuzzle(complete: save.complete, size: Double(save.size),
+                                                       image: image, moves: Int(save.moves), oldTime: save.time,
+                                                       intBoard: save.unwrappedBoard, intStart: save.unwrappedInitBoard)))
             menu.insert(newItem, at: 0)
         } else {
             menu.removeAll(where: { $0.name == MenuName.Resume.rawValue })

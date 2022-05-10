@@ -7,11 +7,14 @@
         <attribute name="word" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
         <relationship name="grid" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="WordSearchSave" inverseName="letters" inverseEntity="WordSearchSave"/>
     </entity>
-    <entity name="TilePuzzleSave" representedClassName="TilePuzzleSave" syncable="YES" codeGenerationType="class">
+    <entity name="TilePuzzleSave" representedClassName="TilePuzzleSave" syncable="YES">
         <attribute name="board" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="[Int]"/>
+        <attribute name="category" optional="YES" attributeType="String"/>
         <attribute name="complete" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
         <attribute name="initBoard" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="[Int]"/>
         <attribute name="moves" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="name" optional="YES" attributeType="String"/>
+        <attribute name="size" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
         <attribute name="time" optional="YES" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
     </entity>
     <entity name="WordCatalog" representedClassName="WordCatalog" syncable="YES">
@@ -49,10 +52,10 @@
     </entity>
     <elements>
         <element name="LetterSave" positionX="-196.66015625" positionY="255.19140625" width="128" height="104"/>
+        <element name="TilePuzzleSave" positionX="9" positionY="144" width="128" height="149"/>
         <element name="WordCatalog" positionX="9" positionY="144" width="128" height="119"/>
         <element name="WordSave" positionX="-63" positionY="27" width="128" height="104"/>
         <element name="WordSearchSave" positionX="-63" positionY="-18" width="128" height="164"/>
         <element name="WordSearchStats" positionX="325.26171875" positionY="161.99609375" width="128" height="104"/>
-        <element name="TilePuzzleSave" positionX="9" positionY="144" width="128" height="104"/>
     </elements>
 </model>

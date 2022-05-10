@@ -20,7 +20,7 @@ struct Tile: View, Identifiable {
     var cellSize: CGFloat
     var blank: Bool = false
     var checked: Bool = false
-    
+
     func isCorrect(_ val: Int) -> Bool {
         val == self.index
     }
@@ -41,14 +41,18 @@ extension Array where Element == Tile {
     func checked() -> [Tile] {
         var temp = self
         for i in (0..<self.count) {
-            let tempImage = self[i].image
-            let tempIndex = self[i].index
-            let cellSize = self[i].cellSize
+            let tile = self[i]
             if !self[i].isCorrect(i) {
-                temp[i] = Tile(image: tempImage, index: tempIndex, cellSize: cellSize, checked: true)
+                temp[i] = Tile(image: tile.image, index: tile.index, cellSize: tile.cellSize, checked: true)
             }
         }
         return temp
+    }
+    
+    mutating func conform(array: [Int]) -> [Tile] {
+        return array.map({ x in
+            return self.filter({$0.index == x}).first!
+        })
     }
 }
 
@@ -102,9 +106,9 @@ extension TilePuzzle {
         for i in (0...length) {
             let x = i % Int(size)
             let y = i / Int(size)
-            let subSize: CGFloat = image.uiImage.size.width / size
+            let subSize: CGFloat = UIImage(named: image.name)!.size.width / size
             let crop = CGRect(x: subSize * CGFloat(x), y: subSize * CGFloat(y), width: subSize, height: subSize)
-            let temp = image.uiImage.cgImage?.cropping(to: crop)
+            let temp = UIImage(named: image.name)!.cgImage?.cropping(to: crop)
             array.append(Tile(image: Image(uiImage: UIImage(cgImage: temp!)),
                                   index: i, cellSize: cellSize, blank: i == length))
         }

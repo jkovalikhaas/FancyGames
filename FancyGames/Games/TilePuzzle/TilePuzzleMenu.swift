@@ -14,7 +14,7 @@ struct ImageOption: View, Identifiable {
     var id = UUID()
     var image: Image = Image("0000")
     var name: String = "0000"
-    var uiImage: UIImage = UIImage(named: "0000")!
+    var category: String = "Pets"
     @State var selected: Bool = false
     
     var body: some View {
@@ -39,25 +39,26 @@ struct TilePuzzleMenu: View {
     
     @EnvironmentObject var colorSource: ColorSource
     @State var size: Double = 3.0
-    @State var category: String = TileCategories.Pets.rawValue
+    @State var category: TileCategories = .Pets
     @State var images: [ImageOption] = []
     @State var selected: ImageOption = ImageOption()
-    @State var categories = TileCategories.allCases.map({$0.rawValue})
+    @State var categories = TileCategories.allCases
     
     func random() -> Bool {
-        return category == TileCategories.Random.rawValue
+        return category == .Random
     }
     
     func getRandom() -> ImageOption {
-        let cat = TileCategories.allCases.map({$0.rawValue}).filter({$0 != TileCategories.Random.rawValue}).randomElement()!
-        return Globals.getImages(category: cat).randomElement()!
+        let cat = TileCategories.allCases.filter({$0 != TileCategories.Random}).randomElement()!
+        let name = cat.getNames().randomElement()!
+        return ImageOption(image: Image(name), name: name, category: cat.rawValue)
     }
     
     func setSelected(value: ImageOption) {
         self.selected = value
         for x in (0..<images.count) {
             let temp = images[x]
-            images[x] = ImageOption(image: temp.image, name: temp.name, uiImage: temp.uiImage,
+            images[x] = ImageOption(image: temp.image, name: temp.name, category: category.rawValue,
                                     selected: temp.name == selected.name ? true : false)
         }
     }
@@ -67,10 +68,15 @@ struct TilePuzzleMenu: View {
             selected = getRandom()
             return
         }
-        var temp = Globals.getImages(category: category)
-        temp[0] = ImageOption(image: temp.first!.image, name: temp.first!.name,
-                              uiImage: temp.first!.uiImage, selected: true)
-        selected = temp[0]
+        let cats = category.getNames()
+        let temp: [ImageOption] = cats.map({
+            let isFirst = $0 == cats.first!
+            let option = ImageOption(image: Image($0), name: $0, category: category.rawValue, selected: isFirst ? true : false)
+            if isFirst {
+                selected = option
+            }
+            return option
+        })
         images = temp
     }
     
@@ -85,13 +91,13 @@ struct TilePuzzleMenu: View {
                     SizeSlider(size: $size, min: 3.0, max: 6.0, step: 1)
                 }
                 HStack {
-                    Text("Category: \(category)")
+                    Text("Category: \(category.rawValue)")
                         .font(.body)
                         .foregroundColor(colorSource.selectedTheme.primary)
                     Spacer()
                     Picker("Category", selection: $category) {
                         ForEach(categories, id: \.self) { cat in
-                            Text(cat)
+                            Text(cat.rawValue)
                                 .font(.body)
                                 .foregroundColor(colorSource.selectedTheme.primary)
                         }
@@ -114,6 +120,7 @@ struct TilePuzzleMenu: View {
                             }
                     }
                 }
+                .padding(.top)
             }
             .frame(width: nil, height: Globals.screenHeight / 3, alignment: .center)
             .opacity(random() ? 0 : 1)
