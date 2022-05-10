@@ -74,6 +74,7 @@ struct HomePage: View {
                     image.name = name
                     image.category = category.rawValue
                     image.completed = 0
+                    image.totals = Array(repeating: 0, count: 4)
                 }
             }
         }

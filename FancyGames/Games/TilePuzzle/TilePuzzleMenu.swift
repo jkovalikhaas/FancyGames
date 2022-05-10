@@ -15,16 +15,32 @@ struct ImageOption: View, Identifiable {
     var image: Image = Image("0000")
     var name: String = "0000"
     var category: String = "Pets"
+    
+    @State var totals: [IdentifiableInt] = Array(repeating: IdentifiableInt(i: 0), count: 4)
     @State var selected: Bool = false
     
     var body: some View {
-        image
-            .resizable()
-            .frame(width: size, height: size, alignment: .center)
-            .overlay(
-                RoundedRectangle(cornerRadius: 4)
-                    .stroke(colorSource.selectedTheme.primary, lineWidth: selected ? 4 : 1)
-            )
+        VStack {
+            image
+                .resizable()
+                .frame(width: size, height: size, alignment: .center)
+                .overlay(
+                    RoundedRectangle(cornerRadius: 4)
+                        .stroke(colorSource.selectedTheme.primary, lineWidth: selected ? 4 : 1)
+                )
+            LazyHGrid(rows: Array(repeating: .init(.flexible()), count: 1)) {
+                ForEach(totals, id: \.id) { x in
+                    RoundedRectangle(cornerRadius: 4)
+                        .fill(x.i > 0 ? colorSource.selectedTheme.primary : colorSource.selectedTheme.secondary)
+                        .frame(width: size * 0.1, height: size * 0.1, alignment: .center)
+                        .overlay(
+                            RoundedRectangle(cornerRadius: 4)
+                                .stroke(colorSource.selectedTheme.primary, lineWidth: 1)
+                        )
+                }
+            }
+        }
+        .padding(.bottom)
     }
 }
 
@@ -38,6 +54,9 @@ struct TilePuzzleMenu: View {
     var title = "Tile Puzzle Menu"
     
     @EnvironmentObject var colorSource: ColorSource
+    
+    @FetchRequest(sortDescriptors: []) var catalog: FetchedResults<ImageCatalog>
+    
     @State var size: Double = 3.0
     @State var category: TileCategories = .Pets
     @State var images: [ImageOption] = []
@@ -48,10 +67,14 @@ struct TilePuzzleMenu: View {
         return category == .Random
     }
     
+    func getTotals(name: String) -> [IdentifiableInt] {
+        return catalog.getByName(name).totals!.identify()
+    }
+    
     func getRandom() -> ImageOption {
         let cat = TileCategories.allCases.filter({$0 != TileCategories.Random}).randomElement()!
         let name = cat.getNames().randomElement()!
-        return ImageOption(image: Image(name), name: name, category: cat.rawValue)
+        return ImageOption(image: Image(name), name: name, category: cat.rawValue, totals: getTotals(name: name))
     }
     
     func setSelected(value: ImageOption) {
@@ -71,7 +94,8 @@ struct TilePuzzleMenu: View {
         let cats = category.getNames()
         let temp: [ImageOption] = cats.map({
             let isFirst = $0 == cats.first!
-            let option = ImageOption(image: Image($0), name: $0, category: category.rawValue, selected: isFirst ? true : false)
+            let option = ImageOption(image: Image($0), name: $0, category: category.rawValue,
+                                     totals: getTotals(name: $0), selected: isFirst ? true : false)
             if isFirst {
                 selected = option
             }

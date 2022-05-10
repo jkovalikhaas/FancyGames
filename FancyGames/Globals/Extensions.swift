@@ -63,6 +63,10 @@ extension Array where Element == Int {
             x + y
         })
     }
+    
+    mutating func identify() -> [IdentifiableInt] {
+        return self.map({ IdentifiableInt(i: $0) })
+    }
 }
 
 extension Array where Element == Double {

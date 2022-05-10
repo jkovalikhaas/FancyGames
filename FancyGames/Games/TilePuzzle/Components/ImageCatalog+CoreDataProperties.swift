@@ -19,6 +19,7 @@ extension ImageCatalog {
     @NSManaged public var name: String?
     @NSManaged public var category: String?
     @NSManaged public var completed: Int32
+    @NSManaged public var totals: [Int]?
 
     public var unwrappedCompleted: Int {
         Int(completed)
@@ -30,6 +31,21 @@ extension ImageCatalog {
     
     public var unwrappedName: String {
         name ?? ""
+    }
+    
+    public var unwrappedTotals: [Int] {
+        totals ?? Array(repeating: 0, count: 4)
+    }
+}
+
+extension ImageCatalog {
+    func updateTotals(save: ImageCatalog?, index: Int) {
+        var array = Array(repeating: 0, count: 4)
+        if let temp = save {
+            array = temp.unwrappedTotals
+        }
+        array[index] += 1
+        totals = array
     }
 }
 
@@ -44,6 +60,10 @@ extension FetchedResults where Element == ImageCatalog {
             counter += Int($0.unwrappedCompleted)
         }
         return counter
+    }
+    
+    func getByName(_ name: String) -> ImageCatalog {
+        return self.filter({ $0.unwrappedName == name }).first!
     }
     
     func printFound() {

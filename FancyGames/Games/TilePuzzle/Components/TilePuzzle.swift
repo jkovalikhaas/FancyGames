@@ -138,6 +138,8 @@ struct TilePuzzle: View {
                     board = board.conform(array: intBoard)
                     startBoard = board.conform(array: intStart)
                 }
+                wordSearch.forEach(managedObject.delete)
+                save()
             }
         }
         .onChange(of: showPopup) { _ in
