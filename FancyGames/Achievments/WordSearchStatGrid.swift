@@ -30,6 +30,7 @@ struct WordSearchStatGrid: View {
                 .foregroundColor(colorSource.selectedTheme.primary)
                 .padding(.bottom)
             Text("Word Searches Completed: \(totalPuzzles)")
+                .foregroundColor(colorSource.selectedTheme.primary)
             Text("Total Words Found: \(totalFound)")
                 .foregroundColor(colorSource.selectedTheme.primary)
             Text("Unique Words Found: \(uniqueFound)")

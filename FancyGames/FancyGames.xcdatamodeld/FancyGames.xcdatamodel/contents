@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="20086" systemVersion="21C52" minimumToolsVersion="Automatic" sourceLanguage="Swift" usedWithCloudKit="YES" userDefinedModelVersionIdentifier="">
+    <entity name="ImageCatalog" representedClassName="ImageCatalog" syncable="YES">
+        <attribute name="category" optional="YES" attributeType="String"/>
+        <attribute name="completed" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="name" optional="YES" attributeType="String"/>
+    </entity>
     <entity name="LetterSave" representedClassName="LetterSave" syncable="YES">
         <attribute name="found" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
         <attribute name="index" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
@@ -16,6 +21,13 @@
         <attribute name="name" optional="YES" attributeType="String"/>
         <attribute name="size" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
         <attribute name="time" optional="YES" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+    </entity>
+    <entity name="TilePuzzleStats" representedClassName="TilePuzzleStats" syncable="YES">
+        <attribute name="bestTimes" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="[Double]"/>
+        <attribute name="lowestMoves" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="[Int]"/>
+        <attribute name="totalMoves" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="[Int]"/>
+        <attribute name="totals" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="[Int]"/>
+        <attribute name="totalTimes" optional="YES" attributeType="Transformable" valueTransformerName="NSSecureUnarchiveFromData" customClassName="[Double]"/>
     </entity>
     <entity name="WordCatalog" representedClassName="WordCatalog" syncable="YES">
         <attribute name="base" optional="YES" attributeType="String"/>
@@ -57,5 +69,7 @@
         <element name="WordSave" positionX="-63" positionY="27" width="128" height="104"/>
         <element name="WordSearchSave" positionX="-63" positionY="-18" width="128" height="164"/>
         <element name="WordSearchStats" positionX="325.26171875" positionY="161.99609375" width="128" height="104"/>
+        <element name="TilePuzzleStats" positionX="9" positionY="144" width="128" height="104"/>
+        <element name="ImageCatalog" positionX="18" positionY="153" width="128" height="74"/>
     </elements>
 </model>

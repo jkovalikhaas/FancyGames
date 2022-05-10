@@ -145,7 +145,7 @@ struct TilePuzzle: View {
                 save()
             }
         }
-        .modifier(GameView(title: "Tile", reset: reset,
+        .modifier(GameView(title: image.category, reset: reset,
                            timer: timer, showMenu: $showPopup, complete: $complete))
     }
 }

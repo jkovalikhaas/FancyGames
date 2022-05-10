@@ -58,11 +58,13 @@
 		D8EAFD6326CEB9ED00BC9FCA /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6226CEB9ED00BC9FCA /* Extensions.swift */; };
 		D8EAFD6526D03CD900BC9FCA /* AppStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6426D03CD900BC9FCA /* AppStorage.swift */; };
 		D8EAFD6A26DA9BF400BC9FCA /* WordSearchMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EAFD6926DA9BF400BC9FCA /* WordSearchMenu.swift */; };
+		D8F052EE282AE86800AED25C /* ImageCatalog+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F052EB282AE86800AED25C /* ImageCatalog+CoreDataClass.swift */; };
+		D8F052EF282AE86800AED25C /* ImageCatalog+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F052EC282AE86800AED25C /* ImageCatalog+CoreDataProperties.swift */; };
+		D8F052F2282AE96B00AED25C /* TilePuzzleStats+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F052F0282AE96B00AED25C /* TilePuzzleStats+CoreDataClass.swift */; };
+		D8F052F3282AE96B00AED25C /* TilePuzzleStats+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F052F1282AE96B00AED25C /* TilePuzzleStats+CoreDataProperties.swift */; };
 		D8F62D5A282A0F8A000147C8 /* TilePuzzle+Save.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F62D59282A0F8A000147C8 /* TilePuzzle+Save.swift */; };
 		D8F62D5D282A105A000147C8 /* TilePuzzleSave+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F62D5B282A105A000147C8 /* TilePuzzleSave+CoreDataClass.swift */; };
 		D8F62D5E282A105A000147C8 /* TilePuzzleSave+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F62D5C282A105A000147C8 /* TilePuzzleSave+CoreDataProperties.swift */; };
-		D8F62D61282A1878000147C8 /* Stats+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F62D60282A1878000147C8 /* Stats+CoreDataClass.swift */; };
-		D8F62D63282A1894000147C8 /* Stats+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F62D62282A1894000147C8 /* Stats+CoreDataProperties.swift */; };
 		D8F62D65282A18D4000147C8 /* WordSearchStats+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F62D64282A18D4000147C8 /* WordSearchStats+CoreDataClass.swift */; };
 		D8F62D68282A18F7000147C8 /* WordSearchStats+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F62D67282A18F7000147C8 /* WordSearchStats+CoreDataProperties.swift */; };
 /* End PBXBuildFile section */
@@ -121,11 +123,13 @@
 		D8EAFD6226CEB9ED00BC9FCA /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
 		D8EAFD6426D03CD900BC9FCA /* AppStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStorage.swift; sourceTree = "<group>"; };
 		D8EAFD6926DA9BF400BC9FCA /* WordSearchMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchMenu.swift; sourceTree = "<group>"; };
+		D8F052EB282AE86800AED25C /* ImageCatalog+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ImageCatalog+CoreDataClass.swift"; path = "../../Games/TilePuzzle/Components/ImageCatalog+CoreDataClass.swift"; sourceTree = "<group>"; };
+		D8F052EC282AE86800AED25C /* ImageCatalog+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ImageCatalog+CoreDataProperties.swift"; path = "../../Games/TilePuzzle/Components/ImageCatalog+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		D8F052F0282AE96B00AED25C /* TilePuzzleStats+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzleStats+CoreDataClass.swift"; sourceTree = "<group>"; };
+		D8F052F1282AE96B00AED25C /* TilePuzzleStats+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzleStats+CoreDataProperties.swift"; sourceTree = "<group>"; };
 		D8F62D59282A0F8A000147C8 /* TilePuzzle+Save.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzle+Save.swift"; sourceTree = "<group>"; };
 		D8F62D5B282A105A000147C8 /* TilePuzzleSave+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzleSave+CoreDataClass.swift"; sourceTree = "<group>"; };
 		D8F62D5C282A105A000147C8 /* TilePuzzleSave+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzleSave+CoreDataProperties.swift"; sourceTree = "<group>"; };
-		D8F62D60282A1878000147C8 /* Stats+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Stats+CoreDataClass.swift"; sourceTree = "<group>"; };
-		D8F62D62282A1894000147C8 /* Stats+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Stats+CoreDataProperties.swift"; sourceTree = "<group>"; };
 		D8F62D64282A18D4000147C8 /* WordSearchStats+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WordSearchStats+CoreDataClass.swift"; sourceTree = "<group>"; };
 		D8F62D67282A18F7000147C8 /* WordSearchStats+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WordSearchStats+CoreDataProperties.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -332,8 +336,9 @@
 		D8B36B17277B980E004CF4D6 /* PersistenceManager */ = {
 			isa = PBXGroup;
 			children = (
-				D8F62D5F282A1060000147C8 /* TilePuzzleManager */,
+				D8F052E9282AE74300AED25C /* ImageCatalog */,
 				D89F972E27B84A270001DD93 /* WordCatalog */,
+				D8F62D5F282A1060000147C8 /* TilePuzzleManager */,
 				D8B36B48278A8E02004CF4D6 /* StatManager */,
 				D8B36B2C277E35A3004CF4D6 /* WordSearchManager */,
 				D8B36B18277B9884004CF4D6 /* PersistenceManager.swift */,
@@ -381,10 +386,8 @@
 		D8B36B48278A8E02004CF4D6 /* StatManager */ = {
 			isa = PBXGroup;
 			children = (
-				D8F62D60282A1878000147C8 /* Stats+CoreDataClass.swift */,
-				D8F62D62282A1894000147C8 /* Stats+CoreDataProperties.swift */,
-				D8F62D64282A18D4000147C8 /* WordSearchStats+CoreDataClass.swift */,
-				D8F62D67282A18F7000147C8 /* WordSearchStats+CoreDataProperties.swift */,
+				D8F052F5282AE98600AED25C /* WordSearchStats */,
+				D8F052F4282AE97A00AED25C /* TilePuzzleStats */,
 			);
 			path = StatManager;
 			sourceTree = "<group>";
@@ -396,6 +399,33 @@
 				D8EAFD6026CEB1F100BC9FCA /* ColorController.swift */,
 			);
 			path = Settings;
+			sourceTree = "<group>";
+		};
+		D8F052E9282AE74300AED25C /* ImageCatalog */ = {
+			isa = PBXGroup;
+			children = (
+				D8F052EB282AE86800AED25C /* ImageCatalog+CoreDataClass.swift */,
+				D8F052EC282AE86800AED25C /* ImageCatalog+CoreDataProperties.swift */,
+			);
+			path = ImageCatalog;
+			sourceTree = "<group>";
+		};
+		D8F052F4282AE97A00AED25C /* TilePuzzleStats */ = {
+			isa = PBXGroup;
+			children = (
+				D8F052F0282AE96B00AED25C /* TilePuzzleStats+CoreDataClass.swift */,
+				D8F052F1282AE96B00AED25C /* TilePuzzleStats+CoreDataProperties.swift */,
+			);
+			path = TilePuzzleStats;
+			sourceTree = "<group>";
+		};
+		D8F052F5282AE98600AED25C /* WordSearchStats */ = {
+			isa = PBXGroup;
+			children = (
+				D8F62D64282A18D4000147C8 /* WordSearchStats+CoreDataClass.swift */,
+				D8F62D67282A18F7000147C8 /* WordSearchStats+CoreDataProperties.swift */,
+			);
+			path = WordSearchStats;
 			sourceTree = "<group>";
 		};
 		D8F62D5F282A1060000147C8 /* TilePuzzleManager */ = {
@@ -490,6 +520,7 @@
 				D85A91C426DEF1E000BBF5B6 /* Enums.swift in Sources */,
 				D8285905282469740047E56D /* TilePuzzle.swift in Sources */,
 				D8C59A4226C6D64D00A0B00B /* GenerateGrid.swift in Sources */,
+				D8F052EF282AE86800AED25C /* ImageCatalog+CoreDataProperties.swift in Sources */,
 				D8B36B3F278A2FA7004CF4D6 /* GoHome.swift in Sources */,
 				D8EAFD6126CEB1F100BC9FCA /* ColorController.swift in Sources */,
 				D812323B26C353EE009F1D77 /* Words.swift in Sources */,
@@ -499,13 +530,14 @@
 				D8C59A4026C6D5F300A0B00B /* Letter.swift in Sources */,
 				D85A91C926DFFCE700BBF5B6 /* MainMenu.swift in Sources */,
 				D8EAFD5F26CCA37400BC9FCA /* WordSearch.swift in Sources */,
+				D8F052F3282AE96B00AED25C /* TilePuzzleStats+CoreDataProperties.swift in Sources */,
 				D8285909282576280047E56D /* TilePuzzle+Gesture.swift in Sources */,
 				D812320226BE14B2009F1D77 /* FancyGames.xcdatamodeld in Sources */,
 				D835516926FE49DA00894DE1 /* ColorSource.swift in Sources */,
-				D8F62D63282A1894000147C8 /* Stats+CoreDataProperties.swift in Sources */,
 				D8F62D5A282A0F8A000147C8 /* TilePuzzle+Save.swift in Sources */,
 				D8B36B33277E66E7004CF4D6 /* WordSearchSave+CoreDataProperties.swift in Sources */,
 				D8B36B19277B9884004CF4D6 /* PersistenceManager.swift in Sources */,
+				D8F052F2282AE96B00AED25C /* TilePuzzleStats+CoreDataClass.swift in Sources */,
 				D8F62D5D282A105A000147C8 /* TilePuzzleSave+CoreDataClass.swift in Sources */,
 				D89F973227B84A660001DD93 /* WordCatalog+CoreDataProperties.swift in Sources */,
 				D857B8B326FF700B0033A271 /* WordSearch+Gesture.swift in Sources */,
@@ -526,12 +558,12 @@
 				D8F62D68282A18F7000147C8 /* WordSearchStats+CoreDataProperties.swift in Sources */,
 				D8B36B2F277E362E004CF4D6 /* LetterSave+CoreDataClass.swift in Sources */,
 				D8497B1727BF3708009EF409 /* HasLoaded.swift in Sources */,
+				D8F052EE282AE86800AED25C /* ImageCatalog+CoreDataClass.swift in Sources */,
 				D8F62D5E282A105A000147C8 /* TilePuzzleSave+CoreDataProperties.swift in Sources */,
 				D85A91C026DEBD0E00BBF5B6 /* SettingsContainer.swift in Sources */,
 				D8B36B30277E362E004CF4D6 /* LetterSave+CoreDataProperties.swift in Sources */,
 				D85A91D826E1451700BBF5B6 /* GameView.swift in Sources */,
 				D8B36B39277E67BC004CF4D6 /* WordSave+CoreDataProperties.swift in Sources */,
-				D8F62D61282A1878000147C8 /* Stats+CoreDataClass.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -669,7 +701,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.02.08;
+				MARKETING_VERSION = 0.02.09;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
@@ -692,7 +724,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.02.08;
+				MARKETING_VERSION = 0.02.09;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
