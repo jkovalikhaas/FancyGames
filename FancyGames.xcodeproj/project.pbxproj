@@ -62,6 +62,7 @@
 		D8F052EF282AE86800AED25C /* ImageCatalog+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F052EC282AE86800AED25C /* ImageCatalog+CoreDataProperties.swift */; };
 		D8F052F2282AE96B00AED25C /* TilePuzzleStats+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F052F0282AE96B00AED25C /* TilePuzzleStats+CoreDataClass.swift */; };
 		D8F052F3282AE96B00AED25C /* TilePuzzleStats+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F052F1282AE96B00AED25C /* TilePuzzleStats+CoreDataProperties.swift */; };
+		D8F052F7282AFEF500AED25C /* TilePuzzleStatGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F052F6282AFEF500AED25C /* TilePuzzleStatGrid.swift */; };
 		D8F62D5A282A0F8A000147C8 /* TilePuzzle+Save.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F62D59282A0F8A000147C8 /* TilePuzzle+Save.swift */; };
 		D8F62D5D282A105A000147C8 /* TilePuzzleSave+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F62D5B282A105A000147C8 /* TilePuzzleSave+CoreDataClass.swift */; };
 		D8F62D5E282A105A000147C8 /* TilePuzzleSave+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F62D5C282A105A000147C8 /* TilePuzzleSave+CoreDataProperties.swift */; };
@@ -127,6 +128,7 @@
 		D8F052EC282AE86800AED25C /* ImageCatalog+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ImageCatalog+CoreDataProperties.swift"; path = "../../Games/TilePuzzle/Components/ImageCatalog+CoreDataProperties.swift"; sourceTree = "<group>"; };
 		D8F052F0282AE96B00AED25C /* TilePuzzleStats+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzleStats+CoreDataClass.swift"; sourceTree = "<group>"; };
 		D8F052F1282AE96B00AED25C /* TilePuzzleStats+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzleStats+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		D8F052F6282AFEF500AED25C /* TilePuzzleStatGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TilePuzzleStatGrid.swift; sourceTree = "<group>"; };
 		D8F62D59282A0F8A000147C8 /* TilePuzzle+Save.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzle+Save.swift"; sourceTree = "<group>"; };
 		D8F62D5B282A105A000147C8 /* TilePuzzleSave+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzleSave+CoreDataClass.swift"; sourceTree = "<group>"; };
 		D8F62D5C282A105A000147C8 /* TilePuzzleSave+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzleSave+CoreDataProperties.swift"; sourceTree = "<group>"; };
@@ -248,6 +250,7 @@
 			children = (
 				D8497B1427BF30B9009EF409 /* AchievementContainer.swift */,
 				D8497B6127C06590009EF409 /* WordSearchStatGrid.swift */,
+				D8F052F6282AFEF500AED25C /* TilePuzzleStatGrid.swift */,
 			);
 			path = Achievments;
 			sourceTree = "<group>";
@@ -265,12 +268,12 @@
 		D85A91CA26E011D300BBF5B6 /* Components */ = {
 			isa = PBXGroup;
 			children = (
-				D8B36B1C277D0384004CF4D6 /* WordSearch+Save.swift */,
 				D8EAFD5E26CCA37400BC9FCA /* WordSearch.swift */,
+				D8B36B1C277D0384004CF4D6 /* WordSearch+Save.swift */,
+				D857B8B226FF700B0033A271 /* WordSearch+Gesture.swift */,
 				D812323A26C353EE009F1D77 /* Words.swift */,
 				D8C59A3F26C6D5F300A0B00B /* Letter.swift */,
 				D8C59A4526C87DAC00A0B00B /* WordList.swift */,
-				D857B8B226FF700B0033A271 /* WordSearch+Gesture.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -556,6 +559,7 @@
 				D81231F626BE14AF009F1D77 /* FancyGamesApp.swift in Sources */,
 				D8B36B37277E672D004CF4D6 /* WordSearchSave+CoreDataClass.swift in Sources */,
 				D8F62D68282A18F7000147C8 /* WordSearchStats+CoreDataProperties.swift in Sources */,
+				D8F052F7282AFEF500AED25C /* TilePuzzleStatGrid.swift in Sources */,
 				D8B36B2F277E362E004CF4D6 /* LetterSave+CoreDataClass.swift in Sources */,
 				D8497B1727BF3708009EF409 /* HasLoaded.swift in Sources */,
 				D8F052EE282AE86800AED25C /* ImageCatalog+CoreDataClass.swift in Sources */,
@@ -701,7 +705,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.02.09;
+				MARKETING_VERSION = 0.02.10;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
@@ -724,7 +728,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.02.09;
+				MARKETING_VERSION = 0.02.10;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;

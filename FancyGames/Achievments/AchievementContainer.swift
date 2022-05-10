@@ -12,7 +12,11 @@ struct AchievementContainer: View {
     
     var body: some View {
         VStack {
+            Spacer()
             WordSearchStatGrid()
+            Spacer()
+            TilePuzzleStatGrid()
+            Spacer()
         }
         .modifier(BaseView(title: title))
     }

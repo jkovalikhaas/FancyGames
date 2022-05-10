@@ -8,6 +8,30 @@
 import SwiftUI
 
 extension TilePuzzle {
+    func setStats() {
+        let catalog = ImageCatalog(context: managedObject)
+
+        if let temp = imageCatalog.filter({ $0.name == image.name }).first {
+            catalog.name = temp.unwrappedName
+            catalog.category = temp.unwrappedCategory
+            catalog.completed = temp.completed + 1
+            managedObject.delete(temp)
+        }
+        
+        stats.forEach(managedObject.delete)
+        
+        let stat = TilePuzzleStats(context: managedObject)
+        let statIndex = Int(size - 3)
+        
+        stat.updateTotals(save: stats.first, index: statIndex)
+        stat.updateTotalMoves(save: stats.first, index: statIndex, moves: moves)
+        stat.updateLowestMoves(save: stats.first, index: statIndex, moves: moves)
+        stat.updateTotalTimes(save: stats.first, index: statIndex, time: timer.counter)
+        stat.updateBestTime(save: stats.first, index: statIndex, time: timer.counter)
+
+        save()
+    }
+    
     func save() {
         saves.forEach(managedObject.delete)
         

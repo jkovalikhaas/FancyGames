@@ -16,6 +16,7 @@ struct HomePage: View {
     @Environment(\.managedObjectContext) private var managedObject
     
     @FetchRequest(sortDescriptors: []) var wordCatalog: FetchedResults<WordCatalog>
+    @FetchRequest(sortDescriptors: []) var imageCatalog: FetchedResults<ImageCatalog>
     
     @EnvironmentObject var colorSource: ColorSource
     @EnvironmentObject var goHome: GoHome
@@ -27,6 +28,8 @@ struct HomePage: View {
                 .onAppear {
                     if !hasLoaded.currentValue {
                         loadWordCatalog()
+                        loadImageCatalog()
+                        managedObject.trySave()
                         hasLoaded.hasLoaded = true
                     }
                     goHome.goHome = false
@@ -52,9 +55,25 @@ struct HomePage: View {
                             word.found = 0
                             word.base = base
                             word.length = Int32(base.count)
-                            managedObject.trySave()
                         }
                     }
+                }
+            }
+        }
+    }
+    
+    func loadImageCatalog() {
+        TileCategories.allCases.forEach { category in
+            if category == .Random {
+                return
+            }
+            let names = category.getNames()
+            names.forEach { name in
+                if !imageCatalog.map({ $0.unwrappedName }).contains(name) {
+                    let image = ImageCatalog(context: managedObject)
+                    image.name = name
+                    image.category = category.rawValue
+                    image.completed = 0
                 }
             }
         }

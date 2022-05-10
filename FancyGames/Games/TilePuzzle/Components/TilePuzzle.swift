@@ -16,6 +16,8 @@ struct TilePuzzle: View {
     @Environment(\.managedObjectContext) internal var managedObject
     
     @FetchRequest(sortDescriptors: []) var saves: FetchedResults<TilePuzzleSave>
+    @FetchRequest(sortDescriptors: []) var stats: FetchedResults<TilePuzzleStats>
+    @FetchRequest(sortDescriptors: []) var imageCatalog: FetchedResults<ImageCatalog>
     @FetchRequest(sortDescriptors: []) var wordSearch: FetchedResults<WordSearchSave>
     
     @ObservedObject var timer = TimerController()
@@ -55,7 +57,7 @@ struct TilePuzzle: View {
             showPopup = true
             complete = true
             timer.pause()
-            save()
+            setStats()
         }
     }
     
