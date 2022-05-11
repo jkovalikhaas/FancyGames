@@ -82,6 +82,7 @@ struct TilePuzzleMenu: View {
         for x in (0..<images.count) {
             let temp = images[x]
             images[x] = ImageOption(image: temp.image, name: temp.name, category: category.rawValue,
+                                    totals: getTotals(name: temp.name),
                                     selected: temp.name == selected.name ? true : false)
         }
     }
