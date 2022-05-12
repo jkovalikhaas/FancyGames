@@ -54,7 +54,7 @@ struct WordSearchMenu: View {
                 }
             }
             .padding(.horizontal)
-            NavigationLink("Play", destination: WordSearch(wordController: wordController, size: size))
+            NavigationLink("Play", destination: WordSearch(wordController: updateWordController(), size: size))
                 .foregroundColor(colorSource.selectedTheme.primary)
                 .modifier(BaseModifier(size: .small))
         }

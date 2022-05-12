@@ -20,3 +20,28 @@ struct Header: View {
         Spacer()
     }
 }
+
+struct CheckboxStyle: ToggleStyle {
+    @EnvironmentObject var colorSource: ColorSource
+    
+    var size = Globals.screenWidth * 0.025
+    var radius = 4
+    
+    func makeBody(configuration: Self.Configuration) -> some View {
+        HStack {
+            RoundedRectangle(cornerRadius: 2)
+                .fill(configuration.isOn ? colorSource.selectedTheme.primary : colorSource.selectedTheme.secondary)
+                .font(.body)
+                .frame(width: size, height: size, alignment: .center)
+                .overlay(
+                    RoundedRectangle(cornerRadius: 2)
+                        .stroke(colorSource.selectedTheme.primary, lineWidth: 1)
+                )
+                .onTapGesture {
+                    configuration.isOn.toggle()
+                }
+            configuration.label
+                .padding([.leading], size * 2)
+        }
+    }
+}

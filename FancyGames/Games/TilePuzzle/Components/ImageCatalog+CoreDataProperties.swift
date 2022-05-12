@@ -50,6 +50,14 @@ extension ImageCatalog {
 }
 
 extension FetchedResults where Element == ImageCatalog {
+    func fetched() -> [ImageCatalog] {
+        return self.map({$0})
+    }
+    
+    func hideCompleted() -> [ImageCatalog] {
+        return self.filter({ $0.isCompleted() })
+    }
+    
     func uniqueFound() -> Int {
         return self.filter({ $0.unwrappedCompleted > 0 }).count
     }
@@ -68,6 +76,14 @@ extension FetchedResults where Element == ImageCatalog {
     
     func printFound() {
         print(self.filter({ $0.unwrappedCompleted > 0 }).map({$0.name!}))
+    }
+}
+
+extension ImageCatalog {
+    func isCompleted() -> Bool {
+        return self.unwrappedTotals.filter({
+            $0 > 0
+        }).count == 4
     }
 }
 

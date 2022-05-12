@@ -62,6 +62,7 @@ struct TilePuzzleMenu: View {
     @State var images: [ImageOption] = []
     @State var selected: ImageOption = ImageOption()
     @State var categories = TileCategories.allCases
+    @State var hidden = false
     
     func random() -> Bool {
         return category == .Random
@@ -72,9 +73,10 @@ struct TilePuzzleMenu: View {
     }
     
     func getRandom() -> ImageOption {
-        let cat = TileCategories.allCases.filter({$0 != TileCategories.Random}).randomElement()!
-        let name = cat.getNames().randomElement()!
-        return ImageOption(image: Image(name), name: name, category: cat.rawValue, totals: getTotals(name: name))
+        let list: [ImageCatalog] = hidden ? catalog.hideCompleted() : catalog.fetched()
+        let option = list.randomElement()!
+        return ImageOption(image: Image(option.unwrappedName), name: option.unwrappedName,
+                           category: option.unwrappedCategory, totals: getTotals(name: option.unwrappedName))
     }
     
     func setSelected(value: ImageOption) {
@@ -93,14 +95,18 @@ struct TilePuzzleMenu: View {
             return
         }
         let cats = category.getNames()
-        let temp: [ImageOption] = cats.map({
+        var temp: [ImageOption] = []
+        cats.forEach({
+            if hidden && catalog.getByName($0).isCompleted() {
+                return
+            }
             let isFirst = $0 == cats.first!
             let option = ImageOption(image: Image($0), name: $0, category: category.rawValue,
                                      totals: getTotals(name: $0), selected: isFirst ? true : false)
             if isFirst {
                 selected = option
             }
-            return option
+            temp.append(option)
         })
         images = temp
     }
@@ -136,6 +142,9 @@ struct TilePuzzleMenu: View {
                 }
             }
             .padding(.horizontal)
+            Toggle("Hide Completed", isOn: $hidden)
+                .foregroundColor(colorSource.selectedTheme.primary)
+                .toggleStyle(CheckboxStyle())
             ScrollView {
                 LazyVGrid(columns: Array(repeating: .init(.flexible()), count: 3)) {
                     ForEach(images, id: \.id) { image in
@@ -153,6 +162,9 @@ struct TilePuzzleMenu: View {
             NavigationLink("Play", destination: TilePuzzle(size: size, image: selected))
                 .foregroundColor(colorSource.selectedTheme.primary)
                 .modifier(BaseModifier(size: .small))
+        }
+        .onChange(of: hidden) { x in
+            createImages()
         }
         .onAppear {
             DispatchQueue.main.async {
