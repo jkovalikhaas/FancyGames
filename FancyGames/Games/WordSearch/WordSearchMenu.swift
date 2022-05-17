@@ -60,7 +60,9 @@ struct WordSearchMenu: View {
         }
         .modifier(BaseView(title: title))
         .onAppear {
-            wordController = updateWordController()
+            DispatchQueue.main.async {
+                wordController = updateWordController()
+            }
         }
     }
     

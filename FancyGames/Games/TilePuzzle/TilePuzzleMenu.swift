@@ -64,6 +64,10 @@ struct TilePuzzleMenu: View {
     @State var categories = TileCategories.allCases
     @State var hidden = false
     
+    func index() -> Int {
+        return Int(size) - 3
+    }
+    
     func random() -> Bool {
         return category == .Random
     }
@@ -73,7 +77,8 @@ struct TilePuzzleMenu: View {
     }
     
     func getRandom() -> ImageOption {
-        let list: [ImageCatalog] = hidden ? catalog.hideCompleted() : catalog.fetched()
+        let list: [ImageCatalog] = hidden || !catalog.allCompleted(index: index()) ?
+            catalog.hideCompleted(index: index()) : catalog.fetched()
         let option = list.randomElement()!
         return ImageOption(image: Image(option.unwrappedName), name: option.unwrappedName,
                            category: option.unwrappedCategory, totals: getTotals(name: option.unwrappedName))
@@ -94,20 +99,12 @@ struct TilePuzzleMenu: View {
             selected = getRandom()
             return
         }
-        let cats = category.getNames()
-        var temp: [ImageOption] = []
-        cats.forEach({
-            if hidden && catalog.getByName($0).isCompleted() {
-                return
-            }
-            let isFirst = $0 == cats.first!
-            let option = ImageOption(image: Image($0), name: $0, category: category.rawValue,
-                                     totals: getTotals(name: $0), selected: isFirst ? true : false)
-            if isFirst {
-                selected = option
-            }
-            temp.append(option)
+        let cats = hidden ? category.getNames() : category.getNames().filter({ !catalog.getByName($0).isCompleted() })
+        let temp = cats.map({
+            return ImageOption(image: Image($0), name: $0, category: category.rawValue,
+                               totals: getTotals(name: $0), selected: $0 == cats.first! ? true : false)
         })
+        selected = temp.first!
         images = temp
     }
     

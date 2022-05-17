@@ -17,23 +17,30 @@ struct TilePuzzleStatGrid: View {
     
     @State var totalPuzzles = 0
     @State var uniqueComplete = 0
+    @State var fullyComplete = 2
     @State var totals = Array(repeating: 0, count: 5)
     @State var bestTimes: [Double] = Array(repeating: 0, count: 5)
     @State var leastMoves = Array(repeating: 0, count: 5)
     @State var grid: [String] = ["Size", "Total", "Best Times", "Least Moves"]
     
+    func createGrid() {
+        let sizes = ["3", "4", "5", "6"]
+        (0...sizes.count - 1).forEach { j in
+            grid.append(sizes[j])
+            grid.append(String(totals[j]))
+            grid.append(bestTimes[j].time())
+            grid.append(String(leastMoves[j]))
+
+        }
+    }
+    
     var body: some View {
-        VStack(alignment: .leading) {
-            Text("Tile Puzzle")
-                .font(.title)
-                .foregroundColor(colorSource.selectedTheme.primary)
-                .padding(.bottom)
-            Text("Tile Puzzles Completed: \(totalPuzzles)")
-                .foregroundColor(colorSource.selectedTheme.primary)
-            Text("Unique Puzzles Completed: \(uniqueComplete)")
-                .foregroundColor(colorSource.selectedTheme.primary)
-            LazyVGrid(columns: cells) {
-                ForEach((0...grid.count - 1), id: \.self) { x in
+        VStack(alignment: .center) {
+            StatLine(text: "Tile Puzzles Completed:", value: String(totalPuzzles))
+            StatLine(text: "Unique Puzzles Completed:", value: String(uniqueComplete))
+            StatLine(text: "Fully Completed Puzzles:", value: String(fullyComplete))
+            LazyVGrid(columns: Array(repeating: .init(.flexible()), count: 4)) {
+                ForEach((0..<grid.count), id: \.self) { x in
                     Text(grid[x])
                         .foregroundColor(colorSource.selectedTheme.primary)
                 }
@@ -48,18 +55,8 @@ struct TilePuzzleStatGrid: View {
                 leastMoves = stat.unwrappedLowestMoves
             }
             uniqueComplete = imageCatalog.uniqueFound()
+            fullyComplete = imageCatalog.getCompleted().count
             createGrid()
-        }
-    }
-    
-    func createGrid() {
-        let sizes = ["3", "4", "5", "6"]
-        (0...sizes.count - 1).forEach { j in
-            grid.append(sizes[j])
-            grid.append(String(totals[j]))
-            grid.append(bestTimes[j].time())
-            grid.append(String(leastMoves[j]))
-
         }
     }
 }
