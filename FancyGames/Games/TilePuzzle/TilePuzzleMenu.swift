@@ -65,7 +65,7 @@ struct TilePuzzleMenu: View {
     @State var hidden = false
     
     func index() -> Int {
-        return Int(size) - 3
+        return Int(size) % 3
     }
     
     func random() -> Bool {
@@ -99,12 +99,14 @@ struct TilePuzzleMenu: View {
             selected = getRandom()
             return
         }
-        let cats = hidden ? category.getNames() : category.getNames().filter({ !catalog.getByName($0).isCompleted() })
+        let cats = hidden ? category.getNames().filter({ !catalog.getByName($0).isCompleted() }) : category.getNames()
         let temp = cats.map({
             return ImageOption(image: Image($0), name: $0, category: category.rawValue,
                                totals: getTotals(name: $0), selected: $0 == cats.first! ? true : false)
         })
-        selected = temp.first!
+        if let first = temp.first {
+            selected = first
+        }
         images = temp
     }
     
