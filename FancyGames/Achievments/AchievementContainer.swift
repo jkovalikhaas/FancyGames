@@ -37,7 +37,7 @@ enum GameTypes: String, CaseIterable, Identifiable {
 }
 
 struct AchievementContainer: View {
-    var title = "Achievments"
+    var title = "Stats"
     
     @EnvironmentObject var colorSource: ColorSource
     

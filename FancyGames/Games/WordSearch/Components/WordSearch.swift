@@ -92,7 +92,7 @@ struct WordSearch: View {
                 .aspectRatio(1.0, contentMode: .fit)
                 .frame(width: nil)
                 .coordinateSpace(name: coordSpace)
-                .gesture(selectDrag)
+                .gesture(complete ? nil : selectDrag)
                 Spacer()
                 WordList(words: wordController.used)
                 Spacer()
@@ -116,9 +116,7 @@ struct WordSearch: View {
             }
         }
         .onChange(of: showPopup) { _ in
-            if !showPopup {
-                complete = false
-            } else {
+            if showPopup {
                 save()
             }
         }

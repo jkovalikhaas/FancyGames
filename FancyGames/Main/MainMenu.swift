@@ -10,7 +10,7 @@ import SwiftUI
 enum MenuName: String {
     // Main
     case Games = "Games"
-    case Achievements = "Achievements"
+    case Achievements = "Stats"
     case Settings = "Settings"
     // Games
     case Resume = "Resume"

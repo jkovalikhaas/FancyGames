@@ -143,9 +143,7 @@ struct TilePuzzle: View {
             }
         }
         .onChange(of: showPopup) { _ in
-            if !showPopup {
-                complete = false
-            } else {
+            if showPopup {
                 save()
             }
         }
