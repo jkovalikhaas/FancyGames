@@ -26,6 +26,8 @@ struct WordSearch: View {
     
     @State var showPopup: Bool = false
     @State var complete: Bool = false
+    @State var hidingTimer: Bool = false
+
     @State var selected = [Int]()
     @State var size: Double = 10.0
     @State var cells = [GridItem]()
@@ -82,6 +84,7 @@ struct WordSearch: View {
                     Text("Timer: \(timer.getTime())")
                         .foregroundColor(colorSource.selectedTheme.primary)
                 }
+                .opacity(hidingTimer ? 0 : 1)
                 .modifier(Centered())
                 Spacer()
                 LazyVGrid(columns: cells, spacing: 0) {
@@ -120,7 +123,7 @@ struct WordSearch: View {
                 save()
             }
         }
-        .modifier(GameView(title: wordController.getTitle(), reset: reset,
-                           timer: timer, showMenu: $showPopup, complete: $complete))
+        .modifier(GameView(title: wordController.getTitle(), reset: reset, timer: timer,
+                           showMenu: $showPopup, complete: $complete, hiding: $hidingTimer))
     }
 }

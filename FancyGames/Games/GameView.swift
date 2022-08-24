@@ -26,6 +26,7 @@ struct GameView: ViewModifier {
     
     @Binding var showMenu: Bool
     @Binding var complete: Bool
+    @Binding var hiding: Bool
     
     func body(content: Content) -> some View {
         ZStack {
@@ -64,7 +65,6 @@ struct GameView: ViewModifier {
                 ForEach(Options.allCases, id: \.self) { item in
                     Button {
                         showMenu = false
-                        complete = false
                         switch item {
                         case .Home:
                             goHome.goHome = true
@@ -82,6 +82,9 @@ struct GameView: ViewModifier {
                             .modifier(BaseModifier())
                     }
                 }
+                Toggle("\(hiding ? "Show" : "Hide") Timer", isOn: $hiding)
+                    .foregroundColor(colorSource.selectedTheme.primary)
+                    .toggleStyle(CheckboxStyle())
                 Spacer()
             }
             .modifier(BasePopup(title: complete ? "Congratulations" : label))

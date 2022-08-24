@@ -27,6 +27,7 @@ struct TilePuzzle: View {
     @State var complete: Bool = false
     @State var showing: Bool = false
     @State var checking: Bool = false
+    @State var hidingTimer: Bool = false
     
     @State var size: Double = 3.0
     @State var cells = [GridItem]()
@@ -72,6 +73,7 @@ struct TilePuzzle: View {
                     Text("Timer: \(timer.getTime())")
                         .foregroundColor(colorSource.selectedTheme.primary)
                 }
+                .opacity(hidingTimer ? 0 : 1)
                 .padding(.horizontal)
                 Spacer()
                 ZStack {
@@ -147,7 +149,7 @@ struct TilePuzzle: View {
                 save()
             }
         }
-        .modifier(GameView(title: image.category, reset: reset,
-                           timer: timer, showMenu: $showPopup, complete: $complete))
+        .modifier(GameView(title: image.category, reset: reset, timer: timer,
+                           showMenu: $showPopup, complete: $complete, hiding: $hidingTimer))
     }
 }

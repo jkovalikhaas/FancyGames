@@ -57,11 +57,3 @@ struct MainMenu: View {
         .modifier(BaseView(title: "", show: title != Globals.title))
     }
 }
-
-struct Test: View {
-    var text: String
-
-    var body: some View {
-        Text(text.capitalized)
-    }
-}
