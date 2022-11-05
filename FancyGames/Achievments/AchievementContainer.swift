@@ -6,7 +6,6 @@
 //
 
 import SwiftUI
-import GameKit
 
 struct StatLine: View {
     @EnvironmentObject var colorSource: ColorSource
@@ -35,6 +34,28 @@ enum GameTypes: String, CaseIterable, Identifiable {
 
     case wordSearch = "Word Search"
     case tilePuzzle = "Tile Puzzle"
+    
+    func next(circular: Bool = false) -> Self {
+        let values = GameTypes.raws
+        if let index = values.firstIndex(of: self.rawValue) {
+            if index == values.count - 1 {
+                return circular ? GameTypes.allCases[0] : self
+            }
+            return GameTypes.allCases[index + 1]
+        }
+        return self
+    }
+    
+    func prev(circular: Bool = false) -> Self {
+        let values = GameTypes.raws
+        if let index = values.firstIndex(of: self.rawValue) {
+            if index == 0 {
+                return circular ? GameTypes.allCases[values.count - 1] : self
+            }
+            return GameTypes.allCases[index - 1]
+        }
+        return self
+    }
 }
 
 struct AchievementContainer: View {
@@ -67,5 +88,23 @@ struct AchievementContainer: View {
             Spacer()
         }
         .modifier(BaseView(title: title))
+        .coordinateSpace(name: title)
+        .gesture(swipeView)
+    }
+}
+
+extension AchievementContainer {
+    var swipeView: some Gesture {
+        DragGesture(coordinateSpace: .named(title))
+            .onEnded { value in
+                let startX = value.startLocation.x
+                let currentX = value.location.x
+                
+                if currentX > startX {
+                    gameType = gameType.next()
+                } else if currentX < startX {
+                    gameType = gameType.prev()
+                }
+            }
     }
 }

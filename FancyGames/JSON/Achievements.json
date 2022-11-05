@@ -1,0 +1,6 @@
+[
+    {"name": "10 Tile Puzzles Completed", "id": "tile.puzzlesCompleted.10"},
+    {"name": "25 Tile Puzzles Completed", "id": "tile.puzzlesCompleted.25"},
+    {"name": "50 Tile Puzzles Completed", "id": "tile.puzzlesCompleted.50"},
+    {"name": "100 Tile Puzzles Completed", "id": "tile.puzzlesCompleted.100"},
+]

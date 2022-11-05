@@ -14,6 +14,7 @@
 		D812322F26C1DFBD009F1D77 /* HomePage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D812322E26C1DFBD009F1D77 /* HomePage.swift */; };
 		D812323726C33DF1009F1D77 /* Animals.json in Resources */ = {isa = PBXBuildFile; fileRef = D812323626C33DF1009F1D77 /* Animals.json */; };
 		D812323B26C353EE009F1D77 /* Words.swift in Sources */ = {isa = PBXBuildFile; fileRef = D812323A26C353EE009F1D77 /* Words.swift */; };
+		D826B60A28B96F9700A0A5F4 /* Achievements.json in Resources */ = {isa = PBXBuildFile; fileRef = D826B60928B96F9700A0A5F4 /* Achievements.json */; };
 		D8285905282469740047E56D /* TilePuzzle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8285904282469740047E56D /* TilePuzzle.swift */; };
 		D828590728248FA20047E56D /* TilePuzzle+Tile.swift in Sources */ = {isa = PBXBuildFile; fileRef = D828590628248FA20047E56D /* TilePuzzle+Tile.swift */; };
 		D8285909282576280047E56D /* TilePuzzle+Gesture.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8285908282576280047E56D /* TilePuzzle+Gesture.swift */; };
@@ -83,12 +84,14 @@
 		D812322E26C1DFBD009F1D77 /* HomePage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePage.swift; sourceTree = "<group>"; };
 		D812323626C33DF1009F1D77 /* Animals.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Animals.json; sourceTree = "<group>"; };
 		D812323A26C353EE009F1D77 /* Words.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Words.swift; sourceTree = "<group>"; };
+		D826B60928B96F9700A0A5F4 /* Achievements.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = Achievements.json; sourceTree = "<group>"; };
 		D8285904282469740047E56D /* TilePuzzle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TilePuzzle.swift; sourceTree = "<group>"; };
 		D828590628248FA20047E56D /* TilePuzzle+Tile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzle+Tile.swift"; sourceTree = "<group>"; };
 		D8285908282576280047E56D /* TilePuzzle+Gesture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TilePuzzle+Gesture.swift"; sourceTree = "<group>"; };
 		D828590A2825C5970047E56D /* SizeSlider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SizeSlider.swift; sourceTree = "<group>"; };
 		D828590C2825C7050047E56D /* TilePuzzleMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TilePuzzleMenu.swift; sourceTree = "<group>"; };
 		D835516826FE49DA00894DE1 /* ColorSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorSource.swift; sourceTree = "<group>"; };
+		D8467D1728B7099300B0BD30 /* FancyGames.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FancyGames.entitlements; sourceTree = "<group>"; };
 		D8497B1427BF30B9009EF409 /* AchievementContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementContainer.swift; sourceTree = "<group>"; };
 		D8497B1627BF3708009EF409 /* HasLoaded.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HasLoaded.swift; sourceTree = "<group>"; };
 		D8497B6127C06590009EF409 /* WordSearchStatGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchStatGrid.swift; sourceTree = "<group>"; };
@@ -174,6 +177,7 @@
 		D81231F426BE14AF009F1D77 /* FancyGames */ = {
 			isa = PBXGroup;
 			children = (
+				D8467D1728B7099300B0BD30 /* FancyGames.entitlements */,
 				D812322826C1D5A4009F1D77 /* Globals */,
 				D812322926C1D826009F1D77 /* Main */,
 				D812322D26C1DFA8009F1D77 /* Home */,
@@ -207,7 +211,6 @@
 			children = (
 				D81231F526BE14AF009F1D77 /* FancyGamesApp.swift */,
 				D8C59A4B26C9F87300A0B00B /* NavBar.swift */,
-				D85A91C826DFFCE700BBF5B6 /* MainMenu.swift */,
 			);
 			path = Main;
 			sourceTree = "<group>";
@@ -216,6 +219,7 @@
 			isa = PBXGroup;
 			children = (
 				D812322E26C1DFBD009F1D77 /* HomePage.swift */,
+				D85A91C826DFFCE700BBF5B6 /* MainMenu.swift */,
 			);
 			path = Home;
 			sourceTree = "<group>";
@@ -234,6 +238,15 @@
 		D812323926C3524D009F1D77 /* JSON */ = {
 			isa = PBXGroup;
 			children = (
+				D826B60928B96F9700A0A5F4 /* Achievements.json */,
+				D826B60228B964FD00A0A5F4 /* Categories */,
+			);
+			path = JSON;
+			sourceTree = "<group>";
+		};
+		D826B60228B964FD00A0A5F4 /* Categories */ = {
+			isa = PBXGroup;
+			children = (
 				D812323626C33DF1009F1D77 /* Animals.json */,
 				D85A91B526DBC30400BBF5B6 /* Colors.json */,
 				D85A91B926DD57C200BBF5B6 /* Countries.json */,
@@ -241,7 +254,7 @@
 				D85A91BD26DDDE9900BBF5B6 /* LeagueChamps.json */,
 				D8B36AC627753BC3004CF4D6 /* Pokemon.json */,
 			);
-			path = JSON;
+			path = Categories;
 			sourceTree = "<group>";
 		};
 		D8444E9426FE480900FD93A1 /* Attributes */ = {
@@ -490,6 +503,8 @@
 			dependencies = (
 			);
 			name = FancyGames;
+			packageProductDependencies = (
+			);
 			productName = FancyGames;
 			productReference = D81231F226BE14AF009F1D77 /* FancyGames.app */;
 			productType = "com.apple.product-type.application";
@@ -517,6 +532,8 @@
 				Base,
 			);
 			mainGroup = D81231E926BE14AF009F1D77;
+			packageReferences = (
+			);
 			productRefGroup = D81231F326BE14AF009F1D77 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -536,6 +553,7 @@
 				D8B36AC727753BC3004CF4D6 /* Pokemon.json in Resources */,
 				D85A91B826DD439D00BBF5B6 /* Food.json in Resources */,
 				D812323726C33DF1009F1D77 /* Animals.json in Resources */,
+				D826B60A28B96F9700A0A5F4 /* Achievements.json in Resources */,
 				D85A91BA26DD57C200BBF5B6 /* Countries.json in Resources */,
 				D85A91B626DBC30400BBF5B6 /* Colors.json in Resources */,
 			);
@@ -731,6 +749,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FancyGames/FancyGames.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_ASSET_PATHS = "\"FancyGames/Preview Content\"";
 				DEVELOPMENT_TEAM = 7BVX484SX3;
@@ -754,6 +773,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FancyGames/FancyGames.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_ASSET_PATHS = "\"FancyGames/Preview Content\"";
 				DEVELOPMENT_TEAM = 7BVX484SX3;

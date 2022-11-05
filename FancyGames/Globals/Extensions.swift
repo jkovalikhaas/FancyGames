@@ -76,3 +76,9 @@ extension Array where Element == Double {
         })
     }
 }
+
+extension CaseIterable where Self: RawRepresentable {
+    static var raws: [RawValue] {
+        return allCases.map { $0.rawValue }
+    }
+}
