@@ -9,6 +9,7 @@ import SwiftUI
 
 struct TilePuzzleMenu: View {
     var title = "Tile Puzzle Menu"
+    var scrollID = "scrollID"
     
     @EnvironmentObject var colorSource: ColorSource
     
@@ -68,7 +69,7 @@ struct TilePuzzleMenu: View {
     }
     
     var body: some View {
-        VStack {
+        ScrollViewReader { proxy in
             Spacer()
             VStack {
                 HStack {
@@ -92,8 +93,9 @@ struct TilePuzzleMenu: View {
                     .pickerStyle(.wheel)
                     .frame(width: Globals.screenWidth * 0.35)
                     .clipped()
-                    .onChange(of: category) { x in
+                    .onChange(of: category) {
                         createImages()
+                        proxy.scrollTo(scrollID)
                     }
                 }
             }
@@ -102,6 +104,8 @@ struct TilePuzzleMenu: View {
                 .foregroundColor(colorSource.selectedTheme.primary)
                 .toggleStyle(CheckboxStyle())
             ScrollView {
+                Spacer()
+                    .id(scrollID)
                 LazyVGrid(columns: Array(repeating: .init(.flexible()), count: 3)) {
                     ForEach(images, id: \.id) { image in
                         image
@@ -111,6 +115,7 @@ struct TilePuzzleMenu: View {
                     }
                 }
                 .padding(.top)
+                .defaultScrollAnchor(.bottom)
             }
             .frame(width: nil, height: Globals.screenHeight / 3, alignment: .center)
             .opacity(random() ? 0 : 1)
@@ -119,7 +124,7 @@ struct TilePuzzleMenu: View {
                 .foregroundColor(colorSource.selectedTheme.primary)
                 .modifier(BaseModifier(size: .small))
         }
-        .onChange(of: hidden) { x in
+        .onChange(of: hidden) {
             createImages()
         }
         .onAppear {

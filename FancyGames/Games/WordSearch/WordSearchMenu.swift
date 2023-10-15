@@ -35,10 +35,11 @@ struct WordSearchMenu: View {
                     }
                 }
                 .pickerStyle(.wheel)
-                .onChange(of: category) { x in
-                    if let temp = wordController.categories[x] {
+                .onChange(of: category) {
+                    if let temp = wordController.categories[category] {
                         list = temp
                     }
+                    wordController = updateWordController()
                 }
                 if list.count > 1 {
                     Text("Subcategory: \(subcategory)")
@@ -51,10 +52,13 @@ struct WordSearchMenu: View {
                         }
                     }
                     .pickerStyle(.wheel)
+                    .onChange(of: subcategory) {
+                        wordController = updateWordController()
+                    }
                 }
             }
             .padding(.horizontal)
-            NavigationLink("Play", destination: WordSearch(wordController: updateWordController(), size: size))
+            NavigationLink("Play", destination: WordSearch(wordController: wordController, size: size))
                 .foregroundColor(colorSource.selectedTheme.primary)
                 .modifier(BaseModifier(size: .small))
         }
