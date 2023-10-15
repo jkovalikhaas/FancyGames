@@ -104,6 +104,7 @@ class WordController: ObservableObject {
                 x.type.contains(category)
             }
         }
+
         
         if subcategory != "All" {
             coppied = coppied.filter { x in

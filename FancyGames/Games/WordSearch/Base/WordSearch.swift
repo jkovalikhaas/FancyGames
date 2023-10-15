@@ -118,7 +118,7 @@ struct WordSearch: View {
                 save()
             }
         }
-        .onChange(of: showPopup) { _ in
+        .onChange(of: showPopup) {
             if showPopup {
                 save()
             }
