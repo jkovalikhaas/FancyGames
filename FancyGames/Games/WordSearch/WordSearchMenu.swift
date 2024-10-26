@@ -38,6 +38,7 @@ struct WordSearchMenu: View {
                 .onChange(of: category) {
                     if let temp = wordController.categories[category] {
                         list = temp
+                        subcategory = "All"
                     }
                     wordController = updateWordController()
                 }

@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 54;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -525,7 +525,6 @@
 				};
 			};
 			buildConfigurationList = D81231ED26BE14AF009F1D77 /* Build configuration list for PBXProject "FancyGames" */;
-			compatibilityVersion = "Xcode 9.3";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -535,6 +534,7 @@
 			mainGroup = D81231E926BE14AF009F1D77;
 			packageReferences = (
 			);
+			preferredProjectObjectVersion = 77;
 			productRefGroup = D81231F326BE14AF009F1D77 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -765,7 +765,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.02.3;
+				MARKETING_VERSION = 0.02.4;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
@@ -791,7 +791,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.02.3;
+				MARKETING_VERSION = 0.02.4;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
