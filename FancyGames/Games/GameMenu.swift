@@ -43,6 +43,7 @@ struct GameMenu: View {
         
         menu.push(MenuItem(name: MenuName.TilePuzzle.rawValue, view: AnyView(TilePuzzleMenu())))
         menu.push(MenuItem(name: MenuName.WordSearch.rawValue, view: AnyView(WordSearchMenu(wordController: wordController))))
+        menu.push(MenuItem(name: MenuName.Sudoku.rawValue, view: AnyView(Sudoku())))
     }
     
     func addResume() {

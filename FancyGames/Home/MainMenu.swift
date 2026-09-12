@@ -16,6 +16,7 @@ enum MenuName: String {
     case Resume = "Resume"
     case WordSearch = "Word Search"
     case TilePuzzle = "Tile Puzzle"
+    case Sudoku = "Sudoku"
 }
 
 struct MenuItem: Identifiable {

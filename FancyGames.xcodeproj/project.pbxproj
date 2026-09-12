@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		7D86E5EC304DA4A000A733B0 /* Sudoku.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D86E5EB304DA49D00A733B0 /* Sudoku.swift */; };
+		7D86E5EF304DA6FB00A733B0 /* SudokuController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D86E5EE304DA6F700A733B0 /* SudokuController.swift */; };
 		D81231F626BE14AF009F1D77 /* FancyGamesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D81231F526BE14AF009F1D77 /* FancyGamesApp.swift */; };
 		D81231FA26BE14B2009F1D77 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D81231F926BE14B2009F1D77 /* Assets.xcassets */; };
 		D812320226BE14B2009F1D77 /* FancyGames.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = D812320026BE14B2009F1D77 /* FancyGames.xcdatamodeld */; };
@@ -75,6 +77,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		7D86E5EB304DA49D00A733B0 /* Sudoku.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sudoku.swift; sourceTree = "<group>"; };
+		7D86E5EE304DA6F700A733B0 /* SudokuController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudokuController.swift; sourceTree = "<group>"; };
 		D81231F226BE14AF009F1D77 /* FancyGames.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FancyGames.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D81231F526BE14AF009F1D77 /* FancyGamesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FancyGamesApp.swift; sourceTree = "<group>"; };
 		D81231F926BE14B2009F1D77 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -157,6 +161,31 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		7D86E5E8304DA32100A733B0 /* Sudoku */ = {
+			isa = PBXGroup;
+			children = (
+				7D86E5EA304DA49800A733B0 /* Base */,
+				7D86E5ED304DA6EE00A733B0 /* Components */,
+			);
+			path = Sudoku;
+			sourceTree = "<group>";
+		};
+		7D86E5EA304DA49800A733B0 /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				7D86E5EB304DA49D00A733B0 /* Sudoku.swift */,
+			);
+			path = Base;
+			sourceTree = "<group>";
+		};
+		7D86E5ED304DA6EE00A733B0 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				7D86E5EE304DA6F700A733B0 /* SudokuController.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
 		D81231E926BE14AF009F1D77 = {
 			isa = PBXGroup;
 			children = (
@@ -360,6 +389,7 @@
 				D85A91C526DFFB1100BBF5B6 /* GameMenu.swift */,
 				D85A91D726E1451700BBF5B6 /* GameView.swift */,
 				D85A91D926F7B3C600BBF5B6 /* Timer.swift */,
+				7D86E5E8304DA32100A733B0 /* Sudoku */,
 				D85A91CC26E015B900BBF5B6 /* TilePuzzle */,
 				D812323226C31044009F1D77 /* WordSearch */,
 			);
@@ -573,6 +603,7 @@
 				D8EAFD6526D03CD900BC9FCA /* AppStorage.swift in Sources */,
 				D8EAFD5B26CAF1E200BC9FCA /* ViewModifiers.swift in Sources */,
 				D8497B6227C06590009EF409 /* WordSearchStatGrid.swift in Sources */,
+				7D86E5EF304DA6FB00A733B0 /* SudokuController.swift in Sources */,
 				D8EAFD6A26DA9BF400BC9FCA /* WordSearchMenu.swift in Sources */,
 				D85A91C426DEF1E000BBF5B6 /* Enums.swift in Sources */,
 				D8285905282469740047E56D /* TilePuzzle.swift in Sources */,
@@ -614,6 +645,7 @@
 				D8B36B37277E672D004CF4D6 /* WordSearchSave+CoreDataClass.swift in Sources */,
 				D8F62D68282A18F7000147C8 /* WordSearchStats+CoreDataProperties.swift in Sources */,
 				D8F052F7282AFEF500AED25C /* TilePuzzleStatGrid.swift in Sources */,
+				7D86E5EC304DA4A000A733B0 /* Sudoku.swift in Sources */,
 				D8B36B2F277E362E004CF4D6 /* LetterSave+CoreDataClass.swift in Sources */,
 				D8F052F9282B136000AED25C /* Structs.swift in Sources */,
 				D8497B1727BF3708009EF409 /* HasLoaded.swift in Sources */,
@@ -767,7 +799,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.02.4;
+				MARKETING_VERSION = 0.03;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
@@ -793,7 +825,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.02.4;
+				MARKETING_VERSION = 0.03;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jkovalikhaas.FancyGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
