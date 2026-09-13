@@ -8,7 +8,7 @@
 import SwiftUI
 
 class ColorSource: ObservableObject {
-    @AppStorage(AppStorageKeys.ColorTheme.rawValue) var colorTheme: String = "Dark Blue" {
+    @AppStorage(AppStorageKeys.ColorTheme.rawValue) var colorTheme: String = "Base" {
         didSet {
             updateTheme()
         }

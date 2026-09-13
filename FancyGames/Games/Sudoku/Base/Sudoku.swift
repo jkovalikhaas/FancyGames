@@ -8,6 +8,57 @@
 import SwiftUI
 import CoreData
 
+struct MiniNum: View {
+    @EnvironmentObject var colorSource: ColorSource
+    
+    var id = UUID()
+    var cellSize: CGFloat
+    var value: Int
+    var isVisible: Bool = false
+    var isHighlighted: Bool = false
+    
+    var body: some View {
+        Text(text())
+            .foregroundColor(isHighlighted ? colorSource.selectedTheme.highlight : colorSource.selectedTheme.primary)
+            .font(.system(size: cellSize * 0.65))
+            .frame(width: cellSize, height: cellSize, alignment: .center)
+            .opacity(isVisible ? 1 : 0)
+    }
+    
+    func text() -> String {
+        value == 0 ? " " : String(value)
+    }
+}
+
+struct MiniBox: View {
+    @EnvironmentObject var colorSource: ColorSource
+    
+    var id = UUID()
+    var cellSize: CGFloat
+    var minis: [MiniNum] = []
+    
+    init(boxSize: CGFloat) {
+        self.cellSize = boxSize / 3
+        self.minis = Array(1...9).map({
+            MiniNum(cellSize: self.cellSize, value: $0)
+        })
+    }
+    
+    func isEmpty() -> Bool {
+        minis.filter { $0.value != 0 }.isEmpty
+    }
+    
+    var body: some View {
+        LazyVGrid(columns: Array(repeating: .init(.fixed(cellSize), spacing: 0), count: 3), spacing: 0) {
+            ForEach(minis.map { mini in
+                mini
+            }, id: \.id) { mini in
+                mini
+            }
+        }
+    }
+}
+
 struct Box: View {
     @EnvironmentObject var colorSource: ColorSource
     
@@ -17,29 +68,73 @@ struct Box: View {
     var starting: Int
     var cellSize: CGFloat
     var isEditable: Bool
+    var miniBox: MiniBox
+    var isInvalid: Bool = false
     var isSelected: Bool = false
     var isHighlighted: Bool = false
     var onClick: (_ index: Int) -> Void
     
+    init(value: Int, index: Int, starting: Int, cellSize: CGFloat, onClick: @escaping (_ index: Int) -> Void) {
+        self.value = value
+        self.index = index
+        self.starting = starting
+        self.cellSize = cellSize
+        self.isEditable = value == 0
+        self.miniBox = MiniBox(boxSize: cellSize)
+        self.onClick = onClick
+    }
+    
+    mutating func toggleMiniBox(boxIndex: Int) {
+        if boxIndex == 0 || value != 0 { return }
+        miniBox.minis[boxIndex - 1].isVisible.toggle()
+    }
+    
+    mutating func highlightMiniBox(boxValue: Int) {
+        miniBox.minis = miniBox.minis.map({ mini in
+            var temp = mini
+            temp.isHighlighted = boxValue == temp.value
+            return temp
+        })
+    }
+    
     var body: some View {
         ZStack {
-            Text(text())
-                .frame(width: cellSize, height: cellSize, alignment: .center)
-                .fontWeight(isEditable ? Font.Weight.bold : Font.Weight.regular)
-                .foregroundColor(isEditable ? colorSource.selectedTheme.highlight : colorSource.selectedTheme.primary)
-                .background(getBackground())
-                .overlay(
-                    Rectangle()
-                        .stroke(colorSource.selectedTheme.primary, lineWidth: 1)
-                )
-                .onTapGesture {
-                    onClick(index)
+            Group {
+                if value == 0 && !miniBox.isEmpty() {
+                    miniBox
+                        .frame(width: cellSize, height: cellSize, alignment: .center)
+                        .fontWeight(isEditable ? Font.Weight.bold : Font.Weight.regular)
+                        .foregroundColor(isEditable ? colorSource.selectedTheme.highlight : colorSource.selectedTheme.primary)
+                        .background(getBackground())
+                        .overlay(
+                            Rectangle()
+                                .stroke(colorSource.selectedTheme.primary, lineWidth: 1)
+                        )
+                        .onTapGesture {
+                            onClick(index)
+                        }
+                } else {
+                    Text(text())
+                        .frame(width: cellSize, height: cellSize, alignment: .center)
+                        .fontWeight(isEditable ? Font.Weight.bold : Font.Weight.regular)
+                        .foregroundColor(isEditable ? colorSource.selectedTheme.highlight : colorSource.selectedTheme.primary)
+                        .background(getBackground())
+                        .overlay(
+                            Rectangle()
+                                .stroke(colorSource.selectedTheme.primary, lineWidth: 1)
+                        )
+                        .onTapGesture {
+                            onClick(index)
+                        }
                 }
+            }
         }
     }
     
     func getBackground() -> Color {
-        if isSelected {
+        if isInvalid {
+            return colorSource.selectedTheme.error
+        } else if isSelected {
             return colorSource.selectedTheme.tertiary
         } else if isHighlighted {
             return colorSource.selectedTheme.detail
@@ -85,12 +180,15 @@ struct Sudoku: View {
     @State var startingBoard: [Cell] = []
     @State var boxes: [Box] = []
     @State var numbers: [Num] = []
+    @State var pencilSelected: Bool = false
     
     @State var showPopup: Bool = false
     @State var complete: Bool = false
     @State var hidingTimer: Bool = false
     
     let boardSize = Globals.screenWidth * 0.9
+    var difficulty: SudokuDifficulty = .Easy
+    var oldTime: Double = -1.0
     
     func save() {
         
@@ -105,8 +203,7 @@ struct Sudoku: View {
                 value: element.value,
                 index: index,
                 starting: element.starting,
-                cellSize: cellSize,
-                isEditable: element.value == 0
+                cellSize: cellSize
             ) { selectedIndex in
                 selectBox(index: selectedIndex)
             }
@@ -132,7 +229,6 @@ struct Sudoku: View {
                 }
                 .opacity(hidingTimer ? 0 : 1)
                 .padding(.horizontal)
-                Spacer()
                 LazyVGrid(columns: Array(repeating: .init(.fixed(cellSize), spacing: 0), count: 9), spacing: 0) {
                     ForEach(boxes.map { box in
                         box
@@ -152,27 +248,43 @@ struct Sudoku: View {
                         num
                     }
                 }
+                HStack {
+                    Image(systemName: "eraser")
+                        .frame(width: cellSize, height: cellSize, alignment: .center)
+                        .foregroundColor(colorSource.selectedTheme.primary)
+                        .onTapGesture {
+                            selectNum(value: 0)
+                        }
+                    Image(systemName: "pencil")
+                        .frame(width: cellSize, height: cellSize, alignment: .center)
+                        .foregroundColor(pencilSelected ? colorSource.selectedTheme.highlight : colorSource.selectedTheme.primary)
+                        .onTapGesture {
+                            pencilSelected.toggle()
+                        }
+                }
                 Spacer()
             }
         }
         .onAppear {
             DispatchQueue.main.async {
+                if oldTime > 0 {
+                    timer.setTime(time: oldTime)
+                }
                 cellSize = boardSize / 9
-                self.sudokuController.setUp()
+                self.sudokuController.setUp(difficulty: difficulty)
                 self.startingBoard = sudokuController.cells
                 self.boxes = startingBoard.enumerated().map({ index, element in
                     Box(
                         value: element.value,
                         index: index,
                         starting: element.starting,
-                        cellSize: cellSize,
-                        isEditable: element.value == 0
+                        cellSize: cellSize
                     ) { selectedIndex in
                         selectBox(index: selectedIndex)
                     }
                 })
                 self.numbers = (1...9).map({ i in
-                    Num(value: i, cellSize: cellSize) { num in
+                    Num(value: i, cellSize: cellSize * 0.8) { num in
                         selectNum(value: num)
                     }
                 })
@@ -198,20 +310,39 @@ struct Sudoku: View {
     
     func selectNum(value: Int) {
         if let selected = getSelectedIndex() {
-            if boxes[selected].isEditable {
-                boxes[selected].value = value
+            if !timer.isPlaying {
+                timer.start()
             }
-            highlightBoxes(selected: boxes[selected])
-            checkComplete()
+            if boxes[selected].isEditable {
+                if pencilSelected {
+                    boxes[selected].toggleMiniBox(boxIndex: value)
+                } else {
+                    boxes[selected].value = value
+                }
+            }
+            if boxes[selected].starting == value || value == 0 {
+                if !pencilSelected {
+                    boxes[selected].isInvalid = false
+                    checkComplete()
+                }
+                highlightBoxes(selected: boxes[selected])
+            } else if !pencilSelected {
+                boxes[selected].isInvalid = true
+            }
         }
     }
     
     func highlightBoxes(selected: Box) {
         boxes = boxes.map { box in
             var temp = box
-            let isRow = selected.index / 9 == box.index / 9
-            let isCol = selected.index % 9 == box.index % 9
-            temp.isHighlighted = !temp.isSelected && temp.value == selected.value && temp.value != 0 || isRow || isCol
+            if selected.isInvalid {
+                temp.isHighlighted = false
+            } else {
+                let isRow = selected.index / 9 == box.index / 9 && selected.value != 0
+                let isCol = selected.index % 9 == box.index % 9 && selected.value != 0
+                temp.isHighlighted = !temp.isSelected && temp.value == selected.value && temp.value != 0 || isRow || isCol
+                temp.highlightMiniBox(boxValue: selected.value)
+            }
             return temp
         }
     }

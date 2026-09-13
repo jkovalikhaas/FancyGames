@@ -34,6 +34,7 @@ struct MainMenu: View {
     var menu: [MenuItem] = [
         MenuItem(name: MenuName.Games.rawValue, view: AnyView(GameMenu())),
         MenuItem(name: MenuName.Achievements.rawValue, view: AnyView(AchievementContainer())),
+        MenuItem(name: MenuName.Settings.rawValue, view: AnyView(SettingsContainer()))
     ]
     
     var body: some View {
@@ -55,5 +56,8 @@ struct MainMenu: View {
             .background(colorSource.selectedTheme.secondary)
         }
         .modifier(BaseView(title: "", show: title != Globals.title))
+        .onAppear {
+            selection = nil
+        }
     }
 }

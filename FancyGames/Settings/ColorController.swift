@@ -14,6 +14,7 @@ struct Palette {
     var highlight: Color
     var detail: Color
     var title: String
+    var error: Color = Color.red
     
     func dark() -> Palette {
         return Palette(primary: self.secondary, secondary: self.primary, tertiary: self.tertiary,
@@ -28,6 +29,8 @@ struct Palette {
 enum ColorTheme: String, CaseIterable {
     case Base = "Base"
     case Dark = "Dark Base"
+    case CalmLuxury = "Calm Luxury"
+    case DarkLuxury = "Dark Luxury"
     case Red = "Red"
     case DarkRed = "Dark Red"
     case Green = "Green"
@@ -40,10 +43,15 @@ enum ColorTheme: String, CaseIterable {
     func getPalette() -> Palette {
         switch self {
         case .Base:
-            return Palette(primary: Color(hex: 0x172121), secondary: Color(hex: 0xF3FAF0), tertiary: Color(hex: 0x444554),
-                           highlight: Color(hex: 0xA7ABDD), detail: Color(hex: 0x9993B2), title: self.rawValue)
+            return Palette(primary: Color(hex: 0x172121), secondary: Color(hex: 0xF3FAF0), tertiary: Color(hex: 0x2541b2),
+                           highlight: Color(hex: 0x06bee1), detail: Color(hex: 0x1768ac), title: self.rawValue)
         case .Dark:
             return ColorTheme.Base.getPalette().dark()
+        case .CalmLuxury:
+            return Palette(primary: Color(hex: 0xDFE5F3), secondary: Color(hex: 0x557373), tertiary: Color(hex: 0x272401),
+                           highlight: Color(hex: 0xF2EFEA), detail: Color(hex: 0x0D0D0D), title: self.rawValue)
+        case .DarkLuxury:
+            return ColorTheme.CalmLuxury.getPalette().dark()
         case .Blue:
             return Palette(primary: Color(hex: 0x03256c), secondary: Color(hex: 0xffffff), tertiary: Color(hex: 0x2541b2),
                            highlight: Color(hex: 0x06bee1), detail: Color(hex: 0x1768ac), title: self.rawValue)

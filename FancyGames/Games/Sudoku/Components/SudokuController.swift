@@ -7,6 +7,28 @@
 
 import SwiftUI
 
+enum SudokuDifficulty: String, CaseIterable, Identifiable {
+    case Easy
+    case Medium
+    case Hard
+    case Extreme
+    
+    var id: Self { self }
+    
+    func value() -> Int {
+        switch self {
+        case .Easy:
+            return 16
+        case .Medium:
+            return 32
+        case .Hard:
+            return 48
+        case .Extreme:
+            return 64
+        }
+    }
+}
+
 struct Cell: Codable, Equatable {
     var value: Int
     var index: Int
@@ -17,14 +39,16 @@ class SudokuController: ObservableObject {
     var grid: [Int] = []
     var cells: [Cell] = []
     var options: [Int] = Array(1...9)
+    var difficulty: SudokuDifficulty = .Easy
     
-    func setUp() {
+    func setUp(difficulty: SudokuDifficulty) {
+        self.difficulty = difficulty
         self.grid = Array(repeating: 0, count: 81)
         let _ = buildGrid()
         grid.enumerated().forEach ({ index, value in
             cells.append(Cell(value: 0, index: index, starting: value))
         })
-        removeDigits(digit: 2)
+        removeDigits(digit: difficulty.value())
         for i in grid.indices {
             cells[i].value = grid[i]
         }

@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		7D86E5EC304DA4A000A733B0 /* Sudoku.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D86E5EB304DA49D00A733B0 /* Sudoku.swift */; };
 		7D86E5EF304DA6FB00A733B0 /* SudokuController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D86E5EE304DA6F700A733B0 /* SudokuController.swift */; };
+		7DE0639A305618B600E8CF6B /* SudokuMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DE06399305618B200E8CF6B /* SudokuMenu.swift */; };
 		D81231F626BE14AF009F1D77 /* FancyGamesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D81231F526BE14AF009F1D77 /* FancyGamesApp.swift */; };
 		D81231FA26BE14B2009F1D77 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D81231F926BE14B2009F1D77 /* Assets.xcassets */; };
 		D812320226BE14B2009F1D77 /* FancyGames.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = D812320026BE14B2009F1D77 /* FancyGames.xcdatamodeld */; };
@@ -79,6 +80,7 @@
 /* Begin PBXFileReference section */
 		7D86E5EB304DA49D00A733B0 /* Sudoku.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sudoku.swift; sourceTree = "<group>"; };
 		7D86E5EE304DA6F700A733B0 /* SudokuController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudokuController.swift; sourceTree = "<group>"; };
+		7DE06399305618B200E8CF6B /* SudokuMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudokuMenu.swift; sourceTree = "<group>"; };
 		D81231F226BE14AF009F1D77 /* FancyGames.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FancyGames.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D81231F526BE14AF009F1D77 /* FancyGamesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FancyGamesApp.swift; sourceTree = "<group>"; };
 		D81231F926BE14B2009F1D77 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -164,6 +166,7 @@
 		7D86E5E8304DA32100A733B0 /* Sudoku */ = {
 			isa = PBXGroup;
 			children = (
+				7DE06399305618B200E8CF6B /* SudokuMenu.swift */,
 				7D86E5EA304DA49800A733B0 /* Base */,
 				7D86E5ED304DA6EE00A733B0 /* Components */,
 			);
@@ -601,6 +604,7 @@
 				D8C59A4426C84D0500A0B00B /* WordSearchNode.swift in Sources */,
 				D8F62D65282A18D4000147C8 /* WordSearchStats+CoreDataClass.swift in Sources */,
 				D8EAFD6526D03CD900BC9FCA /* AppStorage.swift in Sources */,
+				7DE0639A305618B600E8CF6B /* SudokuMenu.swift in Sources */,
 				D8EAFD5B26CAF1E200BC9FCA /* ViewModifiers.swift in Sources */,
 				D8497B6227C06590009EF409 /* WordSearchStatGrid.swift in Sources */,
 				7D86E5EF304DA6FB00A733B0 /* SudokuController.swift in Sources */,
